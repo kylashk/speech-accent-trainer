@@ -34,7 +34,7 @@ class AudioError(ValueError):
 class Word(NamedTuple):
     start_s: float
     end_s: float
-    candidates: list[tuple[str, float]]  # (category, score), in spike.gop.candidates order.
+    candidates: list[tuple[int, str, float]]  # (token index in word, category, score), spike.gop.candidates order.
 
 
 def decode(audio_bytes):
@@ -92,7 +92,7 @@ class Scorer:
                 hi = spans[k + 1].start if k + 1 < len(spans) else logp.shape[0]
                 window = logp[lo:max(hi, spans[k].end)]
                 score = window[:, [self.vocab[s] for s in subs if s in self.vocab]].max() - window[:, targets[k]].max()
-                scored.append((c, round(score.item(), 3)))
+                scored.append((i, c, round(score.item(), 3)))
             last = first + len(tokens) - 1
             out.append(Word(round(spans[first].start * self.seconds_per_frame, 2),
                             round(spans[last].end * self.seconds_per_frame, 2), scored))

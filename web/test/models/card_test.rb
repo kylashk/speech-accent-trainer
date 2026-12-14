@@ -83,16 +83,27 @@ class CardTest < ActiveSupport::TestCase
     assert_equal 1, @card.reload.reps
   end
 
-  test "strength is zero for a new card and follows the forgetting curve after a review" do
+  test "strength is zero for a new card" do
+    assert_equal 0, @card.summary[:strength]
+  end
+
+  test "strength is the chance of recall a week from now" do
     freeze_time do
-      assert_equal 0, @card.summary[:strength]
+      @card.update!(state: :review, stability: 10, last_review: 3.days.ago)
 
-      @card.review!(attempt, Fsrs::Rating::GOOD)
-      assert_equal 100, @card.summary[:strength]
-
-      travel @card.stability.days
       assert_equal 90, @card.summary[:strength]
     end
+  end
+
+  test "after one review of a new card, strength rises with the rating and Again stays well below 100" do
+    strengths = (Fsrs::Rating::AGAIN..Fsrs::Rating::EASY).map do |rating|
+      card = card_for(User.create!, "th")
+      card.review!(card.user.attempts.create!(sentence: card.next_sentence), rating)
+      card.summary[:strength]
+    end
+
+    assert_equal strengths.sort.uniq, strengths
+    assert_operator strengths.first, :<, 50
   end
 
   private

@@ -2,7 +2,9 @@ import {Contrast, ScoredWord, Segment, Tip} from './api';
 
 export type Highlight = 'check' | 'other' | 'none';
 
-const PAD_S = 0.08;
+const LEAD_S = 0.15;
+const TAIL_S = 0.25;
+const MIN_SEGMENT_S = 0.3;
 const MIME_TYPES = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'];
 const RELATIVE = new Intl.RelativeTimeFormat('en', {numeric: 'auto'});
 
@@ -20,10 +22,20 @@ export function wordNote(word: ScoredWord, practiced: Contrast, tips: Record<str
   return `“${word.text}” may be worth another listen for ${name}. ${tip}`;
 }
 
-export function paddedSegment(segment: Segment, clipDuration: number): {offset: number; duration: number} {
-  const offset = Math.max(0, segment.start_s - PAD_S);
-  const end = Math.min(clipDuration, segment.end_s + PAD_S);
-  return {offset, duration: end - offset};
+/**
+ * Word times are CTC token spans, sometimes 60 ms long, so a word's clip runs to halfway
+ * through the gaps on either side of it.
+ */
+export function wordSegment(words: Segment[], index: number, clipDuration: number): {offset: number; duration: number} {
+  const word = words[index];
+  const start = index > 0 ? (words[index - 1].end_s + word.start_s) / 2 : Math.max(0, word.start_s - LEAD_S);
+  const end = index < words.length - 1
+    ? (word.end_s + words[index + 1].start_s) / 2
+    : Math.min(clipDuration, word.end_s + TAIL_S);
+  if (end - start >= MIN_SEGMENT_S) return {offset: start, duration: end - start};
+
+  const offset = Math.max(0, Math.min((start + end - MIN_SEGMENT_S) / 2, clipDuration - MIN_SEGMENT_S));
+  return {offset, duration: Math.min(MIN_SEGMENT_S, clipDuration - offset)};
 }
 
 export function dueIn(due: string, now: Date): string {
@@ -43,10 +55,11 @@ export function fileNameFor(mimeType: string): string {
   return mimeType.includes('mp4') ? 'recording.mp4' : 'recording.webm';
 }
 
+export const NO_RECORDING = 'This browser can’t record here; you can still listen and rate.';
+
 export function micMessage(error: unknown): string {
   if (error instanceof DOMException && error.name === 'NotAllowedError') {
     return 'Microphone access is blocked. You can still listen, say the sentence aloud, and grade yourself.';
   }
-  return 'Recording is not available in this browser (it needs HTTPS or localhost). ' +
-      'You can still listen, say the sentence aloud, and grade yourself.';
+  return NO_RECORDING;
 }

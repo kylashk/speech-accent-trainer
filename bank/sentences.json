@@ -122,7 +122,7 @@
    "candidates": {
     "θ/ð": 4,
     "h/x": 1,
-    "i/ɪ": 2,
+    "i/ɪ": 1,
     "æ/ɛ": 1,
     "final devoicing": 1,
     "ŋ/ŋg": 1
@@ -350,14 +350,12 @@
     "θ/ð",
     "w/v",
     "i/ɪ",
-    "æ/ɛ",
     "ŋ/ŋg"
    ],
    "candidates": {
     "θ/ð": 4,
     "w/v": 1,
     "i/ɪ": 2,
-    "æ/ɛ": 2,
     "ŋ/ŋg": 2
    },
    "audio": "audio/th-03.mp3",
@@ -859,7 +857,7 @@
    "candidates": {
     "θ/ð": 4,
     "w/v": 2,
-    "i/ɪ": 2,
+    "i/ɪ": 1,
     "final devoicing": 1,
     "ŋ/ŋg": 1
    },
@@ -970,7 +968,7 @@
    "candidates": {
     "θ/ð": 5,
     "w/v": 1,
-    "i/ɪ": 4,
+    "i/ɪ": 2,
     "final devoicing": 1,
     "ŋ/ŋg": 2
    },
@@ -1189,7 +1187,7 @@
    "candidates": {
     "w/v": 5,
     "θ/ð": 1,
-    "i/ɪ": 2,
+    "i/ɪ": 1,
     "ŋ/ŋg": 1
    },
    "audio": "audio/wv-02.mp3",
@@ -1769,7 +1767,7 @@
    "candidates": {
     "w/v": 5,
     "θ/ð": 1,
-    "i/ɪ": 3,
+    "i/ɪ": 2,
     "æ/ɛ": 2,
     "final devoicing": 3,
     "ŋ/ŋg": 1
@@ -1869,13 +1867,11 @@
    "tags": [
     "w/v",
     "i/ɪ",
-    "æ/ɛ",
     "final devoicing"
    ],
    "candidates": {
     "w/v": 5,
     "i/ɪ": 2,
-    "æ/ɛ": 1,
     "final devoicing": 1
    },
    "audio": "audio/wv-08.mp3",
@@ -2227,7 +2223,7 @@
     "θ/ð": 2,
     "w/v": 1,
     "i/ɪ": 3,
-    "æ/ɛ": 3,
+    "æ/ɛ": 2,
     "ŋ/ŋg": 1
    },
    "audio": "audio/hx-03.mp3",
@@ -2352,7 +2348,6 @@
     "θ/ð",
     "w/v",
     "i/ɪ",
-    "æ/ɛ",
     "final devoicing"
    ],
    "candidates": {
@@ -2360,7 +2355,6 @@
     "θ/ð": 1,
     "w/v": 2,
     "i/ɪ": 2,
-    "æ/ɛ": 1,
     "final devoicing": 2
    },
    "audio": "audio/hx-04.mp3",
@@ -2845,7 +2839,7 @@
     "h/x": 4,
     "θ/ð": 2,
     "i/ɪ": 1,
-    "æ/ɛ": 2,
+    "æ/ɛ": 1,
     "final devoicing": 2
    },
    "audio": "audio/hx-08.mp3",
@@ -4815,13 +4809,11 @@
    ],
    "tags": [
     "final devoicing",
-    "θ/ð",
-    "æ/ɛ"
+    "θ/ð"
    ],
    "candidates": {
     "final devoicing": 3,
-    "θ/ð": 2,
-    "æ/ɛ": 1
+    "θ/ð": 2
    },
    "audio": "audio/dv-02.mp3",
    "target_words": [
@@ -5561,15 +5553,11 @@
    ],
    "tags": [
     "ŋ/ŋg",
-    "θ/ð",
-    "i/ɪ",
-    "æ/ɛ"
+    "θ/ð"
    ],
    "candidates": {
     "ŋ/ŋg": 5,
-    "θ/ð": 1,
-    "i/ɪ": 1,
-    "æ/ɛ": 1
+    "θ/ð": 1
    },
    "audio": "audio/ng-01.mp3",
    "target_words": [
@@ -5680,7 +5668,7 @@
     "ŋ/ŋg": 3,
     "θ/ð": 2,
     "w/v": 3,
-    "i/ɪ": 5
+    "i/ɪ": 2
    },
    "audio": "audio/ng-02.mp3",
    "target_words": [
@@ -5781,7 +5769,7 @@
    "candidates": {
     "ŋ/ŋg": 3,
     "θ/ð": 2,
-    "i/ɪ": 5,
+    "i/ɪ": 2,
     "final devoicing": 1
    },
    "audio": "audio/ng-03.mp3",
@@ -5885,7 +5873,7 @@
     "ŋ/ŋg": 3,
     "θ/ð": 1,
     "w/v": 1,
-    "i/ɪ": 4,
+    "i/ɪ": 2,
     "final devoicing": 1
    },
    "audio": "audio/ng-04.mp3",
@@ -5984,14 +5972,12 @@
    "tags": [
     "ŋ/ŋg",
     "θ/ð",
-    "w/v",
-    "i/ɪ"
+    "w/v"
    ],
    "candidates": {
     "ŋ/ŋg": 3,
     "θ/ð": 1,
-    "w/v": 1,
-    "i/ɪ": 2
+    "w/v": 1
    },
    "audio": "audio/ng-05.mp3",
    "target_words": [
@@ -6093,7 +6079,7 @@
     "ŋ/ŋg": 3,
     "θ/ð": 1,
     "w/v": 1,
-    "i/ɪ": 5
+    "i/ɪ": 2
    },
    "audio": "audio/ng-06.mp3",
    "target_words": [
@@ -6189,13 +6175,11 @@
    "tags": [
     "ŋ/ŋg",
     "θ/ð",
-    "i/ɪ",
     "æ/ɛ"
    ],
    "candidates": {
     "ŋ/ŋg": 3,
     "θ/ð": 1,
-    "i/ɪ": 2,
     "æ/ɛ": 1
    },
    "audio": "audio/ng-07.mp3",
@@ -6304,7 +6288,7 @@
    "candidates": {
     "ŋ/ŋg": 4,
     "θ/ð": 1,
-    "i/ɪ": 5
+    "i/ɪ": 2
    },
    "audio": "audio/ng-08.mp3",
    "target_words": [

@@ -1,7 +1,7 @@
 import {describe, expect, it} from 'vitest';
 
 import {Contrast, ScoredWord} from './api';
-import {dueIn, fileNameFor, highlightFor, micMessage, paddedSegment, pickMimeType, wordNote} from './coach';
+import {dueIn, fileNameFor, highlightFor, micMessage, NO_RECORDING, pickMimeType, wordNote, wordSegment} from './coach';
 
 function word(flagged: string[]): ScoredWord {
   return {
@@ -48,17 +48,42 @@ describe('wordNote', () => {
   });
 });
 
-describe('paddedSegment', () => {
-  it('pads both sides by 80 ms', () => {
-    const segment = paddedSegment({start_s: 1, end_s: 1.5}, 3);
-    expect(segment.offset).toBeCloseTo(0.92);
-    expect(segment.duration).toBeCloseTo(0.66);
+describe('wordSegment', () => {
+  const words = [{start_s: 0.5, end_s: 0.56}, {start_s: 0.9, end_s: 1.3}, {start_s: 1.5, end_s: 1.9}];
+
+  function expectSegment(segment: {offset: number; duration: number}, offset: number, duration: number) {
+    expect(segment.offset).toBeCloseTo(offset);
+    expect(segment.duration).toBeCloseTo(duration);
+  }
+
+  it('starts the first word 0.15 s early and ends it halfway to the next word', () => {
+    expectSegment(wordSegment(words, 0, 2.5), 0.35, 0.38);
   });
 
-  it('stays inside the clip', () => {
-    const segment = paddedSegment({start_s: 0.05, end_s: 1.97}, 2);
-    expect(segment.offset).toBe(0);
-    expect(segment.duration).toBeCloseTo(2);
+  it('does not start the first word before the clip', () => {
+    expectSegment(wordSegment([{start_s: 0.1, end_s: 0.5}, {start_s: 0.7, end_s: 0.9}], 0, 1), 0, 0.6);
+  });
+
+  it('splits the gaps on both sides of a middle word', () => {
+    expectSegment(wordSegment(words, 1, 2.5), 0.73, 0.67);
+  });
+
+  it('ends the last word 0.25 s late', () => {
+    expectSegment(wordSegment(words, 2, 2.5), 1.4, 0.75);
+  });
+
+  it('does not end the last word past the clip', () => {
+    expectSegment(wordSegment(words, 2, 2), 1.4, 0.6);
+  });
+
+  it('widens a short segment to 0.3 s around its middle', () => {
+    const close = [{start_s: 1, end_s: 1.06}, {start_s: 1.1, end_s: 1.16}, {start_s: 1.2, end_s: 1.26}];
+    expectSegment(wordSegment(close, 1, 2), 0.98, 0.3);
+  });
+
+  it('keeps a widened segment inside the clip', () => {
+    const close = [{start_s: 0, end_s: 0.04}, {start_s: 0.06, end_s: 0.1}];
+    expectSegment(wordSegment(close, 0, 2), 0, 0.3);
   });
 });
 
@@ -104,7 +129,7 @@ describe('micMessage', () => {
     expect(micMessage(new DOMException('denied', 'NotAllowedError'))).toMatch(/blocked/);
   });
 
-  it('explains a browser without recording', () => {
-    expect(micMessage(new TypeError('mediaDevices is undefined'))).toMatch(/not available/);
+  it('says recording is unavailable for any other failure', () => {
+    expect(micMessage(new DOMException('no device', 'NotFoundError'))).toBe(NO_RECORDING);
   });
 });

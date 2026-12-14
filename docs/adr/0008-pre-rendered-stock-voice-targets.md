@@ -36,6 +36,6 @@ in one convention.
   is weak evidence that the clip sounds right. Nobody has listened to all 56 clips.
 - A stock voice is not the learner's voice. The "golden speaker" idea, the learner's own
   voice with a native accent, is future work.
-- CTC word spans are tight (a short word can span 60 ms), so the player pads each word by
-  80 ms.
+- CTC word spans are tight (a short word can span 60 ms), so the player cuts each word at
+  the midpoints of the gaps around it, with at least 0.3 s per word.
 - New sentences need a render, an alignment and a QA pass before they ship.

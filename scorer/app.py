@@ -16,7 +16,7 @@ import soundfile
 from fastapi import FastAPI, Form, Header, HTTPException, Request, UploadFile
 from fastapi.responses import JSONResponse
 
-from scorer import pipeline
+from scorer import pipeline, variants
 from spike.thresholds import SEVEN
 
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024
@@ -67,13 +67,16 @@ def score(request: Request, audio: UploadFile, sentence_id: Annotated[str, Form(
     with INFERENCE:
         words = state.scorer.score(samples, [w["tokens"] for w in sentence])
     return {"sentence_id": sentence_id, "duration_s": round(len(samples) / pipeline.SAMPLE_RATE, 2),
-            "words": [report(i, w["text"], word, state.thresholds)
+            "words": [report(i, w["text"], w["tokens"], word, state.thresholds)
                       for i, (w, word) in enumerate(zip(sentence, words, strict=True))]}
 
 
-def report(index, text, word, thresholds):
-    """One word of the response: its top candidate by score - threshold, and every candidate over threshold."""
-    scored = sorted(({"category": c, "score": s, "threshold": thresholds[c]} for c, s in word.candidates),
+def report(index, text, tokens, word, thresholds):
+    """One word of the response: its top candidate by score - threshold, and every candidate over threshold.
+
+    Candidates at accepted native variants are dropped before either is chosen."""
+    scored = sorted(({"category": c, "score": s, "threshold": thresholds[c]} for i, c, s in word.candidates
+                     if not variants.accepted(tokens, i, c)),
                     key=lambda f: f["score"] - f["threshold"], reverse=True)
     flags = [f for f in scored if f["score"] > f["threshold"]]
     top = scored[0] if scored else dict.fromkeys(("category", "score", "threshold"))

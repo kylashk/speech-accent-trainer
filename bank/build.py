@@ -15,6 +15,7 @@ from pathlib import Path
 
 from huggingface_hub import hf_hub_download
 
+from scorer.variants import accepted
 from spike.gop import candidates
 from spike.recognize import CHECKPOINT
 
@@ -63,7 +64,8 @@ def analyse(sid, primary, text):
             tokens = form.split()
             assert w.strip(".,?!;:").lower() == word and all(t in VOCAB for t in tokens), (sid, k, w)
         words.append({"text": w, "tokens": tokens})
-    counts = Counter(c for w in words for _, c, _ in candidates(w["tokens"]) if c in CATEGORIES)
+    counts = Counter(c for w in words for i, c, _ in candidates(w["tokens"])
+                     if c in CATEGORIES and not accepted(w["tokens"], i, c))
     order = [primary] + [c for c in CATEGORIES if c != primary and counts[c]]
     return words, {c: counts[c] for c in order}
 

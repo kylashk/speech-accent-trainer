@@ -1,8 +1,8 @@
 import {ReactElement, useCallback, useEffect, useRef, useState} from 'react';
 
 import {Attempt, Contrast, createAttempt, createReview, getNext, Next, Rating} from './api';
-import {decode, loadClip, play, startRecording, whole} from './audio';
-import {dueIn, fileNameFor, highlightFor, micMessage, paddedSegment, wordNote} from './coach';
+import {canRecord, decode, loadClip, play, startRecording, whole} from './audio';
+import {dueIn, fileNameFor, highlightFor, micMessage, NO_RECORDING, wordNote, wordSegment} from './coach';
 
 /** The scorer rejects audio over 30 s. */
 const MAX_RECORDING_S = 25;
@@ -33,7 +33,7 @@ export function Practice() {
   const [item, setItem] = useState<Item | null>(null);
   const [step, setStep] = useState<Step>({kind: 'ready'});
   const [selected, setSelected] = useState<number | null>(null);
-  const [micBlocked, setMicBlocked] = useState('');
+  const [micBlocked, setMicBlocked] = useState(() => (canRecord() ? '' : NO_RECORDING));
   const [notice, setNotice] = useState('');
   const [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
@@ -117,12 +117,12 @@ export function Practice() {
     const compare = () => {
       setSelected(index);
       if (!learner) return;
-      const yours = {buffer: learner, ...paddedSegment(scoredWord, learner.duration)};
+      const yours = {buffer: learner, ...wordSegment(words, index, learner.duration)};
       if (!hasTargetWords) {
         play([yours]);
         return;
       }
-      play([{buffer: target, ...paddedSegment(sentence.target_words[index], target.duration)}, yours]);
+      play([{buffer: target, ...wordSegment(sentence.target_words, index, target.duration)}, yours]);
     };
     const className = `word ${mark}${selected === index ? ' selected' : ''}`;
     return <button key={index} type="button" className={className} onClick={compare}>{word.text}</button>;

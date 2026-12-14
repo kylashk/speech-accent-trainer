@@ -46,6 +46,11 @@ export function play(clips: Clip[]): void {
   });
 }
 
+/** mediaDevices is undefined outside secure contexts, whatever the DOM types say. */
+export function canRecord(): boolean {
+  return typeof MediaRecorder === 'function' && typeof navigator.mediaDevices?.getUserMedia === 'function';
+}
+
 /**
  * Starts the microphone and returns a function that stops it and resolves to the recording.
  * Calling that function again returns the same recording.

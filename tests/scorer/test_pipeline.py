@@ -47,7 +47,7 @@ def ffmpeg_decode(path):
 def test_scores_reproduce_spike_gop(scorer, stella, speaker, load_audio):
     audio = load_audio(ROOT / RECORDINGS[speaker])
     words = scorer.score(audio, stella)
-    got = [(w, c, s) for w, word in enumerate(words) for c, s in word.candidates]
+    got = [(w, c, s) for w, word in enumerate(words) for _, c, s in word.candidates]
     rows = [json.loads(line) for line in open(ROOT / "results/spike_gop_scores.jsonl")]
     want = [(r["word_idx"], r["category"], r["score"]) for r in rows
             if r["speaker"] == speaker and r["category"] in SEVEN]
@@ -73,7 +73,7 @@ def test_decode_browser_formats(scorer, stella, name):
     audio = pipeline.decode((FIXTURES / name).read_bytes())
     assert len(audio) / 16000 == pytest.approx(6.0, abs=0.05)
     words = scorer.score(audio, stella[:3])
-    assert len(words) == 3 and [c for c, _ in words[0].candidates] == ["i/ɪ", "final devoicing"]
+    assert len(words) == 3 and [c for _, c, _ in words[0].candidates] == ["i/ɪ", "final devoicing"]
 
 
 def test_decode_rejects_garbage():

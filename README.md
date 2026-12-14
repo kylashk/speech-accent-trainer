@@ -23,7 +23,8 @@ what they found. The history is in the commits.
 5. You rate the contrast Again, Hard, Good or Easy. That rating schedules the next review
    of the contrast, not of the sentence.
 
-The progress page shows each contrast's strength and when it is next due.
+The progress page shows, for each contrast, the scheduler's estimate that you would get it
+right a week from now, and when it is next due.
 
 ## Why the model suggests instead of grading
 
@@ -128,10 +129,6 @@ calibration data ([ADR 0009](docs/adr/0009-archive-data-is-demo-only.md)).
    are real, the model is better than 45 to 53%; if not, the gate is too loose.
 3. **Use the learner's ratings as labels.** Every rating next to a set of flags is a
    judgement on those flags, so per-learner thresholds can adapt from them.
-4. **Accept more native variants.** California raises ɪ before "ng" and æ before nasals
-   ("thing", "hand"), and the scorer still checks those positions.
-5. **Fix the progress page's strength.** It reads 100% right after any rating, even Again,
-   because retrievability is computed at elapsed time zero.
-6. **A detector for r/ɹ and vowel reduction.** Posteriors from this model cannot see them;
+4. **A detector for r/ɹ and vowel reduction.** Posteriors from this model cannot see them;
    formant or duration measures might.
-7. **The golden speaker:** the learner's own voice with a native accent as the target.
+5. **The golden speaker:** the learner's own voice with a native accent as the target.

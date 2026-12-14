@@ -43,10 +43,11 @@ class Card < ApplicationRecord
   end
 
   private
+    # Chance of recall a week from now. Right after a review, recall now is always 100%.
     def strength
       return 0 if state_new?
 
-      elapsed_days = (Time.current - last_review) / 1.day.to_i
-      (SCHEDULER.forgetting_curve(elapsed_days, stability) * 100).round
+      days_since_review = Time.current.to_datetime - last_review.to_datetime
+      (SCHEDULER.forgetting_curve(days_since_review + 7, stability) * 100).round
     end
 end
