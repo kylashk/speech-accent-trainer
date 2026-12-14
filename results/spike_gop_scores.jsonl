@@ -1,0 +1,1920 @@
+{"speaker": "russian1", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -2.625}
+{"speaker": "russian1", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": 3.531}
+{"speaker": "russian1", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -2.13}
+{"speaker": "russian1", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -0.69}
+{"speaker": "russian1", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -2.599}
+{"speaker": "russian1", "group": "russian", "word_idx": 4, "category": "h/x", "score": -1.002}
+{"speaker": "russian1", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -3.275}
+{"speaker": "russian1", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -4.033}
+{"speaker": "russian1", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -4.265}
+{"speaker": "russian1", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -3.268}
+{"speaker": "russian1", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -2.071}
+{"speaker": "russian1", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -3.509}
+{"speaker": "russian1", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": -0.74}
+{"speaker": "russian1", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": -0.725}
+{"speaker": "russian1", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -0.367}
+{"speaker": "russian1", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": 0.155}
+{"speaker": "russian1", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": 0.839}
+{"speaker": "russian1", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": 2.738}
+{"speaker": "russian1", "group": "russian", "word_idx": 9, "category": "w/v", "score": -0.381}
+{"speaker": "russian1", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -3.268}
+{"speaker": "russian1", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": 3.25}
+{"speaker": "russian1", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -3.142}
+{"speaker": "russian1", "group": "russian", "word_idx": 10, "category": "h/x", "score": -3.198}
+{"speaker": "russian1", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -3.544}
+{"speaker": "russian1", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -4.166}
+{"speaker": "russian1", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -2.539}
+{"speaker": "russian1", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -2.072}
+{"speaker": "russian1", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -4.281}
+{"speaker": "russian1", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -3.103}
+{"speaker": "russian1", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": 2.834}
+{"speaker": "russian1", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": 1.582}
+{"speaker": "russian1", "group": "russian", "word_idx": 16, "category": "w/v", "score": -1.47}
+{"speaker": "russian1", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -0.982}
+{"speaker": "russian1", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -4.149}
+{"speaker": "russian1", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -2.029}
+{"speaker": "russian1", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -1.956}
+{"speaker": "russian1", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -0.433}
+{"speaker": "russian1", "group": "russian", "word_idx": 20, "category": "w/v", "score": -7.699}
+{"speaker": "russian1", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -1.717}
+{"speaker": "russian1", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": 1.199}
+{"speaker": "russian1", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -2.004}
+{"speaker": "russian1", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": 0.477}
+{"speaker": "russian1", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 1.485}
+{"speaker": "russian1", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 1.488}
+{"speaker": "russian1", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -1.534}
+{"speaker": "russian1", "group": "russian", "word_idx": 23, "category": "w/v", "score": -5.544}
+{"speaker": "russian1", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -1.481}
+{"speaker": "russian1", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -1.853}
+{"speaker": "russian1", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -1.222}
+{"speaker": "russian1", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -4.825}
+{"speaker": "russian1", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -4.611}
+{"speaker": "russian1", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": 0.704}
+{"speaker": "russian1", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -3.91}
+{"speaker": "russian1", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": 0.59}
+{"speaker": "russian1", "group": "russian", "word_idx": 31, "category": "h/x", "score": 1.671}
+{"speaker": "russian1", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -6.131}
+{"speaker": "russian1", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -3.694}
+{"speaker": "russian1", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.384}
+{"speaker": "russian1", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -1.652}
+{"speaker": "russian1", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -4.307}
+{"speaker": "russian1", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -5.505}
+{"speaker": "russian1", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -1.406}
+{"speaker": "russian1", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -5.646}
+{"speaker": "russian1", "group": "russian", "word_idx": 34, "category": "w/v", "score": -1.729}
+{"speaker": "russian1", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -1.522}
+{"speaker": "russian1", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -2.621}
+{"speaker": "russian1", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": 0.116}
+{"speaker": "russian1", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -3.547}
+{"speaker": "russian1", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -3.026}
+{"speaker": "russian1", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -2.512}
+{"speaker": "russian1", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -4.647}
+{"speaker": "russian1", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -3.558}
+{"speaker": "russian1", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -2.032}
+{"speaker": "russian1", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": 0.563}
+{"speaker": "russian1", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": 3.445}
+{"speaker": "russian1", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -4.125}
+{"speaker": "russian1", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -0.848}
+{"speaker": "russian1", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": 0.673}
+{"speaker": "russian1", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -1.465}
+{"speaker": "russian1", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -1.465}
+{"speaker": "russian1", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": 2.129}
+{"speaker": "russian1", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -2.943}
+{"speaker": "russian1", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": 0.532}
+{"speaker": "russian1", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -2.349}
+{"speaker": "russian1", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -3.078}
+{"speaker": "russian1", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": 1.556}
+{"speaker": "russian1", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -0.786}
+{"speaker": "russian1", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": 2.671}
+{"speaker": "russian1", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 2.151}
+{"speaker": "russian1", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": 2.028}
+{"speaker": "russian1", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": 3.339}
+{"speaker": "russian1", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -3.77}
+{"speaker": "russian1", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": 1.483}
+{"speaker": "russian1", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": 3.034}
+{"speaker": "russian1", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -4.081}
+{"speaker": "russian1", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": 3.817}
+{"speaker": "russian1", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -3.719}
+{"speaker": "russian1", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -3.084}
+{"speaker": "russian1", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -2.737}
+{"speaker": "russian1", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -3.215}
+{"speaker": "russian1", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": 0.668}
+{"speaker": "russian1", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": 1.978}
+{"speaker": "russian1", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": 0.575}
+{"speaker": "russian1", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": 3.664}
+{"speaker": "russian1", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -3.986}
+{"speaker": "russian1", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -6.347}
+{"speaker": "russian1", "group": "russian", "word_idx": 59, "category": "w/v", "score": -3.093}
+{"speaker": "russian1", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -2.116}
+{"speaker": "russian1", "group": "russian", "word_idx": 60, "category": "w/v", "score": -2.379}
+{"speaker": "russian1", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -2.843}
+{"speaker": "russian1", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -2.085}
+{"speaker": "russian1", "group": "russian", "word_idx": 63, "category": "h/x", "score": -2.242}
+{"speaker": "russian1", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.104}
+{"speaker": "russian1", "group": "russian", "word_idx": 64, "category": "w/v", "score": -5.69}
+{"speaker": "russian1", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -3.569}
+{"speaker": "russian1", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -3.129}
+{"speaker": "russian1", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -3.062}
+{"speaker": "russian1", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.309}
+{"speaker": "russian1", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -2.79}
+{"speaker": "russian1", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.916}
+{"speaker": "russian12", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -0.936}
+{"speaker": "russian12", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": 2.546}
+{"speaker": "russian12", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -1.068}
+{"speaker": "russian12", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -3.109}
+{"speaker": "russian12", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -3.168}
+{"speaker": "russian12", "group": "russian", "word_idx": 4, "category": "h/x", "score": 2.381}
+{"speaker": "russian12", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -4.13}
+{"speaker": "russian12", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -6.214}
+{"speaker": "russian12", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -3.176}
+{"speaker": "russian12", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -2.596}
+{"speaker": "russian12", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -4.218}
+{"speaker": "russian12", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": 0.566}
+{"speaker": "russian12", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": 4.667}
+{"speaker": "russian12", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": 1.99}
+{"speaker": "russian12", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": 5.012}
+{"speaker": "russian12", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -4.004}
+{"speaker": "russian12", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -2.011}
+{"speaker": "russian12", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -0.843}
+{"speaker": "russian12", "group": "russian", "word_idx": 9, "category": "w/v", "score": 4.526}
+{"speaker": "russian12", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -3.764}
+{"speaker": "russian12", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": 2.474}
+{"speaker": "russian12", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": 0.972}
+{"speaker": "russian12", "group": "russian", "word_idx": 10, "category": "h/x", "score": -2.062}
+{"speaker": "russian12", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -4.814}
+{"speaker": "russian12", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -3.509}
+{"speaker": "russian12", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": 0.322}
+{"speaker": "russian12", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": 2.296}
+{"speaker": "russian12", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -2.833}
+{"speaker": "russian12", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -3.735}
+{"speaker": "russian12", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -1.118}
+{"speaker": "russian12", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -4.142}
+{"speaker": "russian12", "group": "russian", "word_idx": 16, "category": "w/v", "score": -7.221}
+{"speaker": "russian12", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -4.161}
+{"speaker": "russian12", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -2.658}
+{"speaker": "russian12", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -2.234}
+{"speaker": "russian12", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -2.099}
+{"speaker": "russian12", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -3.483}
+{"speaker": "russian12", "group": "russian", "word_idx": 20, "category": "w/v", "score": -7.479}
+{"speaker": "russian12", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -3.404}
+{"speaker": "russian12", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -0.921}
+{"speaker": "russian12", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -4.201}
+{"speaker": "russian12", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": 0.478}
+{"speaker": "russian12", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 0.594}
+{"speaker": "russian12", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 2.313}
+{"speaker": "russian12", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -2.628}
+{"speaker": "russian12", "group": "russian", "word_idx": 23, "category": "w/v", "score": -4.686}
+{"speaker": "russian12", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -4.689}
+{"speaker": "russian12", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": 0.729}
+{"speaker": "russian12", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -4.071}
+{"speaker": "russian12", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -4.192}
+{"speaker": "russian12", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -5.752}
+{"speaker": "russian12", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": 0.973}
+{"speaker": "russian12", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -2.291}
+{"speaker": "russian12", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": 2.454}
+{"speaker": "russian12", "group": "russian", "word_idx": 31, "category": "h/x", "score": -7.398}
+{"speaker": "russian12", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -4.641}
+{"speaker": "russian12", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -3.389}
+{"speaker": "russian12", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -1.571}
+{"speaker": "russian12", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -4.628}
+{"speaker": "russian12", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -2.757}
+{"speaker": "russian12", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -3.465}
+{"speaker": "russian12", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.063}
+{"speaker": "russian12", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": 1.37}
+{"speaker": "russian12", "group": "russian", "word_idx": 34, "category": "w/v", "score": 1.864}
+{"speaker": "russian12", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": 2.395}
+{"speaker": "russian12", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": 3.209}
+{"speaker": "russian12", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": 2.798}
+{"speaker": "russian12", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -3.046}
+{"speaker": "russian12", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -3.153}
+{"speaker": "russian12", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -4.09}
+{"speaker": "russian12", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -4.608}
+{"speaker": "russian12", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.952}
+{"speaker": "russian12", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -2.654}
+{"speaker": "russian12", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -0.531}
+{"speaker": "russian12", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": 2.561}
+{"speaker": "russian12", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -4.163}
+{"speaker": "russian12", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -2.102}
+{"speaker": "russian12", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": 1.519}
+{"speaker": "russian12", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -2.955}
+{"speaker": "russian12", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -2.955}
+{"speaker": "russian12", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -0.991}
+{"speaker": "russian12", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": 3.406}
+{"speaker": "russian12", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -2.383}
+{"speaker": "russian12", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -1.789}
+{"speaker": "russian12", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -3.454}
+{"speaker": "russian12", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -0.357}
+{"speaker": "russian12", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -2.333}
+{"speaker": "russian12", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": 0.217}
+{"speaker": "russian12", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 4.394}
+{"speaker": "russian12", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": 0.35}
+{"speaker": "russian12", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": 4.675}
+{"speaker": "russian12", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.338}
+{"speaker": "russian12", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -1.872}
+{"speaker": "russian12", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -0.16}
+{"speaker": "russian12", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -4.535}
+{"speaker": "russian12", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": 3.375}
+{"speaker": "russian12", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -1.116}
+{"speaker": "russian12", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": 1.02}
+{"speaker": "russian12", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -2.901}
+{"speaker": "russian12", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -2.799}
+{"speaker": "russian12", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -2.437}
+{"speaker": "russian12", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": 0.234}
+{"speaker": "russian12", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": 1.122}
+{"speaker": "russian12", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": 3.009}
+{"speaker": "russian12", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -4.397}
+{"speaker": "russian12", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -3.802}
+{"speaker": "russian12", "group": "russian", "word_idx": 59, "category": "w/v", "score": 1.857}
+{"speaker": "russian12", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": 2.728}
+{"speaker": "russian12", "group": "russian", "word_idx": 60, "category": "w/v", "score": 3.837}
+{"speaker": "russian12", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -3.405}
+{"speaker": "russian12", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": 0.173}
+{"speaker": "russian12", "group": "russian", "word_idx": 63, "category": "h/x", "score": -2.084}
+{"speaker": "russian12", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -3.122}
+{"speaker": "russian12", "group": "russian", "word_idx": 64, "category": "w/v", "score": 2.623}
+{"speaker": "russian12", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -2.943}
+{"speaker": "russian12", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -0.472}
+{"speaker": "russian12", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": 1.755}
+{"speaker": "russian12", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": 2.049}
+{"speaker": "russian12", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -2.41}
+{"speaker": "russian12", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.618}
+{"speaker": "russian14", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -4.362}
+{"speaker": "russian14", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": -2.697}
+{"speaker": "russian14", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -1.26}
+{"speaker": "russian14", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -0.372}
+{"speaker": "russian14", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -2.929}
+{"speaker": "russian14", "group": "russian", "word_idx": 4, "category": "h/x", "score": -5.966}
+{"speaker": "russian14", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -4.213}
+{"speaker": "russian14", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -7.137}
+{"speaker": "russian14", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -5.592}
+{"speaker": "russian14", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -2.894}
+{"speaker": "russian14", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -0.769}
+{"speaker": "russian14", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -4.232}
+{"speaker": "russian14", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": -1.927}
+{"speaker": "russian14", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": -2.44}
+{"speaker": "russian14", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": 1.864}
+{"speaker": "russian14", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -3.845}
+{"speaker": "russian14", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -3.094}
+{"speaker": "russian14", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -2.585}
+{"speaker": "russian14", "group": "russian", "word_idx": 9, "category": "w/v", "score": 0.944}
+{"speaker": "russian14", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -3.001}
+{"speaker": "russian14", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": -2.93}
+{"speaker": "russian14", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": 0.524}
+{"speaker": "russian14", "group": "russian", "word_idx": 10, "category": "h/x", "score": 1.002}
+{"speaker": "russian14", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -5.799}
+{"speaker": "russian14", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -5.793}
+{"speaker": "russian14", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.208}
+{"speaker": "russian14", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -3.409}
+{"speaker": "russian14", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -6.064}
+{"speaker": "russian14", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -3.921}
+{"speaker": "russian14", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -1.39}
+{"speaker": "russian14", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -4.853}
+{"speaker": "russian14", "group": "russian", "word_idx": 16, "category": "w/v", "score": -7.8}
+{"speaker": "russian14", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -0.799}
+{"speaker": "russian14", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -6.105}
+{"speaker": "russian14", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -2.395}
+{"speaker": "russian14", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -3.079}
+{"speaker": "russian14", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -2.646}
+{"speaker": "russian14", "group": "russian", "word_idx": 20, "category": "w/v", "score": -8.632}
+{"speaker": "russian14", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -1.604}
+{"speaker": "russian14", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -3.945}
+{"speaker": "russian14", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -4.375}
+{"speaker": "russian14", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -1.685}
+{"speaker": "russian14", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -4.295}
+{"speaker": "russian14", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -6.105}
+{"speaker": "russian14", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.939}
+{"speaker": "russian14", "group": "russian", "word_idx": 23, "category": "w/v", "score": -8.245}
+{"speaker": "russian14", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -7.258}
+{"speaker": "russian14", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -4.14}
+{"speaker": "russian14", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -5.17}
+{"speaker": "russian14", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -4.897}
+{"speaker": "russian14", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -5.169}
+{"speaker": "russian14", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": -0.331}
+{"speaker": "russian14", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": 2.791}
+{"speaker": "russian14", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -0.652}
+{"speaker": "russian14", "group": "russian", "word_idx": 31, "category": "h/x", "score": -1.991}
+{"speaker": "russian14", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -3.669}
+{"speaker": "russian14", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -6.081}
+{"speaker": "russian14", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -1.169}
+{"speaker": "russian14", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -3.114}
+{"speaker": "russian14", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -3.994}
+{"speaker": "russian14", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -4.789}
+{"speaker": "russian14", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.988}
+{"speaker": "russian14", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -6.214}
+{"speaker": "russian14", "group": "russian", "word_idx": 34, "category": "w/v", "score": -0.234}
+{"speaker": "russian14", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -1.566}
+{"speaker": "russian14", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -4.104}
+{"speaker": "russian14", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -5.691}
+{"speaker": "russian14", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -0.492}
+{"speaker": "russian14", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -3.341}
+{"speaker": "russian14", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -2.972}
+{"speaker": "russian14", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -4.735}
+{"speaker": "russian14", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.761}
+{"speaker": "russian14", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -3.497}
+{"speaker": "russian14", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -1.102}
+{"speaker": "russian14", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": 2.309}
+{"speaker": "russian14", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -6.046}
+{"speaker": "russian14", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -2.876}
+{"speaker": "russian14", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": -4.224}
+{"speaker": "russian14", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -1.392}
+{"speaker": "russian14", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -1.392}
+{"speaker": "russian14", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -4.249}
+{"speaker": "russian14", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -5.816}
+{"speaker": "russian14", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": 2.456}
+{"speaker": "russian14", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -2.517}
+{"speaker": "russian14", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -2.576}
+{"speaker": "russian14", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -1.009}
+{"speaker": "russian14", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -2.848}
+{"speaker": "russian14", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -5.799}
+{"speaker": "russian14", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": -1.666}
+{"speaker": "russian14", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": -1.727}
+{"speaker": "russian14", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": -4.098}
+{"speaker": "russian14", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.496}
+{"speaker": "russian14", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -3.015}
+{"speaker": "russian14", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -3.408}
+{"speaker": "russian14", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -3.764}
+{"speaker": "russian14", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -3.764}
+{"speaker": "russian14", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -4.345}
+{"speaker": "russian14", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -3.926}
+{"speaker": "russian14", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -6.18}
+{"speaker": "russian14", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -2.609}
+{"speaker": "russian14", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -5.891}
+{"speaker": "russian14", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": -1.656}
+{"speaker": "russian14", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -3.595}
+{"speaker": "russian14", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -4.036}
+{"speaker": "russian14", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -4.429}
+{"speaker": "russian14", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -3.848}
+{"speaker": "russian14", "group": "russian", "word_idx": 59, "category": "w/v", "score": 6.1}
+{"speaker": "russian14", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -0.153}
+{"speaker": "russian14", "group": "russian", "word_idx": 60, "category": "w/v", "score": 4.285}
+{"speaker": "russian14", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -4.198}
+{"speaker": "russian14", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -2.742}
+{"speaker": "russian14", "group": "russian", "word_idx": 63, "category": "h/x", "score": -1.359}
+{"speaker": "russian14", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.443}
+{"speaker": "russian14", "group": "russian", "word_idx": 64, "category": "w/v", "score": -1.268}
+{"speaker": "russian14", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -3.139}
+{"speaker": "russian14", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -3.342}
+{"speaker": "russian14", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -1.939}
+{"speaker": "russian14", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.799}
+{"speaker": "russian14", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -5.558}
+{"speaker": "russian14", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.436}
+{"speaker": "russian18", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -2.382}
+{"speaker": "russian18", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": 0.786}
+{"speaker": "russian18", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -2.286}
+{"speaker": "russian18", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -1.144}
+{"speaker": "russian18", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -3.846}
+{"speaker": "russian18", "group": "russian", "word_idx": 4, "category": "h/x", "score": -5.7}
+{"speaker": "russian18", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -3.906}
+{"speaker": "russian18", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -5.944}
+{"speaker": "russian18", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -6.4}
+{"speaker": "russian18", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -3.011}
+{"speaker": "russian18", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -0.645}
+{"speaker": "russian18", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -3.535}
+{"speaker": "russian18", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": 2.142}
+{"speaker": "russian18", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": -0.399}
+{"speaker": "russian18", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -0.492}
+{"speaker": "russian18", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -4.691}
+{"speaker": "russian18", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -4.21}
+{"speaker": "russian18", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -2.19}
+{"speaker": "russian18", "group": "russian", "word_idx": 9, "category": "w/v", "score": -6.329}
+{"speaker": "russian18", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -4.114}
+{"speaker": "russian18", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": -4.759}
+{"speaker": "russian18", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -0.215}
+{"speaker": "russian18", "group": "russian", "word_idx": 10, "category": "h/x", "score": -2.353}
+{"speaker": "russian18", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -4.878}
+{"speaker": "russian18", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -6.441}
+{"speaker": "russian18", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.185}
+{"speaker": "russian18", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -4.432}
+{"speaker": "russian18", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -5.303}
+{"speaker": "russian18", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -4.798}
+{"speaker": "russian18", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -0.335}
+{"speaker": "russian18", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -3.798}
+{"speaker": "russian18", "group": "russian", "word_idx": 16, "category": "w/v", "score": -7.218}
+{"speaker": "russian18", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -2.384}
+{"speaker": "russian18", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -7.092}
+{"speaker": "russian18", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -1.832}
+{"speaker": "russian18", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -1.991}
+{"speaker": "russian18", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -2.884}
+{"speaker": "russian18", "group": "russian", "word_idx": 20, "category": "w/v", "score": -7.233}
+{"speaker": "russian18", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -1.716}
+{"speaker": "russian18", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -2.657}
+{"speaker": "russian18", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -4.115}
+{"speaker": "russian18", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -0.756}
+{"speaker": "russian18", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 2.149}
+{"speaker": "russian18", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 3.808}
+{"speaker": "russian18", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -3.498}
+{"speaker": "russian18", "group": "russian", "word_idx": 23, "category": "w/v", "score": -4.607}
+{"speaker": "russian18", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -4.93}
+{"speaker": "russian18", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -2.869}
+{"speaker": "russian18", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -3.911}
+{"speaker": "russian18", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -4.318}
+{"speaker": "russian18", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -5.5}
+{"speaker": "russian18", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": 0.88}
+{"speaker": "russian18", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -2.232}
+{"speaker": "russian18", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -2.233}
+{"speaker": "russian18", "group": "russian", "word_idx": 31, "category": "h/x", "score": 1.831}
+{"speaker": "russian18", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -5.565}
+{"speaker": "russian18", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -6.033}
+{"speaker": "russian18", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.316}
+{"speaker": "russian18", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -6.327}
+{"speaker": "russian18", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -3.732}
+{"speaker": "russian18", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -5.99}
+{"speaker": "russian18", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.934}
+{"speaker": "russian18", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -2.622}
+{"speaker": "russian18", "group": "russian", "word_idx": 34, "category": "w/v", "score": -4.98}
+{"speaker": "russian18", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": 1.295}
+{"speaker": "russian18", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -4.171}
+{"speaker": "russian18", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -4.677}
+{"speaker": "russian18", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -1.275}
+{"speaker": "russian18", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -2.311}
+{"speaker": "russian18", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -5.194}
+{"speaker": "russian18", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -2.521}
+{"speaker": "russian18", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -3.327}
+{"speaker": "russian18", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -1.32}
+{"speaker": "russian18", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": 1.234}
+{"speaker": "russian18", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": 0.651}
+{"speaker": "russian18", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -5.971}
+{"speaker": "russian18", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -3.975}
+{"speaker": "russian18", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": -0.811}
+{"speaker": "russian18", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -3.526}
+{"speaker": "russian18", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -3.526}
+{"speaker": "russian18", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -4.633}
+{"speaker": "russian18", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -5.524}
+{"speaker": "russian18", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -2.856}
+{"speaker": "russian18", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -3.699}
+{"speaker": "russian18", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -3.492}
+{"speaker": "russian18", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": 1.812}
+{"speaker": "russian18", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -1.596}
+{"speaker": "russian18", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -4.669}
+{"speaker": "russian18", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 3.386}
+{"speaker": "russian18", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": 0.565}
+{"speaker": "russian18", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": -0.127}
+{"speaker": "russian18", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.741}
+{"speaker": "russian18", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -2.406}
+{"speaker": "russian18", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -2.163}
+{"speaker": "russian18", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -4.91}
+{"speaker": "russian18", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -4.473}
+{"speaker": "russian18", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -4.408}
+{"speaker": "russian18", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": 0.248}
+{"speaker": "russian18", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -6.236}
+{"speaker": "russian18", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -1.393}
+{"speaker": "russian18", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -3.456}
+{"speaker": "russian18", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": -1.501}
+{"speaker": "russian18", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -2.827}
+{"speaker": "russian18", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -2.069}
+{"speaker": "russian18", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -3.727}
+{"speaker": "russian18", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -5.594}
+{"speaker": "russian18", "group": "russian", "word_idx": 59, "category": "w/v", "score": -1.722}
+{"speaker": "russian18", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -2.077}
+{"speaker": "russian18", "group": "russian", "word_idx": 60, "category": "w/v", "score": -5.618}
+{"speaker": "russian18", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": 0.025}
+{"speaker": "russian18", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -0.124}
+{"speaker": "russian18", "group": "russian", "word_idx": 63, "category": "h/x", "score": -0.723}
+{"speaker": "russian18", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.778}
+{"speaker": "russian18", "group": "russian", "word_idx": 64, "category": "w/v", "score": -4.901}
+{"speaker": "russian18", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -2.616}
+{"speaker": "russian18", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -1.139}
+{"speaker": "russian18", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -2.748}
+{"speaker": "russian18", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -3.339}
+{"speaker": "russian18", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -5.665}
+{"speaker": "russian18", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -5.975}
+{"speaker": "russian20", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -3.651}
+{"speaker": "russian20", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": -2.603}
+{"speaker": "russian20", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -2.633}
+{"speaker": "russian20", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -2.722}
+{"speaker": "russian20", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -4.762}
+{"speaker": "russian20", "group": "russian", "word_idx": 4, "category": "h/x", "score": -6.376}
+{"speaker": "russian20", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -5.445}
+{"speaker": "russian20", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -7.074}
+{"speaker": "russian20", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -7.228}
+{"speaker": "russian20", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -3.643}
+{"speaker": "russian20", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -3.573}
+{"speaker": "russian20", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -4.924}
+{"speaker": "russian20", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": -1.411}
+{"speaker": "russian20", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": -3.533}
+{"speaker": "russian20", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -0.706}
+{"speaker": "russian20", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -3.832}
+{"speaker": "russian20", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -4.3}
+{"speaker": "russian20", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -3.7}
+{"speaker": "russian20", "group": "russian", "word_idx": 9, "category": "w/v", "score": -3.847}
+{"speaker": "russian20", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -3.389}
+{"speaker": "russian20", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": -3.484}
+{"speaker": "russian20", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": 1.102}
+{"speaker": "russian20", "group": "russian", "word_idx": 10, "category": "h/x", "score": -3.867}
+{"speaker": "russian20", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -5.168}
+{"speaker": "russian20", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -6.39}
+{"speaker": "russian20", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.323}
+{"speaker": "russian20", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -3.902}
+{"speaker": "russian20", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -6.802}
+{"speaker": "russian20", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -4.484}
+{"speaker": "russian20", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -3.396}
+{"speaker": "russian20", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.61}
+{"speaker": "russian20", "group": "russian", "word_idx": 16, "category": "w/v", "score": -6.471}
+{"speaker": "russian20", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -0.219}
+{"speaker": "russian20", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -6.751}
+{"speaker": "russian20", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -2.233}
+{"speaker": "russian20", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -2.936}
+{"speaker": "russian20", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -5.371}
+{"speaker": "russian20", "group": "russian", "word_idx": 20, "category": "w/v", "score": -7.101}
+{"speaker": "russian20", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -1.523}
+{"speaker": "russian20", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -0.971}
+{"speaker": "russian20", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -2.078}
+{"speaker": "russian20", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -3.402}
+{"speaker": "russian20", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -4.505}
+{"speaker": "russian20", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -4.355}
+{"speaker": "russian20", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -5.627}
+{"speaker": "russian20", "group": "russian", "word_idx": 23, "category": "w/v", "score": -6.195}
+{"speaker": "russian20", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -6.036}
+{"speaker": "russian20", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -4.271}
+{"speaker": "russian20", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -5.003}
+{"speaker": "russian20", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -3.351}
+{"speaker": "russian20", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -5.394}
+{"speaker": "russian20", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": -0.515}
+{"speaker": "russian20", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -1.507}
+{"speaker": "russian20", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -4.227}
+{"speaker": "russian20", "group": "russian", "word_idx": 31, "category": "h/x", "score": -7.472}
+{"speaker": "russian20", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -4.145}
+{"speaker": "russian20", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -6.433}
+{"speaker": "russian20", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.448}
+{"speaker": "russian20", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -6.034}
+{"speaker": "russian20", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -4.549}
+{"speaker": "russian20", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -6.377}
+{"speaker": "russian20", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.502}
+{"speaker": "russian20", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -6.349}
+{"speaker": "russian20", "group": "russian", "word_idx": 34, "category": "w/v", "score": -6.91}
+{"speaker": "russian20", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -0.983}
+{"speaker": "russian20", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -1.243}
+{"speaker": "russian20", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -3.018}
+{"speaker": "russian20", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -4.675}
+{"speaker": "russian20", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -3.964}
+{"speaker": "russian20", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -4.377}
+{"speaker": "russian20", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -3.952}
+{"speaker": "russian20", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -6.01}
+{"speaker": "russian20", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -3.369}
+{"speaker": "russian20", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -3.2}
+{"speaker": "russian20", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": -0.012}
+{"speaker": "russian20", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -6.817}
+{"speaker": "russian20", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -2.937}
+{"speaker": "russian20", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": -4.258}
+{"speaker": "russian20", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -3.675}
+{"speaker": "russian20", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -3.675}
+{"speaker": "russian20", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -5.598}
+{"speaker": "russian20", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -6.6}
+{"speaker": "russian20", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -3.225}
+{"speaker": "russian20", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -4.951}
+{"speaker": "russian20", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -5.448}
+{"speaker": "russian20", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -1.566}
+{"speaker": "russian20", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -1.276}
+{"speaker": "russian20", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -5.882}
+{"speaker": "russian20", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": -1.324}
+{"speaker": "russian20", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": -2.532}
+{"speaker": "russian20", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": -1.696}
+{"speaker": "russian20", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.196}
+{"speaker": "russian20", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -4.55}
+{"speaker": "russian20", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -4.357}
+{"speaker": "russian20", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -3.699}
+{"speaker": "russian20", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -3.392}
+{"speaker": "russian20", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -6.971}
+{"speaker": "russian20", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -1.917}
+{"speaker": "russian20", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -6.949}
+{"speaker": "russian20", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -2.941}
+{"speaker": "russian20", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -2.63}
+{"speaker": "russian20", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": -2.413}
+{"speaker": "russian20", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -4.883}
+{"speaker": "russian20", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -4.647}
+{"speaker": "russian20", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -3.244}
+{"speaker": "russian20", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -5.736}
+{"speaker": "russian20", "group": "russian", "word_idx": 59, "category": "w/v", "score": -5.485}
+{"speaker": "russian20", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -1.126}
+{"speaker": "russian20", "group": "russian", "word_idx": 60, "category": "w/v", "score": -5.569}
+{"speaker": "russian20", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -5.184}
+{"speaker": "russian20", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -2.441}
+{"speaker": "russian20", "group": "russian", "word_idx": 63, "category": "h/x", "score": -5.743}
+{"speaker": "russian20", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.791}
+{"speaker": "russian20", "group": "russian", "word_idx": 64, "category": "w/v", "score": -6.705}
+{"speaker": "russian20", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -3.684}
+{"speaker": "russian20", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -2.907}
+{"speaker": "russian20", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -2.974}
+{"speaker": "russian20", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.66}
+{"speaker": "russian20", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -5.789}
+{"speaker": "russian20", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.458}
+{"speaker": "russian23", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -3.866}
+{"speaker": "russian23", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": -1.581}
+{"speaker": "russian23", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": 0.305}
+{"speaker": "russian23", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -3.289}
+{"speaker": "russian23", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -3.592}
+{"speaker": "russian23", "group": "russian", "word_idx": 4, "category": "h/x", "score": -5.822}
+{"speaker": "russian23", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -6.509}
+{"speaker": "russian23", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -7.111}
+{"speaker": "russian23", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -7.525}
+{"speaker": "russian23", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -0.441}
+{"speaker": "russian23", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": 1.245}
+{"speaker": "russian23", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -5.147}
+{"speaker": "russian23", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": -2.141}
+{"speaker": "russian23", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": -1.146}
+{"speaker": "russian23", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -1.31}
+{"speaker": "russian23", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -4.802}
+{"speaker": "russian23", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -0.583}
+{"speaker": "russian23", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -1.892}
+{"speaker": "russian23", "group": "russian", "word_idx": 9, "category": "w/v", "score": -5.248}
+{"speaker": "russian23", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -6.062}
+{"speaker": "russian23", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": -1.715}
+{"speaker": "russian23", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -3.23}
+{"speaker": "russian23", "group": "russian", "word_idx": 10, "category": "h/x", "score": -7.391}
+{"speaker": "russian23", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -6.451}
+{"speaker": "russian23", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -6.049}
+{"speaker": "russian23", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.286}
+{"speaker": "russian23", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -5.763}
+{"speaker": "russian23", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -6.759}
+{"speaker": "russian23", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -5.496}
+{"speaker": "russian23", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -0.381}
+{"speaker": "russian23", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.69}
+{"speaker": "russian23", "group": "russian", "word_idx": 16, "category": "w/v", "score": -6.994}
+{"speaker": "russian23", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -6.254}
+{"speaker": "russian23", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -6.355}
+{"speaker": "russian23", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -1.108}
+{"speaker": "russian23", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -4.335}
+{"speaker": "russian23", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -3.732}
+{"speaker": "russian23", "group": "russian", "word_idx": 20, "category": "w/v", "score": -8.886}
+{"speaker": "russian23", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -3.437}
+{"speaker": "russian23", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -4.629}
+{"speaker": "russian23", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -4.399}
+{"speaker": "russian23", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -3.161}
+{"speaker": "russian23", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 3.562}
+{"speaker": "russian23", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 1.138}
+{"speaker": "russian23", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -5.493}
+{"speaker": "russian23", "group": "russian", "word_idx": 23, "category": "w/v", "score": -7.799}
+{"speaker": "russian23", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -5.353}
+{"speaker": "russian23", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -4.38}
+{"speaker": "russian23", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -4.242}
+{"speaker": "russian23", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -3.651}
+{"speaker": "russian23", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -3.322}
+{"speaker": "russian23", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": -1.051}
+{"speaker": "russian23", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -4.308}
+{"speaker": "russian23", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -0.214}
+{"speaker": "russian23", "group": "russian", "word_idx": 31, "category": "h/x", "score": -7.085}
+{"speaker": "russian23", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -4.276}
+{"speaker": "russian23", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -6.387}
+{"speaker": "russian23", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.984}
+{"speaker": "russian23", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -6.251}
+{"speaker": "russian23", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -4.088}
+{"speaker": "russian23", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -5.808}
+{"speaker": "russian23", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.538}
+{"speaker": "russian23", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -3.772}
+{"speaker": "russian23", "group": "russian", "word_idx": 34, "category": "w/v", "score": -6.159}
+{"speaker": "russian23", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -1.734}
+{"speaker": "russian23", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -3.96}
+{"speaker": "russian23", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -5.43}
+{"speaker": "russian23", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -5.055}
+{"speaker": "russian23", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -4.008}
+{"speaker": "russian23", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -4.955}
+{"speaker": "russian23", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -3.959}
+{"speaker": "russian23", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.856}
+{"speaker": "russian23", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -4.733}
+{"speaker": "russian23", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -3.662}
+{"speaker": "russian23", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": -1.146}
+{"speaker": "russian23", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -6.181}
+{"speaker": "russian23", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -2.842}
+{"speaker": "russian23", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": 0.625}
+{"speaker": "russian23", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -2.834}
+{"speaker": "russian23", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -2.834}
+{"speaker": "russian23", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -5.662}
+{"speaker": "russian23", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -5.934}
+{"speaker": "russian23", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -3.803}
+{"speaker": "russian23", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -4.261}
+{"speaker": "russian23", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -3.998}
+{"speaker": "russian23", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -2.631}
+{"speaker": "russian23", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -1.39}
+{"speaker": "russian23", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -5.562}
+{"speaker": "russian23", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": -3.661}
+{"speaker": "russian23", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": -3.462}
+{"speaker": "russian23", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": -4.104}
+{"speaker": "russian23", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.727}
+{"speaker": "russian23", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -1.221}
+{"speaker": "russian23", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -3.401}
+{"speaker": "russian23", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -4.429}
+{"speaker": "russian23", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -5.256}
+{"speaker": "russian23", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -6.176}
+{"speaker": "russian23", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -3.661}
+{"speaker": "russian23", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -6.508}
+{"speaker": "russian23", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": 0.461}
+{"speaker": "russian23", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -2.289}
+{"speaker": "russian23", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": -2.548}
+{"speaker": "russian23", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": 1.073}
+{"speaker": "russian23", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": 3.168}
+{"speaker": "russian23", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -3.531}
+{"speaker": "russian23", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -4.181}
+{"speaker": "russian23", "group": "russian", "word_idx": 59, "category": "w/v", "score": -6.139}
+{"speaker": "russian23", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -1.813}
+{"speaker": "russian23", "group": "russian", "word_idx": 60, "category": "w/v", "score": -5.746}
+{"speaker": "russian23", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -5.225}
+{"speaker": "russian23", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -3.15}
+{"speaker": "russian23", "group": "russian", "word_idx": 63, "category": "h/x", "score": -7.207}
+{"speaker": "russian23", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -6.321}
+{"speaker": "russian23", "group": "russian", "word_idx": 64, "category": "w/v", "score": -7.303}
+{"speaker": "russian23", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -3.569}
+{"speaker": "russian23", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -3.157}
+{"speaker": "russian23", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -3.237}
+{"speaker": "russian23", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.897}
+{"speaker": "russian23", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -6.409}
+{"speaker": "russian23", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.135}
+{"speaker": "russian25", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -2.288}
+{"speaker": "russian25", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": 1.042}
+{"speaker": "russian25", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -3.628}
+{"speaker": "russian25", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -2.375}
+{"speaker": "russian25", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -3.718}
+{"speaker": "russian25", "group": "russian", "word_idx": 4, "category": "h/x", "score": -6.744}
+{"speaker": "russian25", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -5.606}
+{"speaker": "russian25", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -5.504}
+{"speaker": "russian25", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -2.45}
+{"speaker": "russian25", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -2.125}
+{"speaker": "russian25", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": 2.967}
+{"speaker": "russian25", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -2.789}
+{"speaker": "russian25", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": 4.582}
+{"speaker": "russian25", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": 3.555}
+{"speaker": "russian25", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -4.104}
+{"speaker": "russian25", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -2.428}
+{"speaker": "russian25", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -0.269}
+{"speaker": "russian25", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": 3.003}
+{"speaker": "russian25", "group": "russian", "word_idx": 9, "category": "w/v", "score": -1.749}
+{"speaker": "russian25", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -3.621}
+{"speaker": "russian25", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": 3.024}
+{"speaker": "russian25", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -0.382}
+{"speaker": "russian25", "group": "russian", "word_idx": 10, "category": "h/x", "score": -5.185}
+{"speaker": "russian25", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -3.159}
+{"speaker": "russian25", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -3.163}
+{"speaker": "russian25", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -2.822}
+{"speaker": "russian25", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -4.097}
+{"speaker": "russian25", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -3.365}
+{"speaker": "russian25", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -2.732}
+{"speaker": "russian25", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -1.014}
+{"speaker": "russian25", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": 2.113}
+{"speaker": "russian25", "group": "russian", "word_idx": 16, "category": "w/v", "score": -2.972}
+{"speaker": "russian25", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": 3.998}
+{"speaker": "russian25", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -2.908}
+{"speaker": "russian25", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -3.465}
+{"speaker": "russian25", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -3.068}
+{"speaker": "russian25", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": 2.73}
+{"speaker": "russian25", "group": "russian", "word_idx": 20, "category": "w/v", "score": -8.724}
+{"speaker": "russian25", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -4.258}
+{"speaker": "russian25", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -2.347}
+{"speaker": "russian25", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -3.101}
+{"speaker": "russian25", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": 0.52}
+{"speaker": "russian25", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 3.773}
+{"speaker": "russian25", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": 3.566}
+{"speaker": "russian25", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -5.167}
+{"speaker": "russian25", "group": "russian", "word_idx": 23, "category": "w/v", "score": -8.731}
+{"speaker": "russian25", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -4.481}
+{"speaker": "russian25", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -3.598}
+{"speaker": "russian25", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -3.66}
+{"speaker": "russian25", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -2.636}
+{"speaker": "russian25", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -3.933}
+{"speaker": "russian25", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": -0.951}
+{"speaker": "russian25", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -0.488}
+{"speaker": "russian25", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -0.084}
+{"speaker": "russian25", "group": "russian", "word_idx": 31, "category": "h/x", "score": -1.317}
+{"speaker": "russian25", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -4.816}
+{"speaker": "russian25", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -2.087}
+{"speaker": "russian25", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.945}
+{"speaker": "russian25", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -4.729}
+{"speaker": "russian25", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -3.191}
+{"speaker": "russian25", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -4.486}
+{"speaker": "russian25", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": 0.138}
+{"speaker": "russian25", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -2.87}
+{"speaker": "russian25", "group": "russian", "word_idx": 34, "category": "w/v", "score": -0.534}
+{"speaker": "russian25", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -1.438}
+{"speaker": "russian25", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -2.8}
+{"speaker": "russian25", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -6.497}
+{"speaker": "russian25", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -3.339}
+{"speaker": "russian25", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -3.321}
+{"speaker": "russian25", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -2.631}
+{"speaker": "russian25", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -2.711}
+{"speaker": "russian25", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.822}
+{"speaker": "russian25", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -3.759}
+{"speaker": "russian25", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": 2.574}
+{"speaker": "russian25", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": 3.414}
+{"speaker": "russian25", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -3.063}
+{"speaker": "russian25", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -1.64}
+{"speaker": "russian25", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": 3.786}
+{"speaker": "russian25", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": 3.756}
+{"speaker": "russian25", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": 3.756}
+{"speaker": "russian25", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -3.191}
+{"speaker": "russian25", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -3.542}
+{"speaker": "russian25", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": 1.94}
+{"speaker": "russian25", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": 1.556}
+{"speaker": "russian25", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": 2.625}
+{"speaker": "russian25", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -1.623}
+{"speaker": "russian25", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -1.87}
+{"speaker": "russian25", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -0.09}
+{"speaker": "russian25", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 1.952}
+{"speaker": "russian25", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": 2.514}
+{"speaker": "russian25", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": 4.854}
+{"speaker": "russian25", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -3.161}
+{"speaker": "russian25", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -3.025}
+{"speaker": "russian25", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -1.889}
+{"speaker": "russian25", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -3.766}
+{"speaker": "russian25", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -2.058}
+{"speaker": "russian25", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -4.566}
+{"speaker": "russian25", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -3.843}
+{"speaker": "russian25", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -1.236}
+{"speaker": "russian25", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -2.831}
+{"speaker": "russian25", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -5.271}
+{"speaker": "russian25", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": 3.076}
+{"speaker": "russian25", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -2.4}
+{"speaker": "russian25", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -4.177}
+{"speaker": "russian25", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -2.681}
+{"speaker": "russian25", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -3.871}
+{"speaker": "russian25", "group": "russian", "word_idx": 59, "category": "w/v", "score": -1.746}
+{"speaker": "russian25", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -2.104}
+{"speaker": "russian25", "group": "russian", "word_idx": 60, "category": "w/v", "score": -4.548}
+{"speaker": "russian25", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -3.357}
+{"speaker": "russian25", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -2.071}
+{"speaker": "russian25", "group": "russian", "word_idx": 63, "category": "h/x", "score": -4.66}
+{"speaker": "russian25", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.844}
+{"speaker": "russian25", "group": "russian", "word_idx": 64, "category": "w/v", "score": 1.151}
+{"speaker": "russian25", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -1.083}
+{"speaker": "russian25", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -1.995}
+{"speaker": "russian25", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -0.92}
+{"speaker": "russian25", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.615}
+{"speaker": "russian25", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -3.792}
+{"speaker": "russian25", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.736}
+{"speaker": "russian3", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -3.112}
+{"speaker": "russian3", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": -2.034}
+{"speaker": "russian3", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -2.846}
+{"speaker": "russian3", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -2.679}
+{"speaker": "russian3", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -4.604}
+{"speaker": "russian3", "group": "russian", "word_idx": 4, "category": "h/x", "score": -5.632}
+{"speaker": "russian3", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -3.865}
+{"speaker": "russian3", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -6.846}
+{"speaker": "russian3", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -6.379}
+{"speaker": "russian3", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -2.659}
+{"speaker": "russian3", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -3.189}
+{"speaker": "russian3", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -4.742}
+{"speaker": "russian3", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": -0.041}
+{"speaker": "russian3", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": -1.084}
+{"speaker": "russian3", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -4.179}
+{"speaker": "russian3", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -4.517}
+{"speaker": "russian3", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -3.839}
+{"speaker": "russian3", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -3.734}
+{"speaker": "russian3", "group": "russian", "word_idx": 9, "category": "w/v", "score": -5.175}
+{"speaker": "russian3", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -6.046}
+{"speaker": "russian3", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": -5.656}
+{"speaker": "russian3", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -4.322}
+{"speaker": "russian3", "group": "russian", "word_idx": 10, "category": "h/x", "score": -7.071}
+{"speaker": "russian3", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -5.253}
+{"speaker": "russian3", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -5.948}
+{"speaker": "russian3", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -2.568}
+{"speaker": "russian3", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -6.432}
+{"speaker": "russian3", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -6.289}
+{"speaker": "russian3", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -4.764}
+{"speaker": "russian3", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -3.157}
+{"speaker": "russian3", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.333}
+{"speaker": "russian3", "group": "russian", "word_idx": 16, "category": "w/v", "score": -6.475}
+{"speaker": "russian3", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -0.873}
+{"speaker": "russian3", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -6.327}
+{"speaker": "russian3", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -1.721}
+{"speaker": "russian3", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -2.326}
+{"speaker": "russian3", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -3.734}
+{"speaker": "russian3", "group": "russian", "word_idx": 20, "category": "w/v", "score": -7.336}
+{"speaker": "russian3", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -4.757}
+{"speaker": "russian3", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -4.397}
+{"speaker": "russian3", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -4.922}
+{"speaker": "russian3", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -3.687}
+{"speaker": "russian3", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -3.792}
+{"speaker": "russian3", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -4.402}
+{"speaker": "russian3", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.954}
+{"speaker": "russian3", "group": "russian", "word_idx": 23, "category": "w/v", "score": -6.741}
+{"speaker": "russian3", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -6.745}
+{"speaker": "russian3", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -3.505}
+{"speaker": "russian3", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -4.589}
+{"speaker": "russian3", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -2.312}
+{"speaker": "russian3", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -5.548}
+{"speaker": "russian3", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": -0.304}
+{"speaker": "russian3", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -4.22}
+{"speaker": "russian3", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -1.291}
+{"speaker": "russian3", "group": "russian", "word_idx": 31, "category": "h/x", "score": -6.542}
+{"speaker": "russian3", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -2.744}
+{"speaker": "russian3", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -5.896}
+{"speaker": "russian3", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.695}
+{"speaker": "russian3", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -5.846}
+{"speaker": "russian3", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -3.359}
+{"speaker": "russian3", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -6.179}
+{"speaker": "russian3", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -4.144}
+{"speaker": "russian3", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -4.295}
+{"speaker": "russian3", "group": "russian", "word_idx": 34, "category": "w/v", "score": -4.584}
+{"speaker": "russian3", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": 0.101}
+{"speaker": "russian3", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -3.371}
+{"speaker": "russian3", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -5.035}
+{"speaker": "russian3", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -4.649}
+{"speaker": "russian3", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -4.355}
+{"speaker": "russian3", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -4.937}
+{"speaker": "russian3", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -4.224}
+{"speaker": "russian3", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.077}
+{"speaker": "russian3", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -3.46}
+{"speaker": "russian3", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -3.437}
+{"speaker": "russian3", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": -3.705}
+{"speaker": "russian3", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -5.64}
+{"speaker": "russian3", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -2.227}
+{"speaker": "russian3", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": -4.156}
+{"speaker": "russian3", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -2.159}
+{"speaker": "russian3", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -2.159}
+{"speaker": "russian3", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -5.782}
+{"speaker": "russian3", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -6.204}
+{"speaker": "russian3", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -4.077}
+{"speaker": "russian3", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -4.058}
+{"speaker": "russian3", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -3.736}
+{"speaker": "russian3", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -1.603}
+{"speaker": "russian3", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -1.361}
+{"speaker": "russian3", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -6.542}
+{"speaker": "russian3", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 0.629}
+{"speaker": "russian3", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": -0.7}
+{"speaker": "russian3", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": -3.568}
+{"speaker": "russian3", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.818}
+{"speaker": "russian3", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -4.493}
+{"speaker": "russian3", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -3.322}
+{"speaker": "russian3", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -5.231}
+{"speaker": "russian3", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -4.145}
+{"speaker": "russian3", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -5.566}
+{"speaker": "russian3", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -2.089}
+{"speaker": "russian3", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -5.785}
+{"speaker": "russian3", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -2.277}
+{"speaker": "russian3", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -4.582}
+{"speaker": "russian3", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": -2.434}
+{"speaker": "russian3", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -3.661}
+{"speaker": "russian3", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -4.602}
+{"speaker": "russian3", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -4.052}
+{"speaker": "russian3", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -5.359}
+{"speaker": "russian3", "group": "russian", "word_idx": 59, "category": "w/v", "score": -5.877}
+{"speaker": "russian3", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": 1.798}
+{"speaker": "russian3", "group": "russian", "word_idx": 60, "category": "w/v", "score": -4.518}
+{"speaker": "russian3", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -4.795}
+{"speaker": "russian3", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -2.877}
+{"speaker": "russian3", "group": "russian", "word_idx": 63, "category": "h/x", "score": -7.313}
+{"speaker": "russian3", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.728}
+{"speaker": "russian3", "group": "russian", "word_idx": 64, "category": "w/v", "score": -6.715}
+{"speaker": "russian3", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -3.939}
+{"speaker": "russian3", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -2.401}
+{"speaker": "russian3", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -4.014}
+{"speaker": "russian3", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.31}
+{"speaker": "russian3", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -3.51}
+{"speaker": "russian3", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.319}
+{"speaker": "russian7", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -1.448}
+{"speaker": "russian7", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": 2.008}
+{"speaker": "russian7", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -3.87}
+{"speaker": "russian7", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -4.355}
+{"speaker": "russian7", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -3.421}
+{"speaker": "russian7", "group": "russian", "word_idx": 4, "category": "h/x", "score": -7.335}
+{"speaker": "russian7", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -4.951}
+{"speaker": "russian7", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -6.98}
+{"speaker": "russian7", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -6.216}
+{"speaker": "russian7", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -3.058}
+{"speaker": "russian7", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -0.595}
+{"speaker": "russian7", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -4.187}
+{"speaker": "russian7", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": 4.809}
+{"speaker": "russian7", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": 2.576}
+{"speaker": "russian7", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": 0.339}
+{"speaker": "russian7", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -4.962}
+{"speaker": "russian7", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -1.816}
+{"speaker": "russian7", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -1.438}
+{"speaker": "russian7", "group": "russian", "word_idx": 9, "category": "w/v", "score": -5.705}
+{"speaker": "russian7", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -5.049}
+{"speaker": "russian7", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": 3.713}
+{"speaker": "russian7", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -0.076}
+{"speaker": "russian7", "group": "russian", "word_idx": 10, "category": "h/x", "score": -7.663}
+{"speaker": "russian7", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -4.849}
+{"speaker": "russian7", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -4.942}
+{"speaker": "russian7", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.859}
+{"speaker": "russian7", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -4.78}
+{"speaker": "russian7", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -5.631}
+{"speaker": "russian7", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -3.779}
+{"speaker": "russian7", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": -2.732}
+{"speaker": "russian7", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -4.659}
+{"speaker": "russian7", "group": "russian", "word_idx": 16, "category": "w/v", "score": -8.206}
+{"speaker": "russian7", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -5.639}
+{"speaker": "russian7", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -6.299}
+{"speaker": "russian7", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -1.692}
+{"speaker": "russian7", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -3.777}
+{"speaker": "russian7", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -4.153}
+{"speaker": "russian7", "group": "russian", "word_idx": 20, "category": "w/v", "score": -9.092}
+{"speaker": "russian7", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": -5.389}
+{"speaker": "russian7", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -1.181}
+{"speaker": "russian7", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -1.888}
+{"speaker": "russian7", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -1.097}
+{"speaker": "russian7", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -0.909}
+{"speaker": "russian7", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -3.379}
+{"speaker": "russian7", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.367}
+{"speaker": "russian7", "group": "russian", "word_idx": 23, "category": "w/v", "score": -7.035}
+{"speaker": "russian7", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -6.218}
+{"speaker": "russian7", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -3.487}
+{"speaker": "russian7", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -4.029}
+{"speaker": "russian7", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -2.657}
+{"speaker": "russian7", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -5.234}
+{"speaker": "russian7", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": -0.268}
+{"speaker": "russian7", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -4.517}
+{"speaker": "russian7", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": 0.401}
+{"speaker": "russian7", "group": "russian", "word_idx": 31, "category": "h/x", "score": -6.725}
+{"speaker": "russian7", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -4.419}
+{"speaker": "russian7", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -4.587}
+{"speaker": "russian7", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -3.069}
+{"speaker": "russian7", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -5.139}
+{"speaker": "russian7", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -4.85}
+{"speaker": "russian7", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -6.175}
+{"speaker": "russian7", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.354}
+{"speaker": "russian7", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -5.285}
+{"speaker": "russian7", "group": "russian", "word_idx": 34, "category": "w/v", "score": -5.628}
+{"speaker": "russian7", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -0.869}
+{"speaker": "russian7", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": -4.261}
+{"speaker": "russian7", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -5.835}
+{"speaker": "russian7", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": -2.227}
+{"speaker": "russian7", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -3.109}
+{"speaker": "russian7", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -3.938}
+{"speaker": "russian7", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": -3.311}
+{"speaker": "russian7", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.984}
+{"speaker": "russian7", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": -5.341}
+{"speaker": "russian7", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -4.058}
+{"speaker": "russian7", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": -2.051}
+{"speaker": "russian7", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -5.564}
+{"speaker": "russian7", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -2.607}
+{"speaker": "russian7", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": 0.594}
+{"speaker": "russian7", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": -3.893}
+{"speaker": "russian7", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": -3.893}
+{"speaker": "russian7", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -3.914}
+{"speaker": "russian7", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -5.855}
+{"speaker": "russian7", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -4.223}
+{"speaker": "russian7", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -2.21}
+{"speaker": "russian7", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -2.949}
+{"speaker": "russian7", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -2.437}
+{"speaker": "russian7", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -0.624}
+{"speaker": "russian7", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -6.17}
+{"speaker": "russian7", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 5.113}
+{"speaker": "russian7", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": 3.837}
+{"speaker": "russian7", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": 2.089}
+{"speaker": "russian7", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.693}
+{"speaker": "russian7", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -3.416}
+{"speaker": "russian7", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -2.622}
+{"speaker": "russian7", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -6.555}
+{"speaker": "russian7", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -2.683}
+{"speaker": "russian7", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -4.697}
+{"speaker": "russian7", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -4.175}
+{"speaker": "russian7", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -5.323}
+{"speaker": "russian7", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -2.827}
+{"speaker": "russian7", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -5.799}
+{"speaker": "russian7", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": 2.375}
+{"speaker": "russian7", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -2.922}
+{"speaker": "russian7", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -3.96}
+{"speaker": "russian7", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -2.913}
+{"speaker": "russian7", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -4.615}
+{"speaker": "russian7", "group": "russian", "word_idx": 59, "category": "w/v", "score": -5.206}
+{"speaker": "russian7", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -1.364}
+{"speaker": "russian7", "group": "russian", "word_idx": 60, "category": "w/v", "score": -5.348}
+{"speaker": "russian7", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -4.817}
+{"speaker": "russian7", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -3.174}
+{"speaker": "russian7", "group": "russian", "word_idx": 63, "category": "h/x", "score": -4.809}
+{"speaker": "russian7", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -5.325}
+{"speaker": "russian7", "group": "russian", "word_idx": 64, "category": "w/v", "score": -5.69}
+{"speaker": "russian7", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -4.552}
+{"speaker": "russian7", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -2.747}
+{"speaker": "russian7", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": 1.842}
+{"speaker": "russian7", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -3.862}
+{"speaker": "russian7", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -5.378}
+{"speaker": "russian7", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.748}
+{"speaker": "russian8", "group": "russian", "word_idx": 0, "category": "i/ɪ", "score": -1.745}
+{"speaker": "russian8", "group": "russian", "word_idx": 0, "category": "final devoicing", "score": 1.13}
+{"speaker": "russian8", "group": "russian", "word_idx": 2, "category": "æ/ɛ", "score": -0.737}
+{"speaker": "russian8", "group": "russian", "word_idx": 2, "category": "vowel reduction", "score": -2.627}
+{"speaker": "russian8", "group": "russian", "word_idx": 3, "category": "æ/ɛ", "score": -1.337}
+{"speaker": "russian8", "group": "russian", "word_idx": 4, "category": "h/x", "score": -5.647}
+{"speaker": "russian8", "group": "russian", "word_idx": 4, "category": "r/ɹ", "score": -2.235}
+{"speaker": "russian8", "group": "russian", "word_idx": 5, "category": "vowel reduction", "score": -5.485}
+{"speaker": "russian8", "group": "russian", "word_idx": 6, "category": "r/ɹ", "score": -4.704}
+{"speaker": "russian8", "group": "russian", "word_idx": 6, "category": "i/ɪ", "score": -2.766}
+{"speaker": "russian8", "group": "russian", "word_idx": 6, "category": "ŋ/ŋg", "score": -3.294}
+{"speaker": "russian8", "group": "russian", "word_idx": 7, "category": "θ/ð", "score": -3.763}
+{"speaker": "russian8", "group": "russian", "word_idx": 7, "category": "i/ɪ", "score": 2.453}
+{"speaker": "russian8", "group": "russian", "word_idx": 7, "category": "final devoicing", "score": 1.105}
+{"speaker": "russian8", "group": "russian", "word_idx": 8, "category": "θ/ð", "score": -3.743}
+{"speaker": "russian8", "group": "russian", "word_idx": 8, "category": "i/ɪ", "score": -4.525}
+{"speaker": "russian8", "group": "russian", "word_idx": 8, "category": "ŋ/ŋg", "score": -1.093}
+{"speaker": "russian8", "group": "russian", "word_idx": 8, "category": "final devoicing", "score": -1.047}
+{"speaker": "russian8", "group": "russian", "word_idx": 9, "category": "w/v", "score": 3.889}
+{"speaker": "russian8", "group": "russian", "word_idx": 9, "category": "i/ɪ", "score": -4.572}
+{"speaker": "russian8", "group": "russian", "word_idx": 9, "category": "θ/ð", "score": -3.852}
+{"speaker": "russian8", "group": "russian", "word_idx": 9, "category": "final devoicing", "score": -1.595}
+{"speaker": "russian8", "group": "russian", "word_idx": 10, "category": "h/x", "score": -5.664}
+{"speaker": "russian8", "group": "russian", "word_idx": 10, "category": "r/ɹ", "score": -1.642}
+{"speaker": "russian8", "group": "russian", "word_idx": 11, "category": "r/ɹ", "score": -5.239}
+{"speaker": "russian8", "group": "russian", "word_idx": 11, "category": "ʌ/ɑ", "score": -2.92}
+{"speaker": "russian8", "group": "russian", "word_idx": 12, "category": "θ/ð", "score": -2.594}
+{"speaker": "russian8", "group": "russian", "word_idx": 12, "category": "vowel reduction", "score": -3.84}
+{"speaker": "russian8", "group": "russian", "word_idx": 14, "category": "i/ɪ", "score": -4.468}
+{"speaker": "russian8", "group": "russian", "word_idx": 15, "category": "final devoicing", "score": 0.697}
+{"speaker": "russian8", "group": "russian", "word_idx": 16, "category": "ʌ/ɑ", "score": -2.928}
+{"speaker": "russian8", "group": "russian", "word_idx": 16, "category": "w/v", "score": -5.774}
+{"speaker": "russian8", "group": "russian", "word_idx": 16, "category": "final devoicing", "score": -2.627}
+{"speaker": "russian8", "group": "russian", "word_idx": 17, "category": "r/ɹ", "score": -5.616}
+{"speaker": "russian8", "group": "russian", "word_idx": 17, "category": "æ/ɛ", "score": -2.878}
+{"speaker": "russian8", "group": "russian", "word_idx": 19, "category": "i/ɪ", "score": -1.672}
+{"speaker": "russian8", "group": "russian", "word_idx": 19, "category": "final devoicing", "score": -3.118}
+{"speaker": "russian8", "group": "russian", "word_idx": 20, "category": "w/v", "score": -1.498}
+{"speaker": "russian8", "group": "russian", "word_idx": 20, "category": "final devoicing", "score": 2.862}
+{"speaker": "russian8", "group": "russian", "word_idx": 21, "category": "θ/ð", "score": -3.404}
+{"speaker": "russian8", "group": "russian", "word_idx": 21, "category": "i/ɪ", "score": -2.471}
+{"speaker": "russian8", "group": "russian", "word_idx": 22, "category": "æ/ɛ", "score": -1.14}
+{"speaker": "russian8", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -1.609}
+{"speaker": "russian8", "group": "russian", "word_idx": 22, "category": "final devoicing", "score": -3.683}
+{"speaker": "russian8", "group": "russian", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.013}
+{"speaker": "russian8", "group": "russian", "word_idx": 23, "category": "w/v", "score": -6.454}
+{"speaker": "russian8", "group": "russian", "word_idx": 23, "category": "final devoicing", "score": -4.507}
+{"speaker": "russian8", "group": "russian", "word_idx": 25, "category": "i/ɪ", "score": -2.009}
+{"speaker": "russian8", "group": "russian", "word_idx": 25, "category": "final devoicing", "score": -3.122}
+{"speaker": "russian8", "group": "russian", "word_idx": 26, "category": "æ/ɛ", "score": -3.59}
+{"speaker": "russian8", "group": "russian", "word_idx": 26, "category": "final devoicing", "score": -4.545}
+{"speaker": "russian8", "group": "russian", "word_idx": 27, "category": "i/ɪ", "score": 0.104}
+{"speaker": "russian8", "group": "russian", "word_idx": 28, "category": "vowel reduction", "score": -1.971}
+{"speaker": "russian8", "group": "russian", "word_idx": 29, "category": "æ/ɛ", "score": -0.148}
+{"speaker": "russian8", "group": "russian", "word_idx": 31, "category": "h/x", "score": -4.805}
+{"speaker": "russian8", "group": "russian", "word_idx": 31, "category": "r/ɹ", "score": -4.349}
+{"speaker": "russian8", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -5.04}
+{"speaker": "russian8", "group": "russian", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.642}
+{"speaker": "russian8", "group": "russian", "word_idx": 32, "category": "θ/ð", "score": -4.651}
+{"speaker": "russian8", "group": "russian", "word_idx": 32, "category": "r/ɹ", "score": -2.654}
+{"speaker": "russian8", "group": "russian", "word_idx": 32, "category": "vowel reduction", "score": -5.34}
+{"speaker": "russian8", "group": "russian", "word_idx": 33, "category": "ʌ/ɑ", "score": -1.528}
+{"speaker": "russian8", "group": "russian", "word_idx": 33, "category": "final devoicing", "score": -3.886}
+{"speaker": "russian8", "group": "russian", "word_idx": 34, "category": "w/v", "score": -2.648}
+{"speaker": "russian8", "group": "russian", "word_idx": 34, "category": "i/ɪ", "score": -0.82}
+{"speaker": "russian8", "group": "russian", "word_idx": 36, "category": "i/ɪ", "score": 0.471}
+{"speaker": "russian8", "group": "russian", "word_idx": 36, "category": "final devoicing", "score": -3.925}
+{"speaker": "russian8", "group": "russian", "word_idx": 37, "category": "vowel reduction", "score": 0.868}
+{"speaker": "russian8", "group": "russian", "word_idx": 39, "category": "æ/ɛ", "score": -2.091}
+{"speaker": "russian8", "group": "russian", "word_idx": 39, "category": "i/ɪ", "score": -2.777}
+{"speaker": "russian8", "group": "russian", "word_idx": 41, "category": "æ/ɛ", "score": 0.72}
+{"speaker": "russian8", "group": "russian", "word_idx": 41, "category": "final devoicing", "score": -4.516}
+{"speaker": "russian8", "group": "russian", "word_idx": 42, "category": "vowel reduction", "score": 1.193}
+{"speaker": "russian8", "group": "russian", "word_idx": 43, "category": "i/ɪ", "score": -2.23}
+{"speaker": "russian8", "group": "russian", "word_idx": 43, "category": "final devoicing", "score": -0.316}
+{"speaker": "russian8", "group": "russian", "word_idx": 45, "category": "r/ɹ", "score": -4.355}
+{"speaker": "russian8", "group": "russian", "word_idx": 45, "category": "ʌ/ɑ", "score": -3.028}
+{"speaker": "russian8", "group": "russian", "word_idx": 45, "category": "final devoicing", "score": -0.739}
+{"speaker": "russian8", "group": "russian", "word_idx": 46, "category": "r/ɹ", "score": 0.075}
+{"speaker": "russian8", "group": "russian", "word_idx": 46, "category": "vowel reduction", "score": 0.075}
+{"speaker": "russian8", "group": "russian", "word_idx": 47, "category": "θ/ð", "score": -2.396}
+{"speaker": "russian8", "group": "russian", "word_idx": 47, "category": "vowel reduction", "score": -3.748}
+{"speaker": "russian8", "group": "russian", "word_idx": 48, "category": "i/ɪ", "score": -3.448}
+{"speaker": "russian8", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -2.69}
+{"speaker": "russian8", "group": "russian", "word_idx": 48, "category": "final devoicing", "score": -1.148}
+{"speaker": "russian8", "group": "russian", "word_idx": 49, "category": "i/ɪ", "score": -3.111}
+{"speaker": "russian8", "group": "russian", "word_idx": 50, "category": "æ/ɛ", "score": -2.289}
+{"speaker": "russian8", "group": "russian", "word_idx": 52, "category": "θ/ð", "score": -4.001}
+{"speaker": "russian8", "group": "russian", "word_idx": 52, "category": "i/ɪ", "score": 0.226}
+{"speaker": "russian8", "group": "russian", "word_idx": 52, "category": "final devoicing", "score": 0.335}
+{"speaker": "russian8", "group": "russian", "word_idx": 53, "category": "θ/ð", "score": -3.687}
+{"speaker": "russian8", "group": "russian", "word_idx": 53, "category": "i/ɪ", "score": -4.314}
+{"speaker": "russian8", "group": "russian", "word_idx": 53, "category": "ŋ/ŋg", "score": -0.884}
+{"speaker": "russian8", "group": "russian", "word_idx": 53, "category": "final devoicing", "score": -1.801}
+{"speaker": "russian8", "group": "russian", "word_idx": 54, "category": "i/ɪ", "score": -4.413}
+{"speaker": "russian8", "group": "russian", "word_idx": 55, "category": "θ/ð", "score": -3.875}
+{"speaker": "russian8", "group": "russian", "word_idx": 55, "category": "r/ɹ", "score": -4.298}
+{"speaker": "russian8", "group": "russian", "word_idx": 55, "category": "i/ɪ", "score": -3.631}
+{"speaker": "russian8", "group": "russian", "word_idx": 56, "category": "r/ɹ", "score": -3.316}
+{"speaker": "russian8", "group": "russian", "word_idx": 56, "category": "æ/ɛ", "score": -3.092}
+{"speaker": "russian8", "group": "russian", "word_idx": 56, "category": "final devoicing", "score": -5.059}
+{"speaker": "russian8", "group": "russian", "word_idx": 57, "category": "æ/ɛ", "score": -2.533}
+{"speaker": "russian8", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -3.885}
+{"speaker": "russian8", "group": "russian", "word_idx": 57, "category": "final devoicing", "score": -3.634}
+{"speaker": "russian8", "group": "russian", "word_idx": 58, "category": "æ/ɛ", "score": -3.859}
+{"speaker": "russian8", "group": "russian", "word_idx": 58, "category": "final devoicing", "score": -5.941}
+{"speaker": "russian8", "group": "russian", "word_idx": 59, "category": "w/v", "score": -4.146}
+{"speaker": "russian8", "group": "russian", "word_idx": 59, "category": "i/ɪ", "score": -2.015}
+{"speaker": "russian8", "group": "russian", "word_idx": 60, "category": "w/v", "score": -4.628}
+{"speaker": "russian8", "group": "russian", "word_idx": 60, "category": "i/ɪ", "score": -4.542}
+{"speaker": "russian8", "group": "russian", "word_idx": 62, "category": "i/ɪ", "score": -2.388}
+{"speaker": "russian8", "group": "russian", "word_idx": 63, "category": "h/x", "score": -5.835}
+{"speaker": "russian8", "group": "russian", "word_idx": 63, "category": "r/ɹ", "score": -4.478}
+{"speaker": "russian8", "group": "russian", "word_idx": 64, "category": "w/v", "score": -2.433}
+{"speaker": "russian8", "group": "russian", "word_idx": 64, "category": "æ/ɛ", "score": -4.084}
+{"speaker": "russian8", "group": "russian", "word_idx": 65, "category": "æ/ɛ", "score": -2.774}
+{"speaker": "russian8", "group": "russian", "word_idx": 66, "category": "θ/ð", "score": -3.121}
+{"speaker": "russian8", "group": "russian", "word_idx": 66, "category": "vowel reduction", "score": -5.126}
+{"speaker": "russian8", "group": "russian", "word_idx": 67, "category": "r/ɹ", "score": -4.434}
+{"speaker": "russian8", "group": "russian", "word_idx": 68, "category": "vowel reduction", "score": -6.77}
+{"speaker": "english106", "group": "english_ca", "word_idx": 0, "category": "i/ɪ", "score": -3.47}
+{"speaker": "english106", "group": "english_ca", "word_idx": 0, "category": "final devoicing", "score": -2.863}
+{"speaker": "english106", "group": "english_ca", "word_idx": 2, "category": "æ/ɛ", "score": -4.087}
+{"speaker": "english106", "group": "english_ca", "word_idx": 2, "category": "vowel reduction", "score": -4.182}
+{"speaker": "english106", "group": "english_ca", "word_idx": 3, "category": "æ/ɛ", "score": -3.003}
+{"speaker": "english106", "group": "english_ca", "word_idx": 4, "category": "h/x", "score": -2.267}
+{"speaker": "english106", "group": "english_ca", "word_idx": 4, "category": "r/ɹ", "score": -4.761}
+{"speaker": "english106", "group": "english_ca", "word_idx": 5, "category": "vowel reduction", "score": -6.704}
+{"speaker": "english106", "group": "english_ca", "word_idx": 6, "category": "r/ɹ", "score": -7.646}
+{"speaker": "english106", "group": "english_ca", "word_idx": 6, "category": "i/ɪ", "score": -4.115}
+{"speaker": "english106", "group": "english_ca", "word_idx": 6, "category": "ŋ/ŋg", "score": -4.431}
+{"speaker": "english106", "group": "english_ca", "word_idx": 7, "category": "θ/ð", "score": -4.513}
+{"speaker": "english106", "group": "english_ca", "word_idx": 7, "category": "i/ɪ", "score": -3.353}
+{"speaker": "english106", "group": "english_ca", "word_idx": 7, "category": "final devoicing", "score": -2.983}
+{"speaker": "english106", "group": "english_ca", "word_idx": 8, "category": "θ/ð", "score": -2.5}
+{"speaker": "english106", "group": "english_ca", "word_idx": 8, "category": "i/ɪ", "score": -5.408}
+{"speaker": "english106", "group": "english_ca", "word_idx": 8, "category": "ŋ/ŋg", "score": -4.775}
+{"speaker": "english106", "group": "english_ca", "word_idx": 8, "category": "final devoicing", "score": -3.452}
+{"speaker": "english106", "group": "english_ca", "word_idx": 9, "category": "w/v", "score": -5.413}
+{"speaker": "english106", "group": "english_ca", "word_idx": 9, "category": "i/ɪ", "score": -6.489}
+{"speaker": "english106", "group": "english_ca", "word_idx": 9, "category": "θ/ð", "score": -5.756}
+{"speaker": "english106", "group": "english_ca", "word_idx": 9, "category": "final devoicing", "score": -1.589}
+{"speaker": "english106", "group": "english_ca", "word_idx": 10, "category": "h/x", "score": -7.132}
+{"speaker": "english106", "group": "english_ca", "word_idx": 10, "category": "r/ɹ", "score": -5.954}
+{"speaker": "english106", "group": "english_ca", "word_idx": 11, "category": "r/ɹ", "score": -6.457}
+{"speaker": "english106", "group": "english_ca", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.897}
+{"speaker": "english106", "group": "english_ca", "word_idx": 12, "category": "θ/ð", "score": -5.318}
+{"speaker": "english106", "group": "english_ca", "word_idx": 12, "category": "vowel reduction", "score": -6.751}
+{"speaker": "english106", "group": "english_ca", "word_idx": 14, "category": "i/ɪ", "score": -4.843}
+{"speaker": "english106", "group": "english_ca", "word_idx": 15, "category": "final devoicing", "score": -3.637}
+{"speaker": "english106", "group": "english_ca", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.373}
+{"speaker": "english106", "group": "english_ca", "word_idx": 16, "category": "w/v", "score": -7.315}
+{"speaker": "english106", "group": "english_ca", "word_idx": 16, "category": "final devoicing", "score": -1.265}
+{"speaker": "english106", "group": "english_ca", "word_idx": 17, "category": "r/ɹ", "score": -6.616}
+{"speaker": "english106", "group": "english_ca", "word_idx": 17, "category": "æ/ɛ", "score": -3.224}
+{"speaker": "english106", "group": "english_ca", "word_idx": 19, "category": "i/ɪ", "score": -3.175}
+{"speaker": "english106", "group": "english_ca", "word_idx": 19, "category": "final devoicing", "score": -5.115}
+{"speaker": "english106", "group": "english_ca", "word_idx": 20, "category": "w/v", "score": -9.265}
+{"speaker": "english106", "group": "english_ca", "word_idx": 20, "category": "final devoicing", "score": -5.223}
+{"speaker": "english106", "group": "english_ca", "word_idx": 21, "category": "θ/ð", "score": -4.095}
+{"speaker": "english106", "group": "english_ca", "word_idx": 21, "category": "i/ɪ", "score": -5.385}
+{"speaker": "english106", "group": "english_ca", "word_idx": 22, "category": "æ/ɛ", "score": -3.597}
+{"speaker": "english106", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -4.094}
+{"speaker": "english106", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -5.578}
+{"speaker": "english106", "group": "english_ca", "word_idx": 23, "category": "ʌ/ɑ", "score": -5.519}
+{"speaker": "english106", "group": "english_ca", "word_idx": 23, "category": "w/v", "score": -8.924}
+{"speaker": "english106", "group": "english_ca", "word_idx": 23, "category": "final devoicing", "score": -5.79}
+{"speaker": "english106", "group": "english_ca", "word_idx": 25, "category": "i/ɪ", "score": -4.236}
+{"speaker": "english106", "group": "english_ca", "word_idx": 25, "category": "final devoicing", "score": -4.987}
+{"speaker": "english106", "group": "english_ca", "word_idx": 26, "category": "æ/ɛ", "score": -3.796}
+{"speaker": "english106", "group": "english_ca", "word_idx": 26, "category": "final devoicing", "score": -5.753}
+{"speaker": "english106", "group": "english_ca", "word_idx": 27, "category": "i/ɪ", "score": -1.103}
+{"speaker": "english106", "group": "english_ca", "word_idx": 28, "category": "vowel reduction", "score": -4.371}
+{"speaker": "english106", "group": "english_ca", "word_idx": 29, "category": "æ/ɛ", "score": -4.038}
+{"speaker": "english106", "group": "english_ca", "word_idx": 31, "category": "h/x", "score": -6.268}
+{"speaker": "english106", "group": "english_ca", "word_idx": 31, "category": "r/ɹ", "score": -3.993}
+{"speaker": "english106", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -6.54}
+{"speaker": "english106", "group": "english_ca", "word_idx": 32, "category": "ʌ/ɑ", "score": -3.437}
+{"speaker": "english106", "group": "english_ca", "word_idx": 32, "category": "θ/ð", "score": -5.742}
+{"speaker": "english106", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -5.203}
+{"speaker": "english106", "group": "english_ca", "word_idx": 32, "category": "vowel reduction", "score": -7.136}
+{"speaker": "english106", "group": "english_ca", "word_idx": 33, "category": "ʌ/ɑ", "score": -4.386}
+{"speaker": "english106", "group": "english_ca", "word_idx": 33, "category": "final devoicing", "score": -5.917}
+{"speaker": "english106", "group": "english_ca", "word_idx": 34, "category": "w/v", "score": -5.907}
+{"speaker": "english106", "group": "english_ca", "word_idx": 34, "category": "i/ɪ", "score": -2.002}
+{"speaker": "english106", "group": "english_ca", "word_idx": 36, "category": "i/ɪ", "score": -4.19}
+{"speaker": "english106", "group": "english_ca", "word_idx": 36, "category": "final devoicing", "score": -4.968}
+{"speaker": "english106", "group": "english_ca", "word_idx": 37, "category": "vowel reduction", "score": -4.829}
+{"speaker": "english106", "group": "english_ca", "word_idx": 39, "category": "æ/ɛ", "score": -4.801}
+{"speaker": "english106", "group": "english_ca", "word_idx": 39, "category": "i/ɪ", "score": -4.842}
+{"speaker": "english106", "group": "english_ca", "word_idx": 41, "category": "æ/ɛ", "score": -3.621}
+{"speaker": "english106", "group": "english_ca", "word_idx": 41, "category": "final devoicing", "score": -5.794}
+{"speaker": "english106", "group": "english_ca", "word_idx": 42, "category": "vowel reduction", "score": -5.485}
+{"speaker": "english106", "group": "english_ca", "word_idx": 43, "category": "i/ɪ", "score": -3.308}
+{"speaker": "english106", "group": "english_ca", "word_idx": 43, "category": "final devoicing", "score": -4.299}
+{"speaker": "english106", "group": "english_ca", "word_idx": 45, "category": "r/ɹ", "score": -6.011}
+{"speaker": "english106", "group": "english_ca", "word_idx": 45, "category": "ʌ/ɑ", "score": -3.988}
+{"speaker": "english106", "group": "english_ca", "word_idx": 45, "category": "final devoicing", "score": -4.207}
+{"speaker": "english106", "group": "english_ca", "word_idx": 46, "category": "r/ɹ", "score": -4.862}
+{"speaker": "english106", "group": "english_ca", "word_idx": 46, "category": "vowel reduction", "score": -4.862}
+{"speaker": "english106", "group": "english_ca", "word_idx": 47, "category": "θ/ð", "score": -5.023}
+{"speaker": "english106", "group": "english_ca", "word_idx": 47, "category": "vowel reduction", "score": -5.596}
+{"speaker": "english106", "group": "english_ca", "word_idx": 48, "category": "i/ɪ", "score": -4.973}
+{"speaker": "english106", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -4.292}
+{"speaker": "english106", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -4.63}
+{"speaker": "english106", "group": "english_ca", "word_idx": 49, "category": "i/ɪ", "score": -3.285}
+{"speaker": "english106", "group": "english_ca", "word_idx": 50, "category": "æ/ɛ", "score": -0.857}
+{"speaker": "english106", "group": "english_ca", "word_idx": 52, "category": "θ/ð", "score": -6.729}
+{"speaker": "english106", "group": "english_ca", "word_idx": 52, "category": "i/ɪ", "score": -3.623}
+{"speaker": "english106", "group": "english_ca", "word_idx": 52, "category": "final devoicing", "score": -3.653}
+{"speaker": "english106", "group": "english_ca", "word_idx": 53, "category": "θ/ð", "score": -2.748}
+{"speaker": "english106", "group": "english_ca", "word_idx": 53, "category": "i/ɪ", "score": -4.682}
+{"speaker": "english106", "group": "english_ca", "word_idx": 53, "category": "ŋ/ŋg", "score": -3.922}
+{"speaker": "english106", "group": "english_ca", "word_idx": 53, "category": "final devoicing", "score": -3.799}
+{"speaker": "english106", "group": "english_ca", "word_idx": 54, "category": "i/ɪ", "score": -4.834}
+{"speaker": "english106", "group": "english_ca", "word_idx": 55, "category": "θ/ð", "score": -4.75}
+{"speaker": "english106", "group": "english_ca", "word_idx": 55, "category": "r/ɹ", "score": -5.205}
+{"speaker": "english106", "group": "english_ca", "word_idx": 55, "category": "i/ɪ", "score": -3.809}
+{"speaker": "english106", "group": "english_ca", "word_idx": 56, "category": "r/ɹ", "score": -6.135}
+{"speaker": "english106", "group": "english_ca", "word_idx": 56, "category": "æ/ɛ", "score": -3.244}
+{"speaker": "english106", "group": "english_ca", "word_idx": 56, "category": "final devoicing", "score": -6.571}
+{"speaker": "english106", "group": "english_ca", "word_idx": 57, "category": "æ/ɛ", "score": -3.054}
+{"speaker": "english106", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.1}
+{"speaker": "english106", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.749}
+{"speaker": "english106", "group": "english_ca", "word_idx": 58, "category": "æ/ɛ", "score": -3.622}
+{"speaker": "english106", "group": "english_ca", "word_idx": 58, "category": "final devoicing", "score": -3.038}
+{"speaker": "english106", "group": "english_ca", "word_idx": 59, "category": "w/v", "score": -6.428}
+{"speaker": "english106", "group": "english_ca", "word_idx": 59, "category": "i/ɪ", "score": -1.499}
+{"speaker": "english106", "group": "english_ca", "word_idx": 60, "category": "w/v", "score": -5.506}
+{"speaker": "english106", "group": "english_ca", "word_idx": 60, "category": "i/ɪ", "score": -4.831}
+{"speaker": "english106", "group": "english_ca", "word_idx": 62, "category": "i/ɪ", "score": -3.722}
+{"speaker": "english106", "group": "english_ca", "word_idx": 63, "category": "h/x", "score": -6.133}
+{"speaker": "english106", "group": "english_ca", "word_idx": 63, "category": "r/ɹ", "score": -6.336}
+{"speaker": "english106", "group": "english_ca", "word_idx": 64, "category": "w/v", "score": -5.881}
+{"speaker": "english106", "group": "english_ca", "word_idx": 64, "category": "æ/ɛ", "score": -4.572}
+{"speaker": "english106", "group": "english_ca", "word_idx": 65, "category": "æ/ɛ", "score": -2.481}
+{"speaker": "english106", "group": "english_ca", "word_idx": 66, "category": "θ/ð", "score": -4.642}
+{"speaker": "english106", "group": "english_ca", "word_idx": 66, "category": "vowel reduction", "score": -5.46}
+{"speaker": "english106", "group": "english_ca", "word_idx": 67, "category": "r/ɹ", "score": -6.513}
+{"speaker": "english106", "group": "english_ca", "word_idx": 68, "category": "vowel reduction", "score": -5.927}
+{"speaker": "english147", "group": "english_ca", "word_idx": 0, "category": "i/ɪ", "score": -4.81}
+{"speaker": "english147", "group": "english_ca", "word_idx": 0, "category": "final devoicing", "score": -2.88}
+{"speaker": "english147", "group": "english_ca", "word_idx": 2, "category": "æ/ɛ", "score": -4.517}
+{"speaker": "english147", "group": "english_ca", "word_idx": 2, "category": "vowel reduction", "score": -4.294}
+{"speaker": "english147", "group": "english_ca", "word_idx": 3, "category": "æ/ɛ", "score": -4.262}
+{"speaker": "english147", "group": "english_ca", "word_idx": 4, "category": "h/x", "score": -6.131}
+{"speaker": "english147", "group": "english_ca", "word_idx": 4, "category": "r/ɹ", "score": -4.475}
+{"speaker": "english147", "group": "english_ca", "word_idx": 5, "category": "vowel reduction", "score": -6.229}
+{"speaker": "english147", "group": "english_ca", "word_idx": 6, "category": "r/ɹ", "score": -7.689}
+{"speaker": "english147", "group": "english_ca", "word_idx": 6, "category": "i/ɪ", "score": -3.987}
+{"speaker": "english147", "group": "english_ca", "word_idx": 6, "category": "ŋ/ŋg", "score": -4.399}
+{"speaker": "english147", "group": "english_ca", "word_idx": 7, "category": "θ/ð", "score": -4.552}
+{"speaker": "english147", "group": "english_ca", "word_idx": 7, "category": "i/ɪ", "score": -4.009}
+{"speaker": "english147", "group": "english_ca", "word_idx": 7, "category": "final devoicing", "score": -1.366}
+{"speaker": "english147", "group": "english_ca", "word_idx": 8, "category": "θ/ð", "score": -1.079}
+{"speaker": "english147", "group": "english_ca", "word_idx": 8, "category": "i/ɪ", "score": -4.305}
+{"speaker": "english147", "group": "english_ca", "word_idx": 8, "category": "ŋ/ŋg", "score": -4.372}
+{"speaker": "english147", "group": "english_ca", "word_idx": 8, "category": "final devoicing", "score": -2.851}
+{"speaker": "english147", "group": "english_ca", "word_idx": 9, "category": "w/v", "score": -6.37}
+{"speaker": "english147", "group": "english_ca", "word_idx": 9, "category": "i/ɪ", "score": -5.61}
+{"speaker": "english147", "group": "english_ca", "word_idx": 9, "category": "θ/ð", "score": -5.451}
+{"speaker": "english147", "group": "english_ca", "word_idx": 9, "category": "final devoicing", "score": -1.729}
+{"speaker": "english147", "group": "english_ca", "word_idx": 10, "category": "h/x", "score": -7.639}
+{"speaker": "english147", "group": "english_ca", "word_idx": 10, "category": "r/ɹ", "score": -6.88}
+{"speaker": "english147", "group": "english_ca", "word_idx": 11, "category": "r/ɹ", "score": -6.51}
+{"speaker": "english147", "group": "english_ca", "word_idx": 11, "category": "ʌ/ɑ", "score": -2.015}
+{"speaker": "english147", "group": "english_ca", "word_idx": 12, "category": "θ/ð", "score": -5.733}
+{"speaker": "english147", "group": "english_ca", "word_idx": 12, "category": "vowel reduction", "score": -6.6}
+{"speaker": "english147", "group": "english_ca", "word_idx": 14, "category": "i/ɪ", "score": -4.352}
+{"speaker": "english147", "group": "english_ca", "word_idx": 15, "category": "final devoicing", "score": -3.325}
+{"speaker": "english147", "group": "english_ca", "word_idx": 16, "category": "ʌ/ɑ", "score": -4.651}
+{"speaker": "english147", "group": "english_ca", "word_idx": 16, "category": "w/v", "score": -7.504}
+{"speaker": "english147", "group": "english_ca", "word_idx": 16, "category": "final devoicing", "score": -0.889}
+{"speaker": "english147", "group": "english_ca", "word_idx": 17, "category": "r/ɹ", "score": -7.195}
+{"speaker": "english147", "group": "english_ca", "word_idx": 17, "category": "æ/ɛ", "score": -3.289}
+{"speaker": "english147", "group": "english_ca", "word_idx": 19, "category": "i/ɪ", "score": -4.879}
+{"speaker": "english147", "group": "english_ca", "word_idx": 19, "category": "final devoicing", "score": -5.357}
+{"speaker": "english147", "group": "english_ca", "word_idx": 20, "category": "w/v", "score": -8.973}
+{"speaker": "english147", "group": "english_ca", "word_idx": 20, "category": "final devoicing", "score": -5.655}
+{"speaker": "english147", "group": "english_ca", "word_idx": 21, "category": "θ/ð", "score": -4.154}
+{"speaker": "english147", "group": "english_ca", "word_idx": 21, "category": "i/ɪ", "score": -4.575}
+{"speaker": "english147", "group": "english_ca", "word_idx": 22, "category": "æ/ɛ", "score": -3.043}
+{"speaker": "english147", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -3.892}
+{"speaker": "english147", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -6.035}
+{"speaker": "english147", "group": "english_ca", "word_idx": 23, "category": "ʌ/ɑ", "score": -5.145}
+{"speaker": "english147", "group": "english_ca", "word_idx": 23, "category": "w/v", "score": -8.161}
+{"speaker": "english147", "group": "english_ca", "word_idx": 23, "category": "final devoicing", "score": -6.208}
+{"speaker": "english147", "group": "english_ca", "word_idx": 25, "category": "i/ɪ", "score": -5.102}
+{"speaker": "english147", "group": "english_ca", "word_idx": 25, "category": "final devoicing", "score": -4.473}
+{"speaker": "english147", "group": "english_ca", "word_idx": 26, "category": "æ/ɛ", "score": -2.593}
+{"speaker": "english147", "group": "english_ca", "word_idx": 26, "category": "final devoicing", "score": -4.716}
+{"speaker": "english147", "group": "english_ca", "word_idx": 27, "category": "i/ɪ", "score": -2.221}
+{"speaker": "english147", "group": "english_ca", "word_idx": 28, "category": "vowel reduction", "score": -3.114}
+{"speaker": "english147", "group": "english_ca", "word_idx": 29, "category": "æ/ɛ", "score": -3.947}
+{"speaker": "english147", "group": "english_ca", "word_idx": 31, "category": "h/x", "score": -6.329}
+{"speaker": "english147", "group": "english_ca", "word_idx": 31, "category": "r/ɹ", "score": -4.263}
+{"speaker": "english147", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -6.725}
+{"speaker": "english147", "group": "english_ca", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.984}
+{"speaker": "english147", "group": "english_ca", "word_idx": 32, "category": "θ/ð", "score": -5.636}
+{"speaker": "english147", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -4.883}
+{"speaker": "english147", "group": "english_ca", "word_idx": 32, "category": "vowel reduction", "score": -6.992}
+{"speaker": "english147", "group": "english_ca", "word_idx": 33, "category": "ʌ/ɑ", "score": -4.459}
+{"speaker": "english147", "group": "english_ca", "word_idx": 33, "category": "final devoicing", "score": -6.77}
+{"speaker": "english147", "group": "english_ca", "word_idx": 34, "category": "w/v", "score": -6.819}
+{"speaker": "english147", "group": "english_ca", "word_idx": 34, "category": "i/ɪ", "score": -3.766}
+{"speaker": "english147", "group": "english_ca", "word_idx": 36, "category": "i/ɪ", "score": -4.519}
+{"speaker": "english147", "group": "english_ca", "word_idx": 36, "category": "final devoicing", "score": -5.545}
+{"speaker": "english147", "group": "english_ca", "word_idx": 37, "category": "vowel reduction", "score": -2.692}
+{"speaker": "english147", "group": "english_ca", "word_idx": 39, "category": "æ/ɛ", "score": -4.166}
+{"speaker": "english147", "group": "english_ca", "word_idx": 39, "category": "i/ɪ", "score": -4.165}
+{"speaker": "english147", "group": "english_ca", "word_idx": 41, "category": "æ/ɛ", "score": -3.022}
+{"speaker": "english147", "group": "english_ca", "word_idx": 41, "category": "final devoicing", "score": -5.483}
+{"speaker": "english147", "group": "english_ca", "word_idx": 42, "category": "vowel reduction", "score": -3.436}
+{"speaker": "english147", "group": "english_ca", "word_idx": 43, "category": "i/ɪ", "score": -3.269}
+{"speaker": "english147", "group": "english_ca", "word_idx": 43, "category": "final devoicing", "score": -3.899}
+{"speaker": "english147", "group": "english_ca", "word_idx": 45, "category": "r/ɹ", "score": -6.69}
+{"speaker": "english147", "group": "english_ca", "word_idx": 45, "category": "ʌ/ɑ", "score": -4.575}
+{"speaker": "english147", "group": "english_ca", "word_idx": 45, "category": "final devoicing", "score": -3.946}
+{"speaker": "english147", "group": "english_ca", "word_idx": 46, "category": "r/ɹ", "score": -4.421}
+{"speaker": "english147", "group": "english_ca", "word_idx": 46, "category": "vowel reduction", "score": -5.257}
+{"speaker": "english147", "group": "english_ca", "word_idx": 47, "category": "θ/ð", "score": -5.809}
+{"speaker": "english147", "group": "english_ca", "word_idx": 47, "category": "vowel reduction", "score": -5.36}
+{"speaker": "english147", "group": "english_ca", "word_idx": 48, "category": "i/ɪ", "score": -4.586}
+{"speaker": "english147", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -4.235}
+{"speaker": "english147", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -4.094}
+{"speaker": "english147", "group": "english_ca", "word_idx": 49, "category": "i/ɪ", "score": -4.447}
+{"speaker": "english147", "group": "english_ca", "word_idx": 50, "category": "æ/ɛ", "score": -0.603}
+{"speaker": "english147", "group": "english_ca", "word_idx": 52, "category": "θ/ð", "score": -6.597}
+{"speaker": "english147", "group": "english_ca", "word_idx": 52, "category": "i/ɪ", "score": -4.18}
+{"speaker": "english147", "group": "english_ca", "word_idx": 52, "category": "final devoicing", "score": -0.921}
+{"speaker": "english147", "group": "english_ca", "word_idx": 53, "category": "θ/ð", "score": -1.183}
+{"speaker": "english147", "group": "english_ca", "word_idx": 53, "category": "i/ɪ", "score": -4.215}
+{"speaker": "english147", "group": "english_ca", "word_idx": 53, "category": "ŋ/ŋg", "score": -3.609}
+{"speaker": "english147", "group": "english_ca", "word_idx": 53, "category": "final devoicing", "score": -3.248}
+{"speaker": "english147", "group": "english_ca", "word_idx": 54, "category": "i/ɪ", "score": -4.548}
+{"speaker": "english147", "group": "english_ca", "word_idx": 55, "category": "θ/ð", "score": -4.393}
+{"speaker": "english147", "group": "english_ca", "word_idx": 55, "category": "r/ɹ", "score": -6.344}
+{"speaker": "english147", "group": "english_ca", "word_idx": 55, "category": "i/ɪ", "score": -4.51}
+{"speaker": "english147", "group": "english_ca", "word_idx": 56, "category": "r/ɹ", "score": -6.71}
+{"speaker": "english147", "group": "english_ca", "word_idx": 56, "category": "æ/ɛ", "score": -4.13}
+{"speaker": "english147", "group": "english_ca", "word_idx": 56, "category": "final devoicing", "score": -6.241}
+{"speaker": "english147", "group": "english_ca", "word_idx": 57, "category": "æ/ɛ", "score": -2.611}
+{"speaker": "english147", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -3.819}
+{"speaker": "english147", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.56}
+{"speaker": "english147", "group": "english_ca", "word_idx": 58, "category": "æ/ɛ", "score": -3.042}
+{"speaker": "english147", "group": "english_ca", "word_idx": 58, "category": "final devoicing", "score": -5.753}
+{"speaker": "english147", "group": "english_ca", "word_idx": 59, "category": "w/v", "score": -6.519}
+{"speaker": "english147", "group": "english_ca", "word_idx": 59, "category": "i/ɪ", "score": -3.501}
+{"speaker": "english147", "group": "english_ca", "word_idx": 60, "category": "w/v", "score": -5.91}
+{"speaker": "english147", "group": "english_ca", "word_idx": 60, "category": "i/ɪ", "score": -2.719}
+{"speaker": "english147", "group": "english_ca", "word_idx": 62, "category": "i/ɪ", "score": -3.672}
+{"speaker": "english147", "group": "english_ca", "word_idx": 63, "category": "h/x", "score": -7.384}
+{"speaker": "english147", "group": "english_ca", "word_idx": 63, "category": "r/ɹ", "score": -5.807}
+{"speaker": "english147", "group": "english_ca", "word_idx": 64, "category": "w/v", "score": -6.819}
+{"speaker": "english147", "group": "english_ca", "word_idx": 64, "category": "æ/ɛ", "score": -5.309}
+{"speaker": "english147", "group": "english_ca", "word_idx": 65, "category": "æ/ɛ", "score": -3.183}
+{"speaker": "english147", "group": "english_ca", "word_idx": 66, "category": "θ/ð", "score": -5.587}
+{"speaker": "english147", "group": "english_ca", "word_idx": 66, "category": "vowel reduction", "score": -6.063}
+{"speaker": "english147", "group": "english_ca", "word_idx": 67, "category": "r/ɹ", "score": -6.573}
+{"speaker": "english147", "group": "english_ca", "word_idx": 68, "category": "vowel reduction", "score": -5.976}
+{"speaker": "english155", "group": "english_ca", "word_idx": 0, "category": "i/ɪ", "score": -3.73}
+{"speaker": "english155", "group": "english_ca", "word_idx": 0, "category": "final devoicing", "score": -2.063}
+{"speaker": "english155", "group": "english_ca", "word_idx": 2, "category": "æ/ɛ", "score": -4.612}
+{"speaker": "english155", "group": "english_ca", "word_idx": 2, "category": "vowel reduction", "score": -4.105}
+{"speaker": "english155", "group": "english_ca", "word_idx": 3, "category": "æ/ɛ", "score": -4.092}
+{"speaker": "english155", "group": "english_ca", "word_idx": 4, "category": "h/x", "score": -5.526}
+{"speaker": "english155", "group": "english_ca", "word_idx": 4, "category": "r/ɹ", "score": -4.307}
+{"speaker": "english155", "group": "english_ca", "word_idx": 5, "category": "vowel reduction", "score": -6.961}
+{"speaker": "english155", "group": "english_ca", "word_idx": 6, "category": "r/ɹ", "score": -7.257}
+{"speaker": "english155", "group": "english_ca", "word_idx": 6, "category": "i/ɪ", "score": -4.498}
+{"speaker": "english155", "group": "english_ca", "word_idx": 6, "category": "ŋ/ŋg", "score": -2.931}
+{"speaker": "english155", "group": "english_ca", "word_idx": 7, "category": "θ/ð", "score": -6.459}
+{"speaker": "english155", "group": "english_ca", "word_idx": 7, "category": "i/ɪ", "score": -3.721}
+{"speaker": "english155", "group": "english_ca", "word_idx": 7, "category": "final devoicing", "score": -2.593}
+{"speaker": "english155", "group": "english_ca", "word_idx": 8, "category": "θ/ð", "score": -2.292}
+{"speaker": "english155", "group": "english_ca", "word_idx": 8, "category": "i/ɪ", "score": -5.224}
+{"speaker": "english155", "group": "english_ca", "word_idx": 8, "category": "ŋ/ŋg", "score": -4.566}
+{"speaker": "english155", "group": "english_ca", "word_idx": 8, "category": "final devoicing", "score": -3.462}
+{"speaker": "english155", "group": "english_ca", "word_idx": 9, "category": "w/v", "score": -7.536}
+{"speaker": "english155", "group": "english_ca", "word_idx": 9, "category": "i/ɪ", "score": -5.406}
+{"speaker": "english155", "group": "english_ca", "word_idx": 9, "category": "θ/ð", "score": -6.58}
+{"speaker": "english155", "group": "english_ca", "word_idx": 9, "category": "final devoicing", "score": -3.244}
+{"speaker": "english155", "group": "english_ca", "word_idx": 10, "category": "h/x", "score": -5.604}
+{"speaker": "english155", "group": "english_ca", "word_idx": 10, "category": "r/ɹ", "score": -3.341}
+{"speaker": "english155", "group": "english_ca", "word_idx": 11, "category": "r/ɹ", "score": -5.868}
+{"speaker": "english155", "group": "english_ca", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.237}
+{"speaker": "english155", "group": "english_ca", "word_idx": 12, "category": "θ/ð", "score": -5.01}
+{"speaker": "english155", "group": "english_ca", "word_idx": 12, "category": "vowel reduction", "score": -6.993}
+{"speaker": "english155", "group": "english_ca", "word_idx": 14, "category": "i/ɪ", "score": -4.719}
+{"speaker": "english155", "group": "english_ca", "word_idx": 15, "category": "final devoicing", "score": -3.202}
+{"speaker": "english155", "group": "english_ca", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.108}
+{"speaker": "english155", "group": "english_ca", "word_idx": 16, "category": "w/v", "score": -7.716}
+{"speaker": "english155", "group": "english_ca", "word_idx": 16, "category": "final devoicing", "score": -4.313}
+{"speaker": "english155", "group": "english_ca", "word_idx": 17, "category": "r/ɹ", "score": -6.677}
+{"speaker": "english155", "group": "english_ca", "word_idx": 17, "category": "æ/ɛ", "score": -4.022}
+{"speaker": "english155", "group": "english_ca", "word_idx": 19, "category": "i/ɪ", "score": -0.115}
+{"speaker": "english155", "group": "english_ca", "word_idx": 19, "category": "final devoicing", "score": -3.483}
+{"speaker": "english155", "group": "english_ca", "word_idx": 20, "category": "w/v", "score": -8.439}
+{"speaker": "english155", "group": "english_ca", "word_idx": 20, "category": "final devoicing", "score": -6.257}
+{"speaker": "english155", "group": "english_ca", "word_idx": 21, "category": "θ/ð", "score": -4.27}
+{"speaker": "english155", "group": "english_ca", "word_idx": 21, "category": "i/ɪ", "score": -4.973}
+{"speaker": "english155", "group": "english_ca", "word_idx": 22, "category": "æ/ɛ", "score": -3.208}
+{"speaker": "english155", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -2.954}
+{"speaker": "english155", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -5.206}
+{"speaker": "english155", "group": "english_ca", "word_idx": 23, "category": "ʌ/ɑ", "score": -3.988}
+{"speaker": "english155", "group": "english_ca", "word_idx": 23, "category": "w/v", "score": -6.255}
+{"speaker": "english155", "group": "english_ca", "word_idx": 23, "category": "final devoicing", "score": -6.876}
+{"speaker": "english155", "group": "english_ca", "word_idx": 25, "category": "i/ɪ", "score": -4.202}
+{"speaker": "english155", "group": "english_ca", "word_idx": 25, "category": "final devoicing", "score": -4.865}
+{"speaker": "english155", "group": "english_ca", "word_idx": 26, "category": "æ/ɛ", "score": -1.576}
+{"speaker": "english155", "group": "english_ca", "word_idx": 26, "category": "final devoicing", "score": -5.27}
+{"speaker": "english155", "group": "english_ca", "word_idx": 27, "category": "i/ɪ", "score": -2.851}
+{"speaker": "english155", "group": "english_ca", "word_idx": 28, "category": "vowel reduction", "score": -5.248}
+{"speaker": "english155", "group": "english_ca", "word_idx": 29, "category": "æ/ɛ", "score": -3.964}
+{"speaker": "english155", "group": "english_ca", "word_idx": 31, "category": "h/x", "score": -5.921}
+{"speaker": "english155", "group": "english_ca", "word_idx": 31, "category": "r/ɹ", "score": -3.513}
+{"speaker": "english155", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -6.898}
+{"speaker": "english155", "group": "english_ca", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.654}
+{"speaker": "english155", "group": "english_ca", "word_idx": 32, "category": "θ/ð", "score": -6.31}
+{"speaker": "english155", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -4.079}
+{"speaker": "english155", "group": "english_ca", "word_idx": 32, "category": "vowel reduction", "score": -7.056}
+{"speaker": "english155", "group": "english_ca", "word_idx": 33, "category": "ʌ/ɑ", "score": -4.254}
+{"speaker": "english155", "group": "english_ca", "word_idx": 33, "category": "final devoicing", "score": -6.196}
+{"speaker": "english155", "group": "english_ca", "word_idx": 34, "category": "w/v", "score": -7.32}
+{"speaker": "english155", "group": "english_ca", "word_idx": 34, "category": "i/ɪ", "score": -1.779}
+{"speaker": "english155", "group": "english_ca", "word_idx": 36, "category": "i/ɪ", "score": -3.958}
+{"speaker": "english155", "group": "english_ca", "word_idx": 36, "category": "final devoicing", "score": -4.208}
+{"speaker": "english155", "group": "english_ca", "word_idx": 37, "category": "vowel reduction", "score": -5.113}
+{"speaker": "english155", "group": "english_ca", "word_idx": 39, "category": "æ/ɛ", "score": -4.286}
+{"speaker": "english155", "group": "english_ca", "word_idx": 39, "category": "i/ɪ", "score": -4.123}
+{"speaker": "english155", "group": "english_ca", "word_idx": 41, "category": "æ/ɛ", "score": -1.98}
+{"speaker": "english155", "group": "english_ca", "word_idx": 41, "category": "final devoicing", "score": -3.342}
+{"speaker": "english155", "group": "english_ca", "word_idx": 42, "category": "vowel reduction", "score": -5.136}
+{"speaker": "english155", "group": "english_ca", "word_idx": 43, "category": "i/ɪ", "score": -4.684}
+{"speaker": "english155", "group": "english_ca", "word_idx": 43, "category": "final devoicing", "score": -3.852}
+{"speaker": "english155", "group": "english_ca", "word_idx": 45, "category": "r/ɹ", "score": -6.324}
+{"speaker": "english155", "group": "english_ca", "word_idx": 45, "category": "ʌ/ɑ", "score": -1.98}
+{"speaker": "english155", "group": "english_ca", "word_idx": 45, "category": "final devoicing", "score": -4.211}
+{"speaker": "english155", "group": "english_ca", "word_idx": 46, "category": "r/ɹ", "score": -4.136}
+{"speaker": "english155", "group": "english_ca", "word_idx": 46, "category": "vowel reduction", "score": -4.136}
+{"speaker": "english155", "group": "english_ca", "word_idx": 47, "category": "θ/ð", "score": -6.153}
+{"speaker": "english155", "group": "english_ca", "word_idx": 47, "category": "vowel reduction", "score": -6.353}
+{"speaker": "english155", "group": "english_ca", "word_idx": 48, "category": "i/ɪ", "score": -4.548}
+{"speaker": "english155", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -3.76}
+{"speaker": "english155", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -5.076}
+{"speaker": "english155", "group": "english_ca", "word_idx": 49, "category": "i/ɪ", "score": -2.348}
+{"speaker": "english155", "group": "english_ca", "word_idx": 50, "category": "æ/ɛ", "score": 0.526}
+{"speaker": "english155", "group": "english_ca", "word_idx": 52, "category": "θ/ð", "score": -7.072}
+{"speaker": "english155", "group": "english_ca", "word_idx": 52, "category": "i/ɪ", "score": -2.718}
+{"speaker": "english155", "group": "english_ca", "word_idx": 52, "category": "final devoicing", "score": -2.571}
+{"speaker": "english155", "group": "english_ca", "word_idx": 53, "category": "θ/ð", "score": -2.968}
+{"speaker": "english155", "group": "english_ca", "word_idx": 53, "category": "i/ɪ", "score": -4.988}
+{"speaker": "english155", "group": "english_ca", "word_idx": 53, "category": "ŋ/ŋg", "score": -4.399}
+{"speaker": "english155", "group": "english_ca", "word_idx": 53, "category": "final devoicing", "score": -3.195}
+{"speaker": "english155", "group": "english_ca", "word_idx": 54, "category": "i/ɪ", "score": -5.753}
+{"speaker": "english155", "group": "english_ca", "word_idx": 55, "category": "θ/ð", "score": -4.157}
+{"speaker": "english155", "group": "english_ca", "word_idx": 55, "category": "r/ɹ", "score": -5.967}
+{"speaker": "english155", "group": "english_ca", "word_idx": 55, "category": "i/ɪ", "score": -3.799}
+{"speaker": "english155", "group": "english_ca", "word_idx": 56, "category": "r/ɹ", "score": -6.077}
+{"speaker": "english155", "group": "english_ca", "word_idx": 56, "category": "æ/ɛ", "score": -4.248}
+{"speaker": "english155", "group": "english_ca", "word_idx": 56, "category": "final devoicing", "score": -6.646}
+{"speaker": "english155", "group": "english_ca", "word_idx": 57, "category": "æ/ɛ", "score": -2.939}
+{"speaker": "english155", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -3.782}
+{"speaker": "english155", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.355}
+{"speaker": "english155", "group": "english_ca", "word_idx": 58, "category": "æ/ɛ", "score": -3.425}
+{"speaker": "english155", "group": "english_ca", "word_idx": 58, "category": "final devoicing", "score": -4.576}
+{"speaker": "english155", "group": "english_ca", "word_idx": 59, "category": "w/v", "score": -5.758}
+{"speaker": "english155", "group": "english_ca", "word_idx": 59, "category": "i/ɪ", "score": -2.164}
+{"speaker": "english155", "group": "english_ca", "word_idx": 60, "category": "w/v", "score": -6.527}
+{"speaker": "english155", "group": "english_ca", "word_idx": 60, "category": "i/ɪ", "score": -3.195}
+{"speaker": "english155", "group": "english_ca", "word_idx": 62, "category": "i/ɪ", "score": -4.366}
+{"speaker": "english155", "group": "english_ca", "word_idx": 63, "category": "h/x", "score": -6.621}
+{"speaker": "english155", "group": "english_ca", "word_idx": 63, "category": "r/ɹ", "score": -5.01}
+{"speaker": "english155", "group": "english_ca", "word_idx": 64, "category": "w/v", "score": -5.608}
+{"speaker": "english155", "group": "english_ca", "word_idx": 64, "category": "æ/ɛ", "score": -5.467}
+{"speaker": "english155", "group": "english_ca", "word_idx": 65, "category": "æ/ɛ", "score": -1.329}
+{"speaker": "english155", "group": "english_ca", "word_idx": 66, "category": "θ/ð", "score": -3.709}
+{"speaker": "english155", "group": "english_ca", "word_idx": 66, "category": "vowel reduction", "score": -6.125}
+{"speaker": "english155", "group": "english_ca", "word_idx": 67, "category": "r/ɹ", "score": -6.607}
+{"speaker": "english155", "group": "english_ca", "word_idx": 68, "category": "vowel reduction", "score": -6.328}
+{"speaker": "english32", "group": "english_ca", "word_idx": 0, "category": "i/ɪ", "score": -3.371}
+{"speaker": "english32", "group": "english_ca", "word_idx": 0, "category": "final devoicing", "score": -2.194}
+{"speaker": "english32", "group": "english_ca", "word_idx": 2, "category": "æ/ɛ", "score": -2.959}
+{"speaker": "english32", "group": "english_ca", "word_idx": 2, "category": "vowel reduction", "score": -4.168}
+{"speaker": "english32", "group": "english_ca", "word_idx": 3, "category": "æ/ɛ", "score": -4.851}
+{"speaker": "english32", "group": "english_ca", "word_idx": 4, "category": "h/x", "score": -4.499}
+{"speaker": "english32", "group": "english_ca", "word_idx": 4, "category": "r/ɹ", "score": -5.045}
+{"speaker": "english32", "group": "english_ca", "word_idx": 5, "category": "vowel reduction", "score": -6.231}
+{"speaker": "english32", "group": "english_ca", "word_idx": 6, "category": "r/ɹ", "score": -7.486}
+{"speaker": "english32", "group": "english_ca", "word_idx": 6, "category": "i/ɪ", "score": -4.142}
+{"speaker": "english32", "group": "english_ca", "word_idx": 6, "category": "ŋ/ŋg", "score": -4.137}
+{"speaker": "english32", "group": "english_ca", "word_idx": 7, "category": "θ/ð", "score": -4.13}
+{"speaker": "english32", "group": "english_ca", "word_idx": 7, "category": "i/ɪ", "score": -3.084}
+{"speaker": "english32", "group": "english_ca", "word_idx": 7, "category": "final devoicing", "score": -2.054}
+{"speaker": "english32", "group": "english_ca", "word_idx": 8, "category": "θ/ð", "score": -1.3}
+{"speaker": "english32", "group": "english_ca", "word_idx": 8, "category": "i/ɪ", "score": -4.664}
+{"speaker": "english32", "group": "english_ca", "word_idx": 8, "category": "ŋ/ŋg", "score": -3.967}
+{"speaker": "english32", "group": "english_ca", "word_idx": 8, "category": "final devoicing", "score": -3.635}
+{"speaker": "english32", "group": "english_ca", "word_idx": 9, "category": "w/v", "score": -5.138}
+{"speaker": "english32", "group": "english_ca", "word_idx": 9, "category": "i/ɪ", "score": -5.202}
+{"speaker": "english32", "group": "english_ca", "word_idx": 9, "category": "θ/ð", "score": -5.759}
+{"speaker": "english32", "group": "english_ca", "word_idx": 9, "category": "final devoicing", "score": 0.169}
+{"speaker": "english32", "group": "english_ca", "word_idx": 10, "category": "h/x", "score": -4.316}
+{"speaker": "english32", "group": "english_ca", "word_idx": 10, "category": "r/ɹ", "score": -6.327}
+{"speaker": "english32", "group": "english_ca", "word_idx": 11, "category": "r/ɹ", "score": -6.145}
+{"speaker": "english32", "group": "english_ca", "word_idx": 11, "category": "ʌ/ɑ", "score": -2.565}
+{"speaker": "english32", "group": "english_ca", "word_idx": 12, "category": "θ/ð", "score": -3.839}
+{"speaker": "english32", "group": "english_ca", "word_idx": 12, "category": "vowel reduction", "score": -6.187}
+{"speaker": "english32", "group": "english_ca", "word_idx": 14, "category": "i/ɪ", "score": -4.491}
+{"speaker": "english32", "group": "english_ca", "word_idx": 15, "category": "final devoicing", "score": -3.915}
+{"speaker": "english32", "group": "english_ca", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.533}
+{"speaker": "english32", "group": "english_ca", "word_idx": 16, "category": "w/v", "score": -7.503}
+{"speaker": "english32", "group": "english_ca", "word_idx": 16, "category": "final devoicing", "score": -2.098}
+{"speaker": "english32", "group": "english_ca", "word_idx": 17, "category": "r/ɹ", "score": -6.856}
+{"speaker": "english32", "group": "english_ca", "word_idx": 17, "category": "æ/ɛ", "score": -2.618}
+{"speaker": "english32", "group": "english_ca", "word_idx": 19, "category": "i/ɪ", "score": -4.153}
+{"speaker": "english32", "group": "english_ca", "word_idx": 19, "category": "final devoicing", "score": -5.078}
+{"speaker": "english32", "group": "english_ca", "word_idx": 20, "category": "w/v", "score": -8.969}
+{"speaker": "english32", "group": "english_ca", "word_idx": 20, "category": "final devoicing", "score": -5.211}
+{"speaker": "english32", "group": "english_ca", "word_idx": 21, "category": "θ/ð", "score": -2.523}
+{"speaker": "english32", "group": "english_ca", "word_idx": 21, "category": "i/ɪ", "score": -4.778}
+{"speaker": "english32", "group": "english_ca", "word_idx": 22, "category": "æ/ɛ", "score": -3.6}
+{"speaker": "english32", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -3.615}
+{"speaker": "english32", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -4.183}
+{"speaker": "english32", "group": "english_ca", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.854}
+{"speaker": "english32", "group": "english_ca", "word_idx": 23, "category": "w/v", "score": -7.616}
+{"speaker": "english32", "group": "english_ca", "word_idx": 23, "category": "final devoicing", "score": -6.901}
+{"speaker": "english32", "group": "english_ca", "word_idx": 25, "category": "i/ɪ", "score": -4.682}
+{"speaker": "english32", "group": "english_ca", "word_idx": 25, "category": "final devoicing", "score": -4.505}
+{"speaker": "english32", "group": "english_ca", "word_idx": 26, "category": "æ/ɛ", "score": -2.735}
+{"speaker": "english32", "group": "english_ca", "word_idx": 26, "category": "final devoicing", "score": -6.469}
+{"speaker": "english32", "group": "english_ca", "word_idx": 27, "category": "i/ɪ", "score": -2.073}
+{"speaker": "english32", "group": "english_ca", "word_idx": 28, "category": "vowel reduction", "score": -1.553}
+{"speaker": "english32", "group": "english_ca", "word_idx": 29, "category": "æ/ɛ", "score": -3.386}
+{"speaker": "english32", "group": "english_ca", "word_idx": 31, "category": "h/x", "score": -6.274}
+{"speaker": "english32", "group": "english_ca", "word_idx": 31, "category": "r/ɹ", "score": -5.323}
+{"speaker": "english32", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -6.504}
+{"speaker": "english32", "group": "english_ca", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.945}
+{"speaker": "english32", "group": "english_ca", "word_idx": 32, "category": "θ/ð", "score": -5.395}
+{"speaker": "english32", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -5.68}
+{"speaker": "english32", "group": "english_ca", "word_idx": 32, "category": "vowel reduction", "score": -7.265}
+{"speaker": "english32", "group": "english_ca", "word_idx": 33, "category": "ʌ/ɑ", "score": -4.736}
+{"speaker": "english32", "group": "english_ca", "word_idx": 33, "category": "final devoicing", "score": -6.011}
+{"speaker": "english32", "group": "english_ca", "word_idx": 34, "category": "w/v", "score": -6.366}
+{"speaker": "english32", "group": "english_ca", "word_idx": 34, "category": "i/ɪ", "score": -1.766}
+{"speaker": "english32", "group": "english_ca", "word_idx": 36, "category": "i/ɪ", "score": -3.901}
+{"speaker": "english32", "group": "english_ca", "word_idx": 36, "category": "final devoicing", "score": -4.717}
+{"speaker": "english32", "group": "english_ca", "word_idx": 37, "category": "vowel reduction", "score": -5.008}
+{"speaker": "english32", "group": "english_ca", "word_idx": 39, "category": "æ/ɛ", "score": -4.077}
+{"speaker": "english32", "group": "english_ca", "word_idx": 39, "category": "i/ɪ", "score": -2.684}
+{"speaker": "english32", "group": "english_ca", "word_idx": 41, "category": "æ/ɛ", "score": -3.025}
+{"speaker": "english32", "group": "english_ca", "word_idx": 41, "category": "final devoicing", "score": -2.374}
+{"speaker": "english32", "group": "english_ca", "word_idx": 42, "category": "vowel reduction", "score": -4.426}
+{"speaker": "english32", "group": "english_ca", "word_idx": 43, "category": "i/ɪ", "score": -3.742}
+{"speaker": "english32", "group": "english_ca", "word_idx": 43, "category": "final devoicing", "score": -4.688}
+{"speaker": "english32", "group": "english_ca", "word_idx": 45, "category": "r/ɹ", "score": -6.716}
+{"speaker": "english32", "group": "english_ca", "word_idx": 45, "category": "ʌ/ɑ", "score": -3.936}
+{"speaker": "english32", "group": "english_ca", "word_idx": 45, "category": "final devoicing", "score": -4.281}
+{"speaker": "english32", "group": "english_ca", "word_idx": 46, "category": "r/ɹ", "score": -4.929}
+{"speaker": "english32", "group": "english_ca", "word_idx": 46, "category": "vowel reduction", "score": -5.066}
+{"speaker": "english32", "group": "english_ca", "word_idx": 47, "category": "θ/ð", "score": -4.484}
+{"speaker": "english32", "group": "english_ca", "word_idx": 47, "category": "vowel reduction", "score": -5.447}
+{"speaker": "english32", "group": "english_ca", "word_idx": 48, "category": "i/ɪ", "score": -4.415}
+{"speaker": "english32", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -4.679}
+{"speaker": "english32", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -5.353}
+{"speaker": "english32", "group": "english_ca", "word_idx": 49, "category": "i/ɪ", "score": -2.655}
+{"speaker": "english32", "group": "english_ca", "word_idx": 50, "category": "æ/ɛ", "score": 1.261}
+{"speaker": "english32", "group": "english_ca", "word_idx": 52, "category": "θ/ð", "score": -5.404}
+{"speaker": "english32", "group": "english_ca", "word_idx": 52, "category": "i/ɪ", "score": -3.024}
+{"speaker": "english32", "group": "english_ca", "word_idx": 52, "category": "final devoicing", "score": -2.859}
+{"speaker": "english32", "group": "english_ca", "word_idx": 53, "category": "θ/ð", "score": -0.584}
+{"speaker": "english32", "group": "english_ca", "word_idx": 53, "category": "i/ɪ", "score": -3.774}
+{"speaker": "english32", "group": "english_ca", "word_idx": 53, "category": "ŋ/ŋg", "score": -4.443}
+{"speaker": "english32", "group": "english_ca", "word_idx": 53, "category": "final devoicing", "score": -3.819}
+{"speaker": "english32", "group": "english_ca", "word_idx": 54, "category": "i/ɪ", "score": -5.264}
+{"speaker": "english32", "group": "english_ca", "word_idx": 55, "category": "θ/ð", "score": -4.121}
+{"speaker": "english32", "group": "english_ca", "word_idx": 55, "category": "r/ɹ", "score": -6.701}
+{"speaker": "english32", "group": "english_ca", "word_idx": 55, "category": "i/ɪ", "score": -4.056}
+{"speaker": "english32", "group": "english_ca", "word_idx": 56, "category": "r/ɹ", "score": -6.07}
+{"speaker": "english32", "group": "english_ca", "word_idx": 56, "category": "æ/ɛ", "score": -4.122}
+{"speaker": "english32", "group": "english_ca", "word_idx": 56, "category": "final devoicing", "score": -6.174}
+{"speaker": "english32", "group": "english_ca", "word_idx": 57, "category": "æ/ɛ", "score": -1.856}
+{"speaker": "english32", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.103}
+{"speaker": "english32", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.117}
+{"speaker": "english32", "group": "english_ca", "word_idx": 58, "category": "æ/ɛ", "score": -2.549}
+{"speaker": "english32", "group": "english_ca", "word_idx": 58, "category": "final devoicing", "score": -2.391}
+{"speaker": "english32", "group": "english_ca", "word_idx": 59, "category": "w/v", "score": -6.805}
+{"speaker": "english32", "group": "english_ca", "word_idx": 59, "category": "i/ɪ", "score": -2.282}
+{"speaker": "english32", "group": "english_ca", "word_idx": 60, "category": "w/v", "score": -3.678}
+{"speaker": "english32", "group": "english_ca", "word_idx": 60, "category": "i/ɪ", "score": -2.83}
+{"speaker": "english32", "group": "english_ca", "word_idx": 62, "category": "i/ɪ", "score": -3.501}
+{"speaker": "english32", "group": "english_ca", "word_idx": 63, "category": "h/x", "score": -6.121}
+{"speaker": "english32", "group": "english_ca", "word_idx": 63, "category": "r/ɹ", "score": -6.961}
+{"speaker": "english32", "group": "english_ca", "word_idx": 64, "category": "w/v", "score": -4.635}
+{"speaker": "english32", "group": "english_ca", "word_idx": 64, "category": "æ/ɛ", "score": -3.126}
+{"speaker": "english32", "group": "english_ca", "word_idx": 65, "category": "æ/ɛ", "score": -2.827}
+{"speaker": "english32", "group": "english_ca", "word_idx": 66, "category": "θ/ð", "score": -4.639}
+{"speaker": "english32", "group": "english_ca", "word_idx": 66, "category": "vowel reduction", "score": -5.354}
+{"speaker": "english32", "group": "english_ca", "word_idx": 67, "category": "r/ɹ", "score": -6.959}
+{"speaker": "english32", "group": "english_ca", "word_idx": 68, "category": "vowel reduction", "score": -5.312}
+{"speaker": "english33", "group": "english_ca", "word_idx": 0, "category": "i/ɪ", "score": -3.063}
+{"speaker": "english33", "group": "english_ca", "word_idx": 0, "category": "final devoicing", "score": -1.451}
+{"speaker": "english33", "group": "english_ca", "word_idx": 2, "category": "æ/ɛ", "score": -2.417}
+{"speaker": "english33", "group": "english_ca", "word_idx": 2, "category": "vowel reduction", "score": -4.253}
+{"speaker": "english33", "group": "english_ca", "word_idx": 3, "category": "æ/ɛ", "score": -4.553}
+{"speaker": "english33", "group": "english_ca", "word_idx": 4, "category": "h/x", "score": -6.037}
+{"speaker": "english33", "group": "english_ca", "word_idx": 4, "category": "r/ɹ", "score": -5.754}
+{"speaker": "english33", "group": "english_ca", "word_idx": 5, "category": "vowel reduction", "score": -6.37}
+{"speaker": "english33", "group": "english_ca", "word_idx": 6, "category": "r/ɹ", "score": -7.784}
+{"speaker": "english33", "group": "english_ca", "word_idx": 6, "category": "i/ɪ", "score": -4.26}
+{"speaker": "english33", "group": "english_ca", "word_idx": 6, "category": "ŋ/ŋg", "score": -3.972}
+{"speaker": "english33", "group": "english_ca", "word_idx": 7, "category": "θ/ð", "score": -5.548}
+{"speaker": "english33", "group": "english_ca", "word_idx": 7, "category": "i/ɪ", "score": -1.794}
+{"speaker": "english33", "group": "english_ca", "word_idx": 7, "category": "final devoicing", "score": -4.298}
+{"speaker": "english33", "group": "english_ca", "word_idx": 8, "category": "θ/ð", "score": -1.995}
+{"speaker": "english33", "group": "english_ca", "word_idx": 8, "category": "i/ɪ", "score": -5.059}
+{"speaker": "english33", "group": "english_ca", "word_idx": 8, "category": "ŋ/ŋg", "score": -3.877}
+{"speaker": "english33", "group": "english_ca", "word_idx": 8, "category": "final devoicing", "score": -3.867}
+{"speaker": "english33", "group": "english_ca", "word_idx": 9, "category": "w/v", "score": -6.179}
+{"speaker": "english33", "group": "english_ca", "word_idx": 9, "category": "i/ɪ", "score": -5.951}
+{"speaker": "english33", "group": "english_ca", "word_idx": 9, "category": "θ/ð", "score": -5.27}
+{"speaker": "english33", "group": "english_ca", "word_idx": 9, "category": "final devoicing", "score": 0.693}
+{"speaker": "english33", "group": "english_ca", "word_idx": 10, "category": "h/x", "score": -7.175}
+{"speaker": "english33", "group": "english_ca", "word_idx": 10, "category": "r/ɹ", "score": -5.631}
+{"speaker": "english33", "group": "english_ca", "word_idx": 11, "category": "r/ɹ", "score": -6.72}
+{"speaker": "english33", "group": "english_ca", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.704}
+{"speaker": "english33", "group": "english_ca", "word_idx": 12, "category": "θ/ð", "score": -2.306}
+{"speaker": "english33", "group": "english_ca", "word_idx": 12, "category": "vowel reduction", "score": -6.49}
+{"speaker": "english33", "group": "english_ca", "word_idx": 14, "category": "i/ɪ", "score": -4.96}
+{"speaker": "english33", "group": "english_ca", "word_idx": 15, "category": "final devoicing", "score": -3.727}
+{"speaker": "english33", "group": "english_ca", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.727}
+{"speaker": "english33", "group": "english_ca", "word_idx": 16, "category": "w/v", "score": -8.519}
+{"speaker": "english33", "group": "english_ca", "word_idx": 16, "category": "final devoicing", "score": -2.5}
+{"speaker": "english33", "group": "english_ca", "word_idx": 17, "category": "r/ɹ", "score": -7.487}
+{"speaker": "english33", "group": "english_ca", "word_idx": 17, "category": "æ/ɛ", "score": -3.242}
+{"speaker": "english33", "group": "english_ca", "word_idx": 19, "category": "i/ɪ", "score": -4.351}
+{"speaker": "english33", "group": "english_ca", "word_idx": 19, "category": "final devoicing", "score": -5.541}
+{"speaker": "english33", "group": "english_ca", "word_idx": 20, "category": "w/v", "score": -9.411}
+{"speaker": "english33", "group": "english_ca", "word_idx": 20, "category": "final devoicing", "score": -5.481}
+{"speaker": "english33", "group": "english_ca", "word_idx": 21, "category": "θ/ð", "score": -3.939}
+{"speaker": "english33", "group": "english_ca", "word_idx": 21, "category": "i/ɪ", "score": -5.37}
+{"speaker": "english33", "group": "english_ca", "word_idx": 22, "category": "æ/ɛ", "score": -3.115}
+{"speaker": "english33", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -4.388}
+{"speaker": "english33", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -5.094}
+{"speaker": "english33", "group": "english_ca", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.666}
+{"speaker": "english33", "group": "english_ca", "word_idx": 23, "category": "w/v", "score": -7.868}
+{"speaker": "english33", "group": "english_ca", "word_idx": 23, "category": "final devoicing", "score": -7.278}
+{"speaker": "english33", "group": "english_ca", "word_idx": 25, "category": "i/ɪ", "score": -4.244}
+{"speaker": "english33", "group": "english_ca", "word_idx": 25, "category": "final devoicing", "score": -5.41}
+{"speaker": "english33", "group": "english_ca", "word_idx": 26, "category": "æ/ɛ", "score": -3.096}
+{"speaker": "english33", "group": "english_ca", "word_idx": 26, "category": "final devoicing", "score": -5.675}
+{"speaker": "english33", "group": "english_ca", "word_idx": 27, "category": "i/ɪ", "score": -0.875}
+{"speaker": "english33", "group": "english_ca", "word_idx": 28, "category": "vowel reduction", "score": -3.117}
+{"speaker": "english33", "group": "english_ca", "word_idx": 29, "category": "æ/ɛ", "score": -4.363}
+{"speaker": "english33", "group": "english_ca", "word_idx": 31, "category": "h/x", "score": -6.782}
+{"speaker": "english33", "group": "english_ca", "word_idx": 31, "category": "r/ɹ", "score": -4.753}
+{"speaker": "english33", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -6.73}
+{"speaker": "english33", "group": "english_ca", "word_idx": 32, "category": "ʌ/ɑ", "score": -3.487}
+{"speaker": "english33", "group": "english_ca", "word_idx": 32, "category": "θ/ð", "score": -5.004}
+{"speaker": "english33", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -5.87}
+{"speaker": "english33", "group": "english_ca", "word_idx": 32, "category": "vowel reduction", "score": -6.719}
+{"speaker": "english33", "group": "english_ca", "word_idx": 33, "category": "ʌ/ɑ", "score": -3.667}
+{"speaker": "english33", "group": "english_ca", "word_idx": 33, "category": "final devoicing", "score": -6.098}
+{"speaker": "english33", "group": "english_ca", "word_idx": 34, "category": "w/v", "score": -6.316}
+{"speaker": "english33", "group": "english_ca", "word_idx": 34, "category": "i/ɪ", "score": -2.031}
+{"speaker": "english33", "group": "english_ca", "word_idx": 36, "category": "i/ɪ", "score": -4.051}
+{"speaker": "english33", "group": "english_ca", "word_idx": 36, "category": "final devoicing", "score": -6.143}
+{"speaker": "english33", "group": "english_ca", "word_idx": 37, "category": "vowel reduction", "score": -3.878}
+{"speaker": "english33", "group": "english_ca", "word_idx": 39, "category": "æ/ɛ", "score": -3.972}
+{"speaker": "english33", "group": "english_ca", "word_idx": 39, "category": "i/ɪ", "score": -5.12}
+{"speaker": "english33", "group": "english_ca", "word_idx": 41, "category": "æ/ɛ", "score": -3.297}
+{"speaker": "english33", "group": "english_ca", "word_idx": 41, "category": "final devoicing", "score": -4.653}
+{"speaker": "english33", "group": "english_ca", "word_idx": 42, "category": "vowel reduction", "score": -3.354}
+{"speaker": "english33", "group": "english_ca", "word_idx": 43, "category": "i/ɪ", "score": -3.815}
+{"speaker": "english33", "group": "english_ca", "word_idx": 43, "category": "final devoicing", "score": -4.365}
+{"speaker": "english33", "group": "english_ca", "word_idx": 45, "category": "r/ɹ", "score": -6.979}
+{"speaker": "english33", "group": "english_ca", "word_idx": 45, "category": "ʌ/ɑ", "score": -3.167}
+{"speaker": "english33", "group": "english_ca", "word_idx": 45, "category": "final devoicing", "score": -3.629}
+{"speaker": "english33", "group": "english_ca", "word_idx": 46, "category": "r/ɹ", "score": -2.562}
+{"speaker": "english33", "group": "english_ca", "word_idx": 46, "category": "vowel reduction", "score": -2.562}
+{"speaker": "english33", "group": "english_ca", "word_idx": 47, "category": "θ/ð", "score": -5.651}
+{"speaker": "english33", "group": "english_ca", "word_idx": 47, "category": "vowel reduction", "score": -5.422}
+{"speaker": "english33", "group": "english_ca", "word_idx": 48, "category": "i/ɪ", "score": -4.489}
+{"speaker": "english33", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -5.026}
+{"speaker": "english33", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -5.33}
+{"speaker": "english33", "group": "english_ca", "word_idx": 49, "category": "i/ɪ", "score": -3.504}
+{"speaker": "english33", "group": "english_ca", "word_idx": 50, "category": "æ/ɛ", "score": -1.528}
+{"speaker": "english33", "group": "english_ca", "word_idx": 52, "category": "θ/ð", "score": -4.98}
+{"speaker": "english33", "group": "english_ca", "word_idx": 52, "category": "i/ɪ", "score": -3.249}
+{"speaker": "english33", "group": "english_ca", "word_idx": 52, "category": "final devoicing", "score": -3.906}
+{"speaker": "english33", "group": "english_ca", "word_idx": 53, "category": "θ/ð", "score": -1.708}
+{"speaker": "english33", "group": "english_ca", "word_idx": 53, "category": "i/ɪ", "score": -4.873}
+{"speaker": "english33", "group": "english_ca", "word_idx": 53, "category": "ŋ/ŋg", "score": -4.272}
+{"speaker": "english33", "group": "english_ca", "word_idx": 53, "category": "final devoicing", "score": -4.366}
+{"speaker": "english33", "group": "english_ca", "word_idx": 54, "category": "i/ɪ", "score": -5.476}
+{"speaker": "english33", "group": "english_ca", "word_idx": 55, "category": "θ/ð", "score": -3.58}
+{"speaker": "english33", "group": "english_ca", "word_idx": 55, "category": "r/ɹ", "score": -5.495}
+{"speaker": "english33", "group": "english_ca", "word_idx": 55, "category": "i/ɪ", "score": -3.195}
+{"speaker": "english33", "group": "english_ca", "word_idx": 56, "category": "r/ɹ", "score": -7.395}
+{"speaker": "english33", "group": "english_ca", "word_idx": 56, "category": "æ/ɛ", "score": -3.448}
+{"speaker": "english33", "group": "english_ca", "word_idx": 56, "category": "final devoicing", "score": -6.617}
+{"speaker": "english33", "group": "english_ca", "word_idx": 57, "category": "æ/ɛ", "score": -2.697}
+{"speaker": "english33", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -5.172}
+{"speaker": "english33", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.283}
+{"speaker": "english33", "group": "english_ca", "word_idx": 58, "category": "æ/ɛ", "score": -3.291}
+{"speaker": "english33", "group": "english_ca", "word_idx": 58, "category": "final devoicing", "score": -5.297}
+{"speaker": "english33", "group": "english_ca", "word_idx": 59, "category": "w/v", "score": -6.684}
+{"speaker": "english33", "group": "english_ca", "word_idx": 59, "category": "i/ɪ", "score": -2.219}
+{"speaker": "english33", "group": "english_ca", "word_idx": 60, "category": "w/v", "score": -5.708}
+{"speaker": "english33", "group": "english_ca", "word_idx": 60, "category": "i/ɪ", "score": -5.893}
+{"speaker": "english33", "group": "english_ca", "word_idx": 62, "category": "i/ɪ", "score": -3.166}
+{"speaker": "english33", "group": "english_ca", "word_idx": 63, "category": "h/x", "score": -6.562}
+{"speaker": "english33", "group": "english_ca", "word_idx": 63, "category": "r/ɹ", "score": -6.419}
+{"speaker": "english33", "group": "english_ca", "word_idx": 64, "category": "w/v", "score": -6.745}
+{"speaker": "english33", "group": "english_ca", "word_idx": 64, "category": "æ/ɛ", "score": -2.102}
+{"speaker": "english33", "group": "english_ca", "word_idx": 65, "category": "æ/ɛ", "score": -4.163}
+{"speaker": "english33", "group": "english_ca", "word_idx": 66, "category": "θ/ð", "score": -4.999}
+{"speaker": "english33", "group": "english_ca", "word_idx": 66, "category": "vowel reduction", "score": -5.612}
+{"speaker": "english33", "group": "english_ca", "word_idx": 67, "category": "r/ɹ", "score": -6.778}
+{"speaker": "english33", "group": "english_ca", "word_idx": 68, "category": "vowel reduction", "score": -6.104}
+{"speaker": "english49", "group": "english_ca", "word_idx": 0, "category": "i/ɪ", "score": -3.992}
+{"speaker": "english49", "group": "english_ca", "word_idx": 0, "category": "final devoicing", "score": -2.936}
+{"speaker": "english49", "group": "english_ca", "word_idx": 2, "category": "æ/ɛ", "score": -3.996}
+{"speaker": "english49", "group": "english_ca", "word_idx": 2, "category": "vowel reduction", "score": -4.226}
+{"speaker": "english49", "group": "english_ca", "word_idx": 3, "category": "æ/ɛ", "score": -3.982}
+{"speaker": "english49", "group": "english_ca", "word_idx": 4, "category": "h/x", "score": -2.974}
+{"speaker": "english49", "group": "english_ca", "word_idx": 4, "category": "r/ɹ", "score": -4.173}
+{"speaker": "english49", "group": "english_ca", "word_idx": 5, "category": "vowel reduction", "score": -6.22}
+{"speaker": "english49", "group": "english_ca", "word_idx": 6, "category": "r/ɹ", "score": -7.729}
+{"speaker": "english49", "group": "english_ca", "word_idx": 6, "category": "i/ɪ", "score": -5.117}
+{"speaker": "english49", "group": "english_ca", "word_idx": 6, "category": "ŋ/ŋg", "score": -4.897}
+{"speaker": "english49", "group": "english_ca", "word_idx": 7, "category": "θ/ð", "score": -5.54}
+{"speaker": "english49", "group": "english_ca", "word_idx": 7, "category": "i/ɪ", "score": -3.052}
+{"speaker": "english49", "group": "english_ca", "word_idx": 7, "category": "final devoicing", "score": -2.874}
+{"speaker": "english49", "group": "english_ca", "word_idx": 8, "category": "θ/ð", "score": -3.591}
+{"speaker": "english49", "group": "english_ca", "word_idx": 8, "category": "i/ɪ", "score": -5.003}
+{"speaker": "english49", "group": "english_ca", "word_idx": 8, "category": "ŋ/ŋg", "score": -4.492}
+{"speaker": "english49", "group": "english_ca", "word_idx": 8, "category": "final devoicing", "score": -2.71}
+{"speaker": "english49", "group": "english_ca", "word_idx": 9, "category": "w/v", "score": -5.293}
+{"speaker": "english49", "group": "english_ca", "word_idx": 9, "category": "i/ɪ", "score": -6.132}
+{"speaker": "english49", "group": "english_ca", "word_idx": 9, "category": "θ/ð", "score": -5.037}
+{"speaker": "english49", "group": "english_ca", "word_idx": 9, "category": "final devoicing", "score": -1.394}
+{"speaker": "english49", "group": "english_ca", "word_idx": 10, "category": "h/x", "score": -7.088}
+{"speaker": "english49", "group": "english_ca", "word_idx": 10, "category": "r/ɹ", "score": -6.584}
+{"speaker": "english49", "group": "english_ca", "word_idx": 11, "category": "r/ɹ", "score": -6.821}
+{"speaker": "english49", "group": "english_ca", "word_idx": 11, "category": "ʌ/ɑ", "score": -3.275}
+{"speaker": "english49", "group": "english_ca", "word_idx": 12, "category": "θ/ð", "score": -5.319}
+{"speaker": "english49", "group": "english_ca", "word_idx": 12, "category": "vowel reduction", "score": -6.792}
+{"speaker": "english49", "group": "english_ca", "word_idx": 14, "category": "i/ɪ", "score": -5.134}
+{"speaker": "english49", "group": "english_ca", "word_idx": 15, "category": "final devoicing", "score": -2.915}
+{"speaker": "english49", "group": "english_ca", "word_idx": 16, "category": "ʌ/ɑ", "score": -5.22}
+{"speaker": "english49", "group": "english_ca", "word_idx": 16, "category": "w/v", "score": -7.082}
+{"speaker": "english49", "group": "english_ca", "word_idx": 16, "category": "final devoicing", "score": -0.855}
+{"speaker": "english49", "group": "english_ca", "word_idx": 17, "category": "r/ɹ", "score": -6.731}
+{"speaker": "english49", "group": "english_ca", "word_idx": 17, "category": "æ/ɛ", "score": -2.607}
+{"speaker": "english49", "group": "english_ca", "word_idx": 19, "category": "i/ɪ", "score": -3.362}
+{"speaker": "english49", "group": "english_ca", "word_idx": 19, "category": "final devoicing", "score": -4.585}
+{"speaker": "english49", "group": "english_ca", "word_idx": 20, "category": "w/v", "score": -8.377}
+{"speaker": "english49", "group": "english_ca", "word_idx": 20, "category": "final devoicing", "score": -2.643}
+{"speaker": "english49", "group": "english_ca", "word_idx": 21, "category": "θ/ð", "score": -4.087}
+{"speaker": "english49", "group": "english_ca", "word_idx": 21, "category": "i/ɪ", "score": -5.278}
+{"speaker": "english49", "group": "english_ca", "word_idx": 22, "category": "æ/ɛ", "score": -3.015}
+{"speaker": "english49", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -3.661}
+{"speaker": "english49", "group": "english_ca", "word_idx": 22, "category": "final devoicing", "score": -5.242}
+{"speaker": "english49", "group": "english_ca", "word_idx": 23, "category": "ʌ/ɑ", "score": -4.796}
+{"speaker": "english49", "group": "english_ca", "word_idx": 23, "category": "w/v", "score": -8.801}
+{"speaker": "english49", "group": "english_ca", "word_idx": 23, "category": "final devoicing", "score": -5.666}
+{"speaker": "english49", "group": "english_ca", "word_idx": 25, "category": "i/ɪ", "score": -3.998}
+{"speaker": "english49", "group": "english_ca", "word_idx": 25, "category": "final devoicing", "score": -4.468}
+{"speaker": "english49", "group": "english_ca", "word_idx": 26, "category": "æ/ɛ", "score": -3.074}
+{"speaker": "english49", "group": "english_ca", "word_idx": 26, "category": "final devoicing", "score": -4.942}
+{"speaker": "english49", "group": "english_ca", "word_idx": 27, "category": "i/ɪ", "score": -1.17}
+{"speaker": "english49", "group": "english_ca", "word_idx": 28, "category": "vowel reduction", "score": -4.133}
+{"speaker": "english49", "group": "english_ca", "word_idx": 29, "category": "æ/ɛ", "score": -2.856}
+{"speaker": "english49", "group": "english_ca", "word_idx": 31, "category": "h/x", "score": -6.395}
+{"speaker": "english49", "group": "english_ca", "word_idx": 31, "category": "r/ɹ", "score": -3.397}
+{"speaker": "english49", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -6.385}
+{"speaker": "english49", "group": "english_ca", "word_idx": 32, "category": "ʌ/ɑ", "score": -2.739}
+{"speaker": "english49", "group": "english_ca", "word_idx": 32, "category": "θ/ð", "score": -5.766}
+{"speaker": "english49", "group": "english_ca", "word_idx": 32, "category": "r/ɹ", "score": -4.226}
+{"speaker": "english49", "group": "english_ca", "word_idx": 32, "category": "vowel reduction", "score": -7.144}
+{"speaker": "english49", "group": "english_ca", "word_idx": 33, "category": "ʌ/ɑ", "score": -4.685}
+{"speaker": "english49", "group": "english_ca", "word_idx": 33, "category": "final devoicing", "score": -5.718}
+{"speaker": "english49", "group": "english_ca", "word_idx": 34, "category": "w/v", "score": -6.812}
+{"speaker": "english49", "group": "english_ca", "word_idx": 34, "category": "i/ɪ", "score": -1.684}
+{"speaker": "english49", "group": "english_ca", "word_idx": 36, "category": "i/ɪ", "score": -4.314}
+{"speaker": "english49", "group": "english_ca", "word_idx": 36, "category": "final devoicing", "score": -3.902}
+{"speaker": "english49", "group": "english_ca", "word_idx": 37, "category": "vowel reduction", "score": -4.758}
+{"speaker": "english49", "group": "english_ca", "word_idx": 39, "category": "æ/ɛ", "score": -3.656}
+{"speaker": "english49", "group": "english_ca", "word_idx": 39, "category": "i/ɪ", "score": -4.623}
+{"speaker": "english49", "group": "english_ca", "word_idx": 41, "category": "æ/ɛ", "score": -3.692}
+{"speaker": "english49", "group": "english_ca", "word_idx": 41, "category": "final devoicing", "score": -5.456}
+{"speaker": "english49", "group": "english_ca", "word_idx": 42, "category": "vowel reduction", "score": -4.668}
+{"speaker": "english49", "group": "english_ca", "word_idx": 43, "category": "i/ɪ", "score": -4.863}
+{"speaker": "english49", "group": "english_ca", "word_idx": 43, "category": "final devoicing", "score": -3.144}
+{"speaker": "english49", "group": "english_ca", "word_idx": 45, "category": "r/ɹ", "score": -6.587}
+{"speaker": "english49", "group": "english_ca", "word_idx": 45, "category": "ʌ/ɑ", "score": -4.619}
+{"speaker": "english49", "group": "english_ca", "word_idx": 45, "category": "final devoicing", "score": -4.519}
+{"speaker": "english49", "group": "english_ca", "word_idx": 46, "category": "r/ɹ", "score": -4.545}
+{"speaker": "english49", "group": "english_ca", "word_idx": 46, "category": "vowel reduction", "score": -4.545}
+{"speaker": "english49", "group": "english_ca", "word_idx": 47, "category": "θ/ð", "score": -5.65}
+{"speaker": "english49", "group": "english_ca", "word_idx": 47, "category": "vowel reduction", "score": -6.06}
+{"speaker": "english49", "group": "english_ca", "word_idx": 48, "category": "i/ɪ", "score": -5.078}
+{"speaker": "english49", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -4.033}
+{"speaker": "english49", "group": "english_ca", "word_idx": 48, "category": "final devoicing", "score": -5.074}
+{"speaker": "english49", "group": "english_ca", "word_idx": 49, "category": "i/ɪ", "score": -3.268}
+{"speaker": "english49", "group": "english_ca", "word_idx": 50, "category": "æ/ɛ", "score": 1.313}
+{"speaker": "english49", "group": "english_ca", "word_idx": 52, "category": "θ/ð", "score": -6.483}
+{"speaker": "english49", "group": "english_ca", "word_idx": 52, "category": "i/ɪ", "score": -2.822}
+{"speaker": "english49", "group": "english_ca", "word_idx": 52, "category": "final devoicing", "score": -3.289}
+{"speaker": "english49", "group": "english_ca", "word_idx": 53, "category": "θ/ð", "score": -4.101}
+{"speaker": "english49", "group": "english_ca", "word_idx": 53, "category": "i/ɪ", "score": -5.0}
+{"speaker": "english49", "group": "english_ca", "word_idx": 53, "category": "ŋ/ŋg", "score": -4.183}
+{"speaker": "english49", "group": "english_ca", "word_idx": 53, "category": "final devoicing", "score": -3.647}
+{"speaker": "english49", "group": "english_ca", "word_idx": 54, "category": "i/ɪ", "score": -6.027}
+{"speaker": "english49", "group": "english_ca", "word_idx": 55, "category": "θ/ð", "score": -4.488}
+{"speaker": "english49", "group": "english_ca", "word_idx": 55, "category": "r/ɹ", "score": -6.252}
+{"speaker": "english49", "group": "english_ca", "word_idx": 55, "category": "i/ɪ", "score": -3.952}
+{"speaker": "english49", "group": "english_ca", "word_idx": 56, "category": "r/ɹ", "score": -6.765}
+{"speaker": "english49", "group": "english_ca", "word_idx": 56, "category": "æ/ɛ", "score": -4.537}
+{"speaker": "english49", "group": "english_ca", "word_idx": 56, "category": "final devoicing", "score": -5.355}
+{"speaker": "english49", "group": "english_ca", "word_idx": 57, "category": "æ/ɛ", "score": -1.742}
+{"speaker": "english49", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -3.773}
+{"speaker": "english49", "group": "english_ca", "word_idx": 57, "category": "final devoicing", "score": -4.224}
+{"speaker": "english49", "group": "english_ca", "word_idx": 58, "category": "æ/ɛ", "score": -3.141}
+{"speaker": "english49", "group": "english_ca", "word_idx": 58, "category": "final devoicing", "score": -4.958}
+{"speaker": "english49", "group": "english_ca", "word_idx": 59, "category": "w/v", "score": -7.155}
+{"speaker": "english49", "group": "english_ca", "word_idx": 59, "category": "i/ɪ", "score": -2.728}
+{"speaker": "english49", "group": "english_ca", "word_idx": 60, "category": "w/v", "score": -5.332}
+{"speaker": "english49", "group": "english_ca", "word_idx": 60, "category": "i/ɪ", "score": -4.37}
+{"speaker": "english49", "group": "english_ca", "word_idx": 62, "category": "i/ɪ", "score": -3.931}
+{"speaker": "english49", "group": "english_ca", "word_idx": 63, "category": "h/x", "score": -7.007}
+{"speaker": "english49", "group": "english_ca", "word_idx": 63, "category": "r/ɹ", "score": -5.556}
+{"speaker": "english49", "group": "english_ca", "word_idx": 64, "category": "w/v", "score": -6.616}
+{"speaker": "english49", "group": "english_ca", "word_idx": 64, "category": "æ/ɛ", "score": -4.983}
+{"speaker": "english49", "group": "english_ca", "word_idx": 65, "category": "æ/ɛ", "score": -2.594}
+{"speaker": "english49", "group": "english_ca", "word_idx": 66, "category": "θ/ð", "score": -5.94}
+{"speaker": "english49", "group": "english_ca", "word_idx": 66, "category": "vowel reduction", "score": -5.566}
+{"speaker": "english49", "group": "english_ca", "word_idx": 67, "category": "r/ɹ", "score": -6.443}
+{"speaker": "english49", "group": "english_ca", "word_idx": 68, "category": "vowel reduction", "score": -5.892}
