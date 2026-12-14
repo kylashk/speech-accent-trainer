@@ -1,7 +1,18 @@
 import {describe, expect, it} from 'vitest';
 
 import {Contrast, ScoredWord} from './api';
-import {dueIn, fileNameFor, highlightFor, micMessage, NO_RECORDING, pickMimeType, wordNote, wordSegment} from './coach';
+import {
+  dueIn,
+  exampleText,
+  fileNameFor,
+  highlightFor,
+  ipaFor,
+  micMessage,
+  NO_RECORDING,
+  pickMimeType,
+  wordNote,
+  wordSegment,
+} from './coach';
 
 function word(flagged: string[]): ScoredWord {
   return {
@@ -100,6 +111,23 @@ describe('dueIn', () => {
     expect(dueIn(after(5 * 3_600_000), now)).toBe('in 5 hours');
     expect(dueIn(after(24 * 3_600_000), now)).toBe('tomorrow');
     expect(dueIn(after(3 * 24 * 3_600_000), now)).toBe('in 3 days');
+  });
+});
+
+describe('ipaFor', () => {
+  it('gives the IPA pair for each contrast key in the bank', () => {
+    const keys = ['th', 'wv', 'hx', 'ii', 'ae', 'dv', 'ng'];
+    expect(keys.map(ipaFor)).toEqual(['θ ð', 'w v', 'h x', 'i ɪ', 'æ ɛ', 'ɡ k', 'ŋ ŋɡ']);
+  });
+
+  it('fails on a key it does not know', () => {
+    expect(() => ipaFor('rr')).toThrow(/rr/);
+  });
+});
+
+describe('exampleText', () => {
+  it('reads the example pair as words', () => {
+    expect(exampleText('think / this')).toBe('think and this');
   });
 });
 

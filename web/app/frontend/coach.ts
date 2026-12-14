@@ -7,6 +7,26 @@ const TAIL_S = 0.25;
 const MIN_SEGMENT_S = 0.3;
 const MIME_TYPES = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'];
 const RELATIVE = new Intl.RelativeTimeFormat('en', {numeric: 'auto'});
+const IPA: Record<string, string> = {
+  th: 'θ ð',
+  wv: 'w v',
+  hx: 'h x',
+  ii: 'i ɪ',
+  ae: 'æ ɛ',
+  dv: 'ɡ k',
+  ng: 'ŋ ŋɡ',
+};
+
+/** Keyed by contrast key, as in db/bank/sentences.json. */
+export function ipaFor(key: string): string {
+  const ipa = IPA[key];
+  if (!ipa) throw new Error(`No IPA for contrast ${key}`);
+  return ipa;
+}
+
+export function exampleText(example: string): string {
+  return example.split(' / ').join(' and ');
+}
 
 /** The scorer lists only the categories over threshold in `flags`. */
 export function highlightFor(word: ScoredWord, category: string): Highlight {

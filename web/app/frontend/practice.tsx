@@ -2,7 +2,8 @@ import {ReactElement, useCallback, useEffect, useRef, useState} from 'react';
 
 import {Attempt, Contrast, createAttempt, createReview, getNext, Next, Rating} from './api';
 import {canRecord, decode, loadClip, play, startRecording, whole} from './audio';
-import {dueIn, fileNameFor, highlightFor, micMessage, NO_RECORDING, wordNote, wordSegment} from './coach';
+import {dueIn, exampleText, fileNameFor, highlightFor, ipaFor, micMessage, NO_RECORDING, wordNote} from './coach';
+import {Sentence} from './sentence';
 
 /** The scorer rejects audio over 30 s. */
 const MAX_RECORDING_S = 25;
@@ -25,8 +26,12 @@ const RATINGS: Array<{value: Rating; label: string}> = [
   {value: 4, label: 'Easy'},
 ];
 
-function errorText(error: unknown): string {
-  return error instanceof Error ? error.message : String(error);
+function PlayIcon() {
+  return (
+    <svg className="icon" viewBox="0 0 10 10" aria-hidden="true">
+      <path d="M2 1 9 5 2 9Z" />
+    </svg>
+  );
 }
 
 export function Practice() {
@@ -47,15 +52,19 @@ export function Practice() {
   }, []);
 
   useEffect(() => {
-    load().catch((e: unknown) => setError(errorText(e)));
+    load().catch((e: unknown) => {
+      console.error(e);
+      setError('Couldn’t load a sentence. Reload the page to try again.');
+    });
   }, [load]);
 
   if (!item) {
-    return error ? <p className="error">Could not load a sentence ({error}).</p> : <p className="muted">Loading…</p>;
+    return error ? <p className="error" role="alert">{error}</p> : <p className="muted">Loading…</p>;
   }
 
   const {sentence, contrast, card, tips} = item.next;
   const target = item.target;
+  const ipa = ipaFor(contrast.key);
   const scored = step.kind === 'scored' ? step : null;
   const words = scored?.attempt.words ?? null;
   const learner = scored?.learner ?? null;
@@ -89,7 +98,8 @@ export function Practice() {
       setSelected(null);
       setStep({kind: 'scored', attempt, learner});
     } catch (e) {
-      setError(errorText(e));
+      console.error(e);
+      setError('Couldn’t upload your recording. Record again.');
       setStep({kind: 'ready'});
     }
   }
@@ -103,39 +113,53 @@ export function Practice() {
       setNotice(`${contrast.name}: next review ${dueIn(review.card.due, new Date())}.`);
       await load();
     } catch (e) {
-      setError(errorText(e));
+      console.error(e);
+      setError('Couldn’t save your grade. Try again.');
     } finally {
       setSaving(false);
     }
   }
 
-  function renderWord(word: {text: string}, index: number): ReactElement {
-    const scoredWord = words?.[index];
-    const mark = scoredWord ? highlightFor(scoredWord, contrast.category) : 'none';
-    if (!scoredWord) return <span key={index} className={`word ${mark}`}>{word.text}</span>;
-
-    const compare = () => {
-      setSelected(index);
-      if (!learner) return;
-      const yours = {buffer: learner, ...wordSegment(words, index, learner.duration)};
-      if (!hasTargetWords) {
-        play([yours]);
-        return;
-      }
-      play([{buffer: target, ...wordSegment(sentence.target_words, index, target.duration)}, yours]);
-    };
-    const className = `word ${mark}${selected === index ? ' selected' : ''}`;
-    return <button key={index} type="button" className={className} onClick={compare}>{word.text}</button>;
+  function legend(): ReactElement | null {
+    if (words && learner) {
+      return hasTargetWords ? (
+        <p className="legend">
+          Upper trace: <span className="native">native</span>. Lower trace: <span className="yours">you</span>.
+          Tap a word to hear both.
+        </p>
+      ) : (
+        <p className="legend">Lower trace: <span className="yours">you</span>. Tap a word to hear how you said it.</p>
+      );
+    }
+    if (!hasTargetWords) return null;
+    return (
+      <p className="legend">
+        Upper trace: <span className="native">the native speaker</span>.
+        {!micBlocked && ' Record to add yours below it.'}
+      </p>
+    );
   }
 
   function recordButton(): ReactElement {
     switch (step.kind) {
       case 'ready':
-        return <button type="button" className="primary" onClick={record}>Record</button>;
+        return (
+          <button type="button" className="primary" onClick={record}>
+            <span className="dot" aria-hidden="true" />Record
+          </button>
+        );
       case 'scored':
-        return <button type="button" onClick={record}>Record again</button>;
+        return (
+          <button type="button" onClick={record}>
+            <span className="dot" aria-hidden="true" />Record again
+          </button>
+        );
       case 'recording':
-        return <button type="button" className="primary recording" onClick={() => stopRecording(step.stop)}>Stop</button>;
+        return (
+          <button type="button" className="recording" onClick={() => stopRecording(step.stop)}>
+            <span className="square" aria-hidden="true" />Stop
+          </button>
+        );
       case 'uploading':
         return <button type="button" disabled>Checking…</button>;
     }
@@ -146,30 +170,40 @@ export function Practice() {
   return (
     <article className="practice">
       {notice && <p className="notice">{notice}</p>}
-      {error && <p className="error">Something went wrong ({error}). Please try again.</p>}
+      {error && <p className="error" role="alert">{error}</p>}
 
-      <header>
-        <h1>{contrast.name}</h1>
-        <p className="muted">{contrast.example} · {card.state === 'new' ? 'new' : `due ${dueIn(card.due, new Date())}`}</p>
+      <header className="contrast">
+        <h1><span className="ipa">{ipa}</span> {contrast.name}</h1>
+        <p>
+          As in {exampleText(contrast.example)}.{' '}
+          {card.state === 'new' ? 'New contrast.' : `Due ${dueIn(card.due, new Date())}.`}
+        </p>
       </header>
 
-      <p className="sentence">{sentence.words.map(renderWord)}</p>
-      {words && (
-        <p className="muted">
-          {hasTargetWords ? 'Tap a word to hear the native word, then yours.' : 'Tap a word to hear how you said it.'}
+      <Sentence
+        words={sentence.words}
+        scored={words}
+        category={contrast.category}
+        target={target}
+        targetWords={hasTargetWords ? sentence.target_words : null}
+        learner={learner}
+        selected={selected}
+        onSelect={setSelected}
+      />
+      {legend()}
+      {selectedWord && (
+        <p className={highlightFor(selectedWord, contrast.category) === 'check' ? 'note flagged' : 'note'}>
+          {wordNote(selectedWord, contrast, tips) ?? `Nothing flagged on “${selectedWord.text}”.`}
         </p>
       )}
-      {selectedWord && (
-        <p className="note">{wordNote(selectedWord, contrast, tips) ?? `Nothing flagged on “${selectedWord.text}”.`}</p>
-      )}
 
-      <div className="controls">
-        <button type="button" onClick={() => play([whole(target)])}>{scored ? 'Native' : 'Listen'}</button>
-        {learner && <button type="button" onClick={() => play([whole(learner)])}>You</button>}
+      <div className="transport">
+        <button type="button" onClick={() => play([whole(target)])}><PlayIcon />{scored ? 'Native' : 'Listen'}</button>
+        {learner && <button type="button" onClick={() => play([whole(learner)])}><PlayIcon />You</button>}
         {!micBlocked && recordButton()}
       </div>
       {step.kind === 'recording' && (
-        <p className="muted">Recording. It stops by itself after {MAX_RECORDING_S} seconds.</p>
+        <p className="hint">Recording. It stops by itself after {MAX_RECORDING_S} seconds.</p>
       )}
 
       {micBlocked && <p className="note">{micBlocked}</p>}
@@ -177,8 +211,8 @@ export function Practice() {
 
       {(scored || micBlocked) && (
         <section className="rate">
-          <p>How was your {contrast.name}? You grade it; the highlights are only suggestions.</p>
-          <div className="controls">
+          <p>How was your {ipa}? You decide; the marks are only suggestions.</p>
+          <div className="grades">
             {RATINGS.map(({value, label}) => (
               <button key={value} type="button" disabled={saving} onClick={() => rate(value)}>{label}</button>
             ))}
@@ -194,14 +228,16 @@ function Feedback({attempt, contrast}: {attempt: Attempt; contrast: Contrast}): 
     case 'scored': {
       const marks = attempt.words.map((word) => highlightFor(word, contrast.category));
       return (
-        <div className="note">
+        <div className={marks.includes('check') ? 'note flagged' : 'note'}>
           {marks.includes('check') ? (
-            <p>Words marked <span className="word check">check this</span> may be worth another listen.</p>
+            <p>Words marked <span className="check">check this</span> may be worth another listen.</p>
           ) : (
             <p>Nothing marked for {contrast.name}. The model misses about a third of slips, so compare by ear too.</p>
           )}
+          {marks.includes('other') && (
+            <p>Words with a <span className="other">dotted underline</span> were flagged for a different sound.</p>
+          )}
           <p>Tip: {contrast.tip}</p>
-          {marks.includes('other') && <p className="muted">Dotted words were flagged for a different sound.</p>}
         </div>
       );
     }
@@ -210,7 +246,7 @@ function Feedback({attempt, contrast}: {attempt: Attempt; contrast: Contrast}): 
     case 'unavailable':
       return (
         <p className="note">
-          The pronunciation checker is not available right now, so there are no suggestions this time.
+          The pronunciation checker isn’t available right now, so there are no marks this time.
           Compare Native and You by ear, then grade yourself.
         </p>
       );

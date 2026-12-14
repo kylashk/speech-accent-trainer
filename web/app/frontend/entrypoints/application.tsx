@@ -1,3 +1,7 @@
+import '@fontsource/andika/400.css';
+import '@fontsource/andika/700.css';
+import '@fontsource/noto-sans/greek-400.css';
+import '@fontsource/noto-sans/greek-700.css';
 import '../styles.css';
 
 import {StrictMode} from 'react';

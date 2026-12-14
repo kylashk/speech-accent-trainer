@@ -1,162 +1,445 @@
 :root {
-  --ink: #1f2933;
-  --muted: #61707f;
-  --line: #d9dee3;
-  --accent: #2457c5;
-  --check: #fde68a;
-  --error: #b42318;
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --paper: #eef2ef;
+  --surface: #fff;
+  --ink: #17222d;
+  --muted: #56636f;
+  --rule: #c9d1cc;
+  --native: #2a5d8f;
+  --you: #1f7a60;
+  --marker: #ffd84d;
+  --record: #d42b3c;
+  --note: #f6f8f6;
   color: var(--ink);
+  /* Andika has no Greek, and θ is a contrast symbol; Noto Sans loads only for Greek glyphs. */
+  font-family: Andika, "Noto Sans", system-ui, sans-serif;
   line-height: 1.5;
 }
 
 body {
-  margin: 0 auto;
-  max-width: 36rem;
-  padding: 1rem;
+  background: var(--paper);
+  margin: 0;
+  padding: 2rem 1rem;
 }
 
 h1 {
-  font-size: 1.5rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
   margin: 0;
 }
 
 p {
   margin: 0.5rem 0;
+  max-width: 65ch;
 }
 
-.muted {
+:focus-visible {
+  outline: 2px solid var(--native);
+  outline-offset: 2px;
+}
+
+.muted,
+.hint,
+.notice {
   color: var(--muted);
-  font-size: 0.9rem;
 }
 
-.site {
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 1rem;
+.hint,
+.notice,
+.legend {
+  font-size: 0.875rem;
 }
 
-.site nav {
+.error {
+  font-weight: 700;
+}
+
+.panel {
+  background: var(--surface);
+  border-radius: 6px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 40rem;
+  padding: 1.5rem 1.75rem;
+}
+
+header.site {
+  align-items: baseline;
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  justify-content: space-between;
+  margin: -0.75rem 0 1rem;
 }
 
-.site a {
-  color: var(--accent);
+.brand {
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: var(--ink);
+  display: inline-block;
+  padding: 0.625rem 0;
   text-decoration: none;
 }
 
-.site a[aria-current="page"] {
-  font-weight: 600;
+nav a[aria-current="page"] {
   text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+
+footer.site {
+  box-sizing: border-box;
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin: 1rem auto 0;
+  max-width: 40rem;
+  padding: 0 1.75rem;
+}
+
+/* Practice */
+
+.contrast h1 {
+  font-size: 1rem;
+}
+
+.contrast .ipa {
+  font-size: 1.75rem;
+  margin-right: 0.5rem;
+}
+
+.contrast p {
+  color: var(--muted);
+  margin: 0.25rem 0 0;
 }
 
 .sentence {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.2rem 0.4rem;
-  font-size: 1.5rem;
-  margin: 1.25rem 0;
+  font-size: 1.9rem;
+  gap: 0.5rem 0.6rem;
+  line-height: 1.2;
+  margin: 1.75rem 0 0.75rem;
+  max-width: none;
 }
 
 .word {
-  border-radius: 0.3rem;
-  padding: 0 0.15rem;
+  align-items: flex-start;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: inherit;
+  display: inline-flex;
+  flex-direction: column;
+  font: inherit;
+  margin: 0;
+  min-height: 44px;
+  padding: 0 0 2px;
 }
 
 button.word {
-  background: none;
-  border: none;
-  color: inherit;
   cursor: pointer;
-  font: inherit;
-  min-height: auto;
 }
 
-.word.check {
-  background: var(--check);
-  font-weight: 600;
+button.word:hover {
+  background: var(--note);
 }
 
-.word.other {
+.word[aria-current] {
+  border-bottom-color: var(--ink);
+}
+
+.check {
+  background: linear-gradient(transparent 18%, var(--marker) 18% 88%, transparent 88%);
+}
+
+.other {
   text-decoration: underline dotted var(--muted);
-  text-underline-offset: 0.25em;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
 }
 
-.word.selected {
-  outline: 2px solid var(--accent);
+.trace {
+  display: block;
+  height: 34px;
+  margin-top: 0.25rem;
+  position: relative;
 }
 
-.controls {
+.trace svg {
+  display: block;
+}
+
+.trace .native {
+  fill: var(--native);
+}
+
+.trace .baseline {
+  fill: var(--rule);
+}
+
+.trace g.yours {
+  animation: grow 280ms ease-out backwards;
+  fill: var(--you);
+  transform-box: fill-box;
+  transform-origin: top;
+}
+
+@keyframes grow {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+.playhead {
+  animation-name: sweep;
+  animation-timing-function: linear;
+  background: var(--ink);
+  height: 50%;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  width: 1.5px;
+}
+
+.playhead.lower {
+  top: 50%;
+}
+
+@keyframes sweep {
+  from {
+    left: 0;
+    opacity: 1;
+  }
+
+  to {
+    left: calc(100% - 1.5px);
+    opacity: 1;
+  }
+}
+
+.legend {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.legend .native {
+  color: var(--native);
+}
+
+.legend .yours {
+  color: var(--you);
+}
+
+.note {
+  background: var(--note);
+  border-left: 3px solid var(--rule);
+  padding: 0.75rem 1rem;
+}
+
+.note.flagged {
+  border-left-color: var(--marker);
+}
+
+.note p {
+  margin: 0;
+}
+
+.note p + p {
+  margin-top: 0.5rem;
+}
+
+.transport {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin: 0.75rem 0;
+  margin: 1.25rem 0 0.75rem;
 }
 
-button {
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 0.5rem;
+.transport button,
+.grades button {
+  align-items: center;
+  background: transparent;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  color: var(--ink);
   cursor: pointer;
+  display: inline-flex;
   font: inherit;
-  min-height: 2.75rem;
-  padding: 0 1rem;
+  gap: 0.5rem;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 0.875rem;
 }
 
-button.primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
+.transport button:hover:enabled,
+.grades button:hover:enabled {
+  background: var(--note);
 }
 
-button.recording {
-  background: var(--error);
-  border-color: var(--error);
+.transport .primary,
+.transport .primary:hover:enabled {
+  background: var(--ink);
+  color: var(--surface);
 }
 
-button:disabled {
+.transport .recording,
+.transport .recording:hover:enabled {
+  background: var(--record);
+  border-color: var(--record);
+  color: var(--surface);
+}
+
+.transport button:disabled,
+.grades button:disabled {
   cursor: default;
   opacity: 0.6;
 }
 
-.note {
-  background: #f5f7fa;
-  border-radius: 0.5rem;
-  padding: 0.5rem 0.75rem;
+.icon {
+  fill: currentColor;
+  height: 0.625rem;
+  width: 0.625rem;
 }
 
-.notice {
-  color: var(--muted);
+.dot,
+.square {
+  height: 0.625rem;
+  width: 0.625rem;
 }
 
-.error {
-  color: var(--error);
+.dot {
+  background: var(--record);
+  border-radius: 50%;
+}
+
+.square {
+  background: currentColor;
 }
 
 .rate {
-  border-top: 1px solid var(--line);
-  margin-top: 1rem;
-  padding-top: 0.5rem;
+  margin-top: 1.75rem;
 }
 
-.progress {
+.grades {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grades button {
+  border: 1px solid var(--rule);
+  padding: 0 0.5rem;
+}
+
+/* Progress */
+
+.progress ul {
   list-style: none;
+  margin: 1.5rem 0 0;
   padding: 0;
 }
 
 .progress li {
-  border-bottom: 1px solid var(--line);
-  padding: 0.5rem 0;
+  align-items: start;
+  display: grid;
+  gap: 0.25rem 1rem;
+  grid-template-columns: 4.5rem 1fr 11rem;
+  padding: 1rem 0;
 }
 
-.bar {
-  background: var(--line);
-  border-radius: 0.25rem;
-  height: 0.5rem;
+.progress li + li {
+  border-top: 1px solid var(--rule);
 }
 
-.bar div {
-  background: var(--accent);
-  border-radius: 0.25rem;
+.progress .ipa {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.progress .ipa,
+.contrast-name {
+  align-self: baseline;
+}
+
+.progress .contrast-name,
+.progress .strength p {
+  margin: 0;
+}
+
+.contrast-name span {
+  color: var(--muted);
+  display: block;
+}
+
+.strength {
+  font-size: 0.875rem;
+}
+
+.meter {
+  background: var(--rule);
+  height: 6px;
+  margin: 1.125rem 0 0.625rem;
+  position: relative;
+}
+
+.meter div {
+  background: var(--ink);
   height: 100%;
+}
+
+.meter::after {
+  background: var(--ink);
+  bottom: -4px;
+  content: "";
+  left: 90%;
+  position: absolute;
+  top: -4px;
+  width: 1px;
+}
+
+@media (max-width: 40rem) {
+  body {
+    padding: 0 0 1.5rem;
+  }
+
+  .panel {
+    border-radius: 0;
+    padding: 1.25rem 1rem 1.5rem;
+  }
+
+  footer.site {
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .sentence {
+    font-size: 1.55rem;
+  }
+
+  .progress li {
+    grid-template-columns: 3.75rem 1fr;
+  }
+
+  .strength {
+    grid-column: 2;
+  }
+
+  .meter {
+    margin-top: 0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trace g.yours {
+    animation: none;
+  }
 }

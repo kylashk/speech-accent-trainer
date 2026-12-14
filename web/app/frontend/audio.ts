@@ -6,7 +6,7 @@ export interface Clip {
   duration: number;
 }
 
-const GAP_S = 0.3;
+export const GAP_S = 0.3;
 
 let context: AudioContext | undefined;
 let playing: AudioBufferSourceNode[] = [];
@@ -44,6 +44,31 @@ export function play(clips: Clip[]): void {
     when += clip.duration + GAP_S;
     return source;
   });
+}
+
+export function maxAmplitude(samples: Float32Array): number {
+  let max = 0;
+  for (const sample of samples) max = Math.max(max, Math.abs(sample));
+  return max;
+}
+
+/**
+ * Each bucket's largest absolute sample, divided by the whole clip's, so a quiet word stays
+ * small next to a loud one. Buckets that fall outside the clip are 0.
+ */
+export function peaks(
+  samples: Float32Array,
+  sampleRate: number,
+  segment: {offset: number; duration: number},
+  buckets: number,
+  clipMax: number,
+): number[] {
+  const perBucket = (segment.duration * sampleRate) / buckets;
+  const index = (bucket: number) =>
+    Math.min(samples.length, Math.max(0, Math.round(segment.offset * sampleRate + bucket * perBucket)));
+  return Array.from({length: buckets}, (_, bucket) =>
+    clipMax === 0 ? 0 : maxAmplitude(samples.subarray(index(bucket), index(bucket + 1))) / clipMax,
+  );
 }
 
 /** mediaDevices is undefined outside secure contexts, whatever the DOM types say. */
