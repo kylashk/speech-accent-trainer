@@ -1,0 +1,56 @@
+{"id": "th-01", "audio_s": 2.17, "per": 0.0, "expected": "ð eɪ θ ɪ ŋ k ð ə b æ θ ɪ z t uː h ɑː t", "heard": "ð eɪ θ ɪ ŋ k ð ə b æ θ ɪ z t uː h ɑː t"}
+{"id": "th-02", "audio_s": 2.6, "per": 0.077, "expected": "b oʊ θ b ɹ ʌ ð ɚ z w ɛ n t n ɔːɹ θ f ɚ ð ə w iː k ɛ n d", "heard": "b oʊ θ b ɹ ʌ ð ɚ z w ɛ n t n oːɹ θ f ɜː ð ə w iː k ɛ n d"}
+{"id": "th-03", "audio_s": 2.65, "per": 0.077, "expected": "θ æ ŋ k j uː b oʊ θ f ɚ ð ə θ ɪ k w ɔːɹ m b l æ ŋ k ɪ t", "heard": "θ ɛ ŋ k j uː b oʊ θ f ɜː ð ə θ ɪ k w ɔːɹ m b l æ ŋ k ɪ t"}
+{"id": "th-04", "audio_s": 2.5, "per": 0.045, "expected": "b oʊ θ ʌ v ð ɛ m b ɹ ʌ ʃ ð ɛɹ t iː θ æ t n aɪ t", "heard": "b oʊ θ ʌ v ð ɛ m b ɹ ʌ ʃ ð ɛ t iː θ æ t n aɪ t"}
+{"id": "th-05", "audio_s": 2.65, "per": 0.0, "expected": "ð ɪ s p æ θ ɡ oʊ z θ ɹ uː ð ə w ʊ d z t ə ð ə s aʊ θ", "heard": "ð ɪ s p æ θ ɡ oʊ z θ ɹ uː ð ə w ʊ d z t ə ð ə s aʊ θ"}
+{"id": "th-06", "audio_s": 3.12, "per": 0.067, "expected": "ð ə w ɛ ð ɚ ð ɪ s m ʌ n θ ɪ z b ɛ ɾ ɚ ð ɐ n l æ s t m ʌ n θ", "heard": "ð ə w ɛ ð ɚ ð ɪ s m ʌ n θ ɪ z b ɛ ɾ ɚ ð ə n l æ s t m ə n θ"}
+{"id": "th-07", "audio_s": 2.43, "per": 0.15, "expected": "aɪ θ ɪ ŋ k ð i ʌ ð ɚ w ʌ n ɪ z oʊ v ɚ ð ɛɹ", "heard": "aɪ θ ɪ ŋ k ð iː ʌ ð ɚ w ʌ n ɪ z oʊ v ɚ ð ɛ ɹ"}
+{"id": "th-08", "audio_s": 2.33, "per": 0.053, "expected": "ð eɪ θ ɪ ŋ k ð ɪ s θ ɪ ŋ ɪ z w ɜː θ m ɔːɹ", "heard": "ð eɪ θ ɪ ŋ k ð ɪ s θ ɪ ŋ ɪ z w ɜː θ m oːɹ"}
+{"id": "wv-01", "audio_s": 2.48, "per": 0.042, "expected": "w iː w ɪ l v ɪ z ɪ t ð ə v ɪ l ɪ dʒ ɛ v ɹ i w iː k", "heard": "w iː w əl l v ɪ z ɪ t ð ə v ɪ l ɪ dʒ ɛ v ɹ i w iː k"}
+{"id": "wv-02", "audio_s": 2.35, "per": 0.045, "expected": "w aɪ w ɜː j uː w eɪ v ɪ ŋ f ɹ ʌ m ð ə w ɪ n d oʊ", "heard": "w aɪ w ɚ j uː w eɪ v ɪ ŋ f ɹ ʌ m ð ə w ɪ n d oʊ"}
+{"id": "wv-03", "audio_s": 2.55, "per": 0.048, "expected": "ð ə w eɪ ɾ ɚ w ɔː ɹ ɐ v ɛ ɹ i w ɔːɹ m v ɛ s t", "heard": "ð ə w eɪ ɾ ɚ w ɔːɹ ɹ ɐ v ɛ ɹ i w ɔːɹ m v ɛ s t"}
+{"id": "wv-04", "audio_s": 2.55, "per": 0.091, "expected": "w iː ɔː l w eɪ z w ɔː k oʊ v ɚ ð ə w aɪ d ɹ ɪ v ɚ", "heard": "w iː ɑː l w eɪ z w ɑː k oʊ v ɚ ð ə w aɪ d ɹ ɪ v ɚ"}
+{"id": "wv-05", "audio_s": 2.7, "per": 0.0, "expected": "aɪ l ʌ v ð ə v j uː ʌ v ð ə v æ l i f ɹ ʌ m ð ə w ɛ s t", "heard": "aɪ l ʌ v ð ə v j uː ʌ v ð ə v æ l i f ɹ ʌ m ð ə w ɛ s t"}
+{"id": "wv-06", "audio_s": 2.62, "per": 0.0, "expected": "w ɪ l j uː w ɑː ʃ ð ə w ɪ n d oʊ z ð ɪ s w iː k ɛ n d", "heard": "w ɪ l j uː w ɑː ʃ ð ə w ɪ n d oʊ z ð ɪ s w iː k ɛ n d"}
+{"id": "wv-07", "audio_s": 2.75, "per": 0.0, "expected": "ð ə w ɪ n d w ʌ z v ɛ ɹ i w aɪ l d l æ s t iː v n ɪ ŋ", "heard": "ð ə w ɪ n d w ʌ z v ɛ ɹ i w aɪ l d l æ s t iː v n ɪ ŋ"}
+{"id": "wv-08", "audio_s": 2.27, "per": 0.0, "expected": "w iː d ɹ oʊ v ɐ w eɪ ɪ n ɐ w aɪ t v æ n", "heard": "w iː d ɹ oʊ v ɐ w eɪ ɪ n ɐ w aɪ t v æ n"}
+{"id": "hx-01", "audio_s": 2.52, "per": 0.0, "expected": "h iː h oʊ p s t ə b aɪ ɐ h oʊ m n ɪɹ ð ə h ɑːɹ b ɚ", "heard": "h iː h oʊ p s t ə b aɪ ɐ h oʊ m n ɪɹ ð ə h ɑːɹ b ɚ"}
+{"id": "hx-02", "audio_s": 2.05, "per": 0.188, "expected": "h aʊ h ɑː t ɪ z ɪ t h ɪɹ æ t h oʊ m", "heard": "h aʊ h ɑː ɾ ɪ z ɪ t h iː ɹ æ t h oʊ m"}
+{"id": "hx-03", "audio_s": 2.5, "per": 0.077, "expected": "h ɛ l p m iː h æ ŋ ð ɪ s h ɛ v i k oʊ t ɪ n ð ə h ɔː l", "heard": "h ɛ l p m iː h æ ŋ ð ɪ s h ɛ v i k oʊ ɾ ɪ n ð ə h ɑː l"}
+{"id": "hx-04", "audio_s": 2.62, "per": 0.04, "expected": "h oʊ l d m aɪ h æ n d w aɪ l w iː h aɪ k ʌ p ð ə h ɪ l", "heard": "h oʊ l d m aɪ h æ n d w a l w iː h aɪ k ʌ p ð ə h ɪ l"}
+{"id": "hx-05", "audio_s": 2.4, "per": 0.0, "expected": "aɪ h ɪɹ ð ə h oʊ t ɛ l h æ z ɐ h ɑː t t ʌ b", "heard": "aɪ h ɪɹ ð ə h oʊ t ɛ l h æ z ɐ h ɑː t t ʌ b"}
+{"id": "hx-06", "audio_s": 2.88, "per": 0.0, "expected": "ð ə h oʊ l h aʊ s s m ɛ l z ʌ v h ɑː t h oʊ m m eɪ d b ɹ ɛ d", "heard": "ð ə h oʊ l h aʊ s s m ɛ l z ʌ v h ɑː t h oʊ m m eɪ d b ɹ ɛ d"}
+{"id": "hx-07", "audio_s": 2.48, "per": 0.043, "expected": "h ɪ z h ɛɹ w ʌ z h ɪ d ə n b aɪ ɐ h j uː dʒ h æ t", "heard": "h ɪ z h ɛɹ w ʌ z h ɪ d ə n b aɪ ɐ h uː dʒ h æ t"}
+{"id": "hx-08", "audio_s": 2.62, "per": 0.042, "expected": "h uː ɪ z ð ə h æ p i m æ n b ᵻ h aɪ n d ð ə h aʊ s", "heard": "h uː ɪ z ð ə h æ p i m æ n b ᵻ aɪ n d ð ə h aʊ s"}
+{"id": "ii-01", "audio_s": 2.43, "per": 0.043, "expected": "p l iː z s ɪ t ɪ n ð ə s iː t b aɪ ð ə w ɪ n d oʊ", "heard": "p l iː z s ɪ ɾ ɪ n ð ə s iː t b aɪ ð ə w ɪ n d oʊ"}
+{"id": "ii-02", "audio_s": 2.4, "per": 0.05, "expected": "ð ə k ɪ d z iː t tʃ iː z æ ɾ ɛ v ɹ i m iː l", "heard": "ð ə k ɪ d z iː t tʃ iː z æ t ɛ v ɹ i m iː l"}
+{"id": "ii-03", "audio_s": 2.35, "per": 0.0, "expected": "w iː n iː d t ə f ɪ k s ð ə l iː k ɪ n ð ɪ s p aɪ p", "heard": "w iː n iː d t ə f ɪ k s ð ə l iː k ɪ n ð ɪ s p aɪ p"}
+{"id": "ii-04", "audio_s": 1.9, "per": 0.059, "expected": "h iː w ɪ l l iː v ɪ ɾ ɔ n ð ə ʃ ɪ p", "heard": "h iː w ɪ l iː v ɪ ɾ ɔ n ð ə ʃ ɪ p"}
+{"id": "ii-05", "audio_s": 2.4, "per": 0.0, "expected": "d ɪ d j uː f iː d ð ə l ɪ ɾ əl ʃ iː p ð ɪ s w iː k", "heard": "d ɪ d j uː f iː d ð ə l ɪ ɾ əl ʃ iː p ð ɪ s w iː k"}
+{"id": "ii-06", "audio_s": 2.17, "per": 0.05, "expected": "k iː p ð ɪ s t ɪ k ɪ t ɪ n j ɚ p ɑː k ɪ t", "heard": "k iː p ð ɪ s t ɪ k ɪ ɾ ɪ n j ɚ p ɑː k ɪ t"}
+{"id": "ii-07", "audio_s": 2.43, "per": 0.1, "expected": "ð iː z ɡ ɹ iː n b iː n z n iː d m ɔːɹ s ɔ l t", "heard": "ð iː z ɡ ɹ iː n b iː n z n iː d m oːɹ s ɑː l t"}
+{"id": "ii-08", "audio_s": 2.25, "per": 0.0, "expected": "ɪ z h ɪ z s ɪ s t ɚ s t ɪ l ɪ n ð ə s ɪ ɾ i", "heard": "ɪ z h ɪ z s ɪ s t ɚ s t ɪ l ɪ n ð ə s ɪ ɾ i"}
+{"id": "ae-01", "audio_s": 2.23, "per": 0.053, "expected": "ð ə b l æ k k æ t s æ t ɔ n m aɪ b ɛ d", "heard": "ð ə b l æ k k æ t s æ ɾ ɔ n m aɪ b ɛ d"}
+{"id": "ae-02", "audio_s": 2.6, "per": 0.04, "expected": "d æ d l ɛ f t h ɪ z dʒ æ k ɪ t ɔ n ð ə b æ k s iː t", "heard": "d æ d l ɛ f t h ɪ z dʒ æ k ɪ ɾ ɔ n ð ə b æ k s iː t"}
+{"id": "ae-03", "audio_s": 2.35, "per": 0.0, "expected": "aɪ ɡ ɛ t b æ d h ɛ d eɪ k s æ f t ɚ l ʌ n tʃ", "heard": "aɪ ɡ ɛ t b æ d h ɛ d eɪ k s æ f t ɚ l ʌ n tʃ"}
+{"id": "ae-04", "audio_s": 2.48, "per": 0.0, "expected": "ɡ ɛ t ð ə ɡ ɹ iː n æ p əl f ɹ ʌ m ð ə b æ k ʃ ɛ l f", "heard": "ɡ ɛ t ð ə ɡ ɹ iː n æ p əl f ɹ ʌ m ð ə b æ k ʃ ɛ l f"}
+{"id": "ae-05", "audio_s": 2.7, "per": 0.0, "expected": "m aɪ b ɛ s t f ɹ ɛ n d h æ z ɐ f æ s t ɹ ɛ d k ɑːɹ", "heard": "m aɪ b ɛ s t f ɹ ɛ n d h æ z ɐ f æ s t ɹ ɛ d k ɑːɹ"}
+{"id": "ae-06", "audio_s": 2.27, "per": 0.0, "expected": "tʃ ɛ k ð ə m æ p b ᵻ f ɔːɹ j uː h ɛ d b æ k", "heard": "tʃ ɛ k ð ə m æ p b ᵻ f ɔːɹ j uː h ɛ d b æ k"}
+{"id": "ae-07", "audio_s": 2.4, "per": 0.083, "expected": "ʃ iː p æ k t ɐ f ɹ ɛ ʃ s æ l ə d f ɚ ð ə t ɹ ɪ p", "heard": "ʃ iː p æ k t ɐ f ɹ ɛ ʃ s æ l ᵻ d f ɜː ð ə t ɹ ɪ p"}
+{"id": "ae-08", "audio_s": 2.3, "per": 0.045, "expected": "aɪ ɡ ɛ s ð ə k æ t s s l ɛ p t ɔ n ð ə d ɛ k", "heard": "aɪ ɡ ɛ s ð ə k æ t s l ɛ p t ɔ n ð ə d ɛ k"}
+{"id": "dv-01", "audio_s": 2.27, "per": 0.0, "expected": "l iː v ð ə b ɪ ɡ b æ ɡ b aɪ ð ə b ɛ d", "heard": "l iː v ð ə b ɪ ɡ b æ ɡ b aɪ ð ə b ɛ d"}
+{"id": "dv-02", "audio_s": 2.27, "per": 0.053, "expected": "ð ə d ɑː ɡ z ɹ æ n ə k ɹ ɑː s ð ə ɹ oʊ d", "heard": "ð ə d ɑː ɡ z ɹ æ n ɐ k ɹ ɑː s ð ə ɹ oʊ d"}
+{"id": "dv-03", "audio_s": 2.43, "per": 0.043, "expected": "h ɪ z dʒ ɑː b w ʌ z h ɑːɹ d b ʌ t h iː l ʌ v d ɪ t", "heard": "h ɪ z dʒ ɑː b w ʌ z h ɑːɹ d b ʌ d h iː l ʌ v d ɪ t"}
+{"id": "dv-04", "audio_s": 2.35, "per": 0.0, "expected": "ð ə k oʊ l d w ɪ n d m eɪ d m aɪ n oʊ z ɹ ɛ d", "heard": "ð ə k oʊ l d w ɪ n d m eɪ d m aɪ n oʊ z ɹ ɛ d"}
+{"id": "dv-05", "audio_s": 2.05, "per": 0.059, "expected": "s eɪ v ð ə b ɹ ɛ d f ɚ ð ə k ɪ d z", "heard": "s eɪ v ð ə b ɹ ɛ d f ɜː ð ə k ɪ d z"}
+{"id": "dv-06", "audio_s": 2.55, "per": 0.0, "expected": "ɡ ɹ æ b ð ə ɹ æ ɡ ð ɛ n s k ɹ ʌ b ð ə t ʌ b", "heard": "ɡ ɹ æ b ð ə ɹ æ ɡ ð ɛ n s k ɹ ʌ b ð ə t ʌ b"}
+{"id": "dv-07", "audio_s": 2.33, "per": 0.045, "expected": "w iː h ɪ d ð ə ɡ oʊ l d b ᵻ h aɪ n d ð ə ʃ ɛ d", "heard": "w iː h ɪ d ð ə ɡ oʊ l d b ɪ h aɪ n d ð ə ʃ ɛ d"}
+{"id": "dv-08", "audio_s": 2.27, "per": 0.0, "expected": "ð ə b ɜː d h æ z ɐ b ɪ ɡ ɹ ɛ d b iː k", "heard": "ð ə b ɜː d h æ z ɐ b ɪ ɡ ɹ ɛ d b iː k"}
+{"id": "ng-01", "audio_s": 2.4, "per": 0.053, "expected": "ð ə j ʌ ŋ s ɪ ŋ ɚ s æ ŋ ɐ l ɔ ŋ s ɔ ŋ", "heard": "ð ə j ʌ ŋ s ɪ ŋ ɚ s æ ŋ ɐ l ɔ ŋ s ɑː ŋ"}
+{"id": "ng-02", "audio_s": 2.7, "per": 0.08, "expected": "b ɹ ɪ ŋ s ʌ m θ ɪ ŋ w ɔːɹ m t ə w ɛɹ ð ɪ s iː v n ɪ ŋ", "heard": "b ɹ ɪ ŋ s ʌ m p θ ɪ ŋ w ɔːɹ m t ə w ɛ ð ɪ s iː v n ɪ ŋ"}
+{"id": "ng-03", "audio_s": 2.23, "per": 0.0, "expected": "n ʌ θ ɪ ŋ ɪ z m ɪ s ɪ ŋ f ɹ ʌ m ð ə ɹ ɪ ŋ", "heard": "n ʌ θ ɪ ŋ ɪ z m ɪ s ɪ ŋ f ɹ ʌ m ð ə ɹ ɪ ŋ"}
+{"id": "ng-04", "audio_s": 2.12, "per": 0.05, "expected": "ʃ iː w ʌ z s ɪ ŋ ɪ ŋ ɐ l ɔ ŋ ɪ n ð ə k ɑːɹ", "heard": "ʃ iː w ʌ z s ɪ ŋ ɪ ŋ ɐ l ɑː ŋ ɪ n ð ə k ɑːɹ"}
+{"id": "ng-05", "audio_s": 2.23, "per": 0.053, "expected": "t aɪ ɐ l ɔ ŋ s t ɹ ɪ ŋ t ə ð ə s w ɪ ŋ", "heard": "t aɪ ɐ l ɑː ŋ s t ɹ ɪ ŋ t ə ð ə s w ɪ ŋ"}
+{"id": "ng-06", "audio_s": 2.25, "per": 0.0, "expected": "ɑːɹ j uː ɡ oʊ ɪ ŋ s w ɪ m ɪ ŋ ð ɪ s m ɔːɹ n ɪ ŋ", "heard": "ɑːɹ j uː ɡ oʊ ɪ ŋ s w ɪ m ɪ ŋ ð ɪ s m ɔːɹ n ɪ ŋ"}
+{"id": "ng-07", "audio_s": 2.5, "per": 0.048, "expected": "ð ə f oʊ n k ɛ p t ɹ ɪ ŋ ɪ ŋ ɔː l d eɪ l ɔ ŋ", "heard": "ð ə f oʊ n k ɛ p t ɹ ɪ ŋ ɪ ŋ ɑː l d eɪ l ɔ ŋ"}
+{"id": "ng-08", "audio_s": 2.25, "per": 0.083, "expected": "b ɹ ɪ ŋ ɪ ɾ ɐ l ɔ ŋ t ə ð ə m ɔːɹ n ɪ ŋ m iː ɾ ɪ ŋ", "heard": "b ɹ ɪ ŋ ɪ ɾ ɐ l ɑː ŋ t ə ð ə m oːɹ n ɪ ŋ m iː ɾ ɪ ŋ"}

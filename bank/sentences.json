@@ -1,0 +1,6343 @@
+{
+ "voice": "Kokoro-82M af_heart",
+ "contrasts": [
+  {
+   "key": "th",
+   "category": "θ/ð",
+   "name": "TH sounds",
+   "example": "think / this",
+   "tip": "Try resting your tongue tip lightly between your teeth and letting air flow out; check whether 'think' turns into 'tink' or 'sink', or 'this' into 'dis' or 'zis'."
+  },
+  {
+   "key": "wv",
+   "category": "w/v",
+   "name": "W and V",
+   "example": "wine / vine",
+   "tip": "For W, try rounding your lips as for 'oo' and keeping your top teeth off your lower lip; check whether 'wine' comes out as 'vine'."
+  },
+  {
+   "key": "hx",
+   "category": "h/x",
+   "name": "Soft H",
+   "example": "house / ahead",
+   "tip": "Try a light breath from the throat, as if fogging a mirror; check whether the back of your tongue rises and adds the scratchy Russian 'х'."
+  },
+  {
+   "key": "ii",
+   "category": "i/ɪ",
+   "name": "EE and short I",
+   "example": "sheep / ship",
+   "tip": "Try a longer 'ee' with spread lips for 'sheep' and a short, relaxed sound for 'ship'; check whether both come out as the same Russian 'и'."
+  },
+  {
+   "key": "ae",
+   "category": "æ/ɛ",
+   "name": "Open A",
+   "example": "bad / bed",
+   "tip": "Try dropping your jaw further and spreading your lips for 'bad'; check whether it sounds closer to 'bed'."
+  },
+  {
+   "key": "dv",
+   "category": "final devoicing",
+   "name": "Voiced endings",
+   "example": "bag / back",
+   "tip": "Try keeping your voice on through the last sound of 'bag' and making the vowel before it a little longer; check whether 'bag' turns into 'back'."
+  },
+  {
+   "key": "ng",
+   "category": "ŋ/ŋg",
+   "name": "NG ending",
+   "example": "sing / singer",
+   "tip": "Try ending 'sing' with the back of your tongue against the soft palate and no release; check whether a 'g' or 'k' slips in after it."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "th-01",
+   "contrast": "th",
+   "text": "They think the bath is too hot.",
+   "words": [
+    {
+     "text": "They",
+     "tokens": [
+      "ð",
+      "eɪ"
+     ]
+    },
+    {
+     "text": "think",
+     "tokens": [
+      "θ",
+      "ɪ",
+      "ŋ",
+      "k"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "bath",
+     "tokens": [
+      "b",
+      "æ",
+      "θ"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "too",
+     "tokens": [
+      "t",
+      "uː"
+     ]
+    },
+    {
+     "text": "hot.",
+     "tokens": [
+      "h",
+      "ɑː",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "h/x",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "θ/ð": 4,
+    "h/x": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 1,
+    "final devoicing": 1,
+    "ŋ/ŋg": 1
+   },
+   "audio": "audio/th-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.5,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.68,
+     "end_s": 0.72
+    },
+    {
+     "start_s": 0.78,
+     "end_s": 1.02
+    },
+    {
+     "start_s": 1.04,
+     "end_s": 1.12
+    },
+    {
+     "start_s": 1.18,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.72
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "th-02",
+   "contrast": "th",
+   "text": "Both brothers went north for the weekend.",
+   "words": [
+    {
+     "text": "Both",
+     "tokens": [
+      "b",
+      "oʊ",
+      "θ"
+     ]
+    },
+    {
+     "text": "brothers",
+     "tokens": [
+      "b",
+      "ɹ",
+      "ʌ",
+      "ð",
+      "ɚ",
+      "z"
+     ]
+    },
+    {
+     "text": "went",
+     "tokens": [
+      "w",
+      "ɛ",
+      "n",
+      "t"
+     ]
+    },
+    {
+     "text": "north",
+     "tokens": [
+      "n",
+      "ɔːɹ",
+      "θ"
+     ]
+    },
+    {
+     "text": "for",
+     "tokens": [
+      "f",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "weekend.",
+     "tokens": [
+      "w",
+      "iː",
+      "k",
+      "ɛ",
+      "n",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "θ/ð": 4,
+    "w/v": 2,
+    "i/ɪ": 1,
+    "æ/ɛ": 2,
+    "final devoicing": 2
+   },
+   "audio": "audio/th-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.54
+    },
+    {
+     "start_s": 0.62,
+     "end_s": 0.98
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.4
+    },
+    {
+     "start_s": 1.44,
+     "end_s": 1.5
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 2.12
+    }
+   ],
+   "notes": "Rewritten at review to drop 'with': candidates() puts a final-devoicing target on its ð, but GA speakers often say it with θ, an accepted variant."
+  },
+  {
+   "id": "th-03",
+   "contrast": "th",
+   "text": "Thank you both for the thick warm blanket.",
+   "words": [
+    {
+     "text": "Thank",
+     "tokens": [
+      "θ",
+      "æ",
+      "ŋ",
+      "k"
+     ]
+    },
+    {
+     "text": "you",
+     "tokens": [
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "both",
+     "tokens": [
+      "b",
+      "oʊ",
+      "θ"
+     ]
+    },
+    {
+     "text": "for",
+     "tokens": [
+      "f",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "thick",
+     "tokens": [
+      "θ",
+      "ɪ",
+      "k"
+     ]
+    },
+    {
+     "text": "warm",
+     "tokens": [
+      "w",
+      "ɔːɹ",
+      "m"
+     ]
+    },
+    {
+     "text": "blanket.",
+     "tokens": [
+      "b",
+      "l",
+      "æ",
+      "ŋ",
+      "k",
+      "ɪ",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "θ/ð": 4,
+    "w/v": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 2,
+    "ŋ/ŋg": 2
+   },
+   "audio": "audio/th-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.52
+    },
+    {
+     "start_s": 0.54,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.66,
+     "end_s": 0.9
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.06,
+     "end_s": 1.1
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.4
+    },
+    {
+     "start_s": 1.46,
+     "end_s": 1.68
+    },
+    {
+     "start_s": 1.72,
+     "end_s": 2.16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "th-04",
+   "contrast": "th",
+   "text": "Both of them brush their teeth at night.",
+   "words": [
+    {
+     "text": "Both",
+     "tokens": [
+      "b",
+      "oʊ",
+      "θ"
+     ]
+    },
+    {
+     "text": "of",
+     "tokens": [
+      "ʌ",
+      "v"
+     ]
+    },
+    {
+     "text": "them",
+     "tokens": [
+      "ð",
+      "ɛ",
+      "m"
+     ]
+    },
+    {
+     "text": "brush",
+     "tokens": [
+      "b",
+      "ɹ",
+      "ʌ",
+      "ʃ"
+     ]
+    },
+    {
+     "text": "their",
+     "tokens": [
+      "ð",
+      "ɛɹ"
+     ]
+    },
+    {
+     "text": "teeth",
+     "tokens": [
+      "t",
+      "iː",
+      "θ"
+     ]
+    },
+    {
+     "text": "at",
+     "tokens": [
+      "æ",
+      "t"
+     ]
+    },
+    {
+     "text": "night.",
+     "tokens": [
+      "n",
+      "aɪ",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "θ/ð": 4,
+    "w/v": 1,
+    "i/ɪ": 1,
+    "æ/ɛ": 2,
+    "final devoicing": 1
+   },
+   "audio": "audio/th-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.34,
+     "end_s": 0.54
+    },
+    {
+     "start_s": 0.58,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.66,
+     "end_s": 0.82
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.14
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.26
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.62,
+     "end_s": 1.72
+    },
+    {
+     "start_s": 1.74,
+     "end_s": 2.02
+    }
+   ],
+   "notes": "Rewritten at review to drop 'with': candidates() puts a final-devoicing target on its ð, but GA speakers often say it with θ, an accepted variant."
+  },
+  {
+   "id": "th-05",
+   "contrast": "th",
+   "text": "This path goes through the woods to the south.",
+   "words": [
+    {
+     "text": "This",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "path",
+     "tokens": [
+      "p",
+      "æ",
+      "θ"
+     ]
+    },
+    {
+     "text": "goes",
+     "tokens": [
+      "ɡ",
+      "oʊ",
+      "z"
+     ]
+    },
+    {
+     "text": "through",
+     "tokens": [
+      "θ",
+      "ɹ",
+      "uː"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "woods",
+     "tokens": [
+      "w",
+      "ʊ",
+      "d",
+      "z"
+     ]
+    },
+    {
+     "text": "to",
+     "tokens": [
+      "t",
+      "ə"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "south.",
+     "tokens": [
+      "s",
+      "aʊ",
+      "θ"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "θ/ð": 6,
+    "w/v": 1,
+    "i/ɪ": 1,
+    "æ/ɛ": 1,
+    "final devoicing": 3
+   },
+   "audio": "audio/th-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.44
+    },
+    {
+     "start_s": 0.5,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.8,
+     "end_s": 1.02
+    },
+    {
+     "start_s": 1.08,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.36,
+     "end_s": 1.56
+    },
+    {
+     "start_s": 1.62,
+     "end_s": 1.68
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 1.76
+    },
+    {
+     "start_s": 1.8,
+     "end_s": 2.16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "th-06",
+   "contrast": "th",
+   "text": "The weather this month is better than last month.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "weather",
+     "tokens": [
+      "w",
+      "ɛ",
+      "ð",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "month",
+     "tokens": [
+      "m",
+      "ʌ",
+      "n",
+      "θ"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "better",
+     "tokens": [
+      "b",
+      "ɛ",
+      "ɾ",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "than",
+     "tokens": [
+      "ð",
+      "ɐ",
+      "n"
+     ]
+    },
+    {
+     "text": "last",
+     "tokens": [
+      "l",
+      "æ",
+      "s",
+      "t"
+     ]
+    },
+    {
+     "text": "month.",
+     "tokens": [
+      "m",
+      "ʌ",
+      "n",
+      "θ"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "θ/ð": 6,
+    "w/v": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 3,
+    "final devoicing": 1
+   },
+   "audio": "audio/th-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.42,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.74,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.96,
+     "end_s": 1.22
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.52
+    },
+    {
+     "start_s": 1.62,
+     "end_s": 1.84
+    },
+    {
+     "start_s": 1.94,
+     "end_s": 2.06
+    },
+    {
+     "start_s": 2.1,
+     "end_s": 2.36
+    },
+    {
+     "start_s": 2.4,
+     "end_s": 2.64
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "th-07",
+   "contrast": "th",
+   "text": "I think the other one is over there.",
+   "words": [
+    {
+     "text": "I",
+     "tokens": [
+      "aɪ"
+     ]
+    },
+    {
+     "text": "think",
+     "tokens": [
+      "θ",
+      "ɪ",
+      "ŋ",
+      "k"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "i"
+     ]
+    },
+    {
+     "text": "other",
+     "tokens": [
+      "ʌ",
+      "ð",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "one",
+     "tokens": [
+      "w",
+      "ʌ",
+      "n"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "over",
+     "tokens": [
+      "oʊ",
+      "v",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "there.",
+     "tokens": [
+      "ð",
+      "ɛɹ"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "final devoicing",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "θ/ð": 4,
+    "w/v": 2,
+    "i/ɪ": 2,
+    "final devoicing": 1,
+    "ŋ/ŋg": 1
+   },
+   "audio": "audio/th-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.34,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.5,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.68,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.06,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 1.78
+    }
+   ],
+   "notes": "Override: 'the' before a vowel is [ði] in GA (CMUdict DH IY0). espeak wrote ðɪ, which would put an i/ɪ target on a vowel natives say as [i]."
+  },
+  {
+   "id": "th-08",
+   "contrast": "th",
+   "text": "They think this thing is worth more.",
+   "words": [
+    {
+     "text": "They",
+     "tokens": [
+      "ð",
+      "eɪ"
+     ]
+    },
+    {
+     "text": "think",
+     "tokens": [
+      "θ",
+      "ɪ",
+      "ŋ",
+      "k"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "thing",
+     "tokens": [
+      "θ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "worth",
+     "tokens": [
+      "w",
+      "ɜː",
+      "θ"
+     ]
+    },
+    {
+     "text": "more.",
+     "tokens": [
+      "m",
+      "ɔːɹ"
+     ]
+    }
+   ],
+   "tags": [
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "final devoicing",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "θ/ð": 5,
+    "w/v": 1,
+    "i/ɪ": 4,
+    "final devoicing": 1,
+    "ŋ/ŋg": 2
+   },
+   "audio": "audio/th-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.5,
+     "end_s": 0.68
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.96,
+     "end_s": 1.12
+    },
+    {
+     "start_s": 1.18,
+     "end_s": 1.26
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.52
+    },
+    {
+     "start_s": 1.6,
+     "end_s": 1.66
+    }
+   ],
+   "notes": "Rewritten after QA: in 'Is that the thing they gave you?' the ð of 'the' after t did not decode in 3 of 4 TTS voices. A second draft, 'worth more than they think', lost the ð of 'they' after n. The final text puts every ð after a vowel, k or s."
+  },
+  {
+   "id": "wv-01",
+   "contrast": "wv",
+   "text": "We will visit the village every week.",
+   "words": [
+    {
+     "text": "We",
+     "tokens": [
+      "w",
+      "iː"
+     ]
+    },
+    {
+     "text": "will",
+     "tokens": [
+      "w",
+      "ɪ",
+      "l"
+     ]
+    },
+    {
+     "text": "visit",
+     "tokens": [
+      "v",
+      "ɪ",
+      "z",
+      "ɪ",
+      "t"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "village",
+     "tokens": [
+      "v",
+      "ɪ",
+      "l",
+      "ɪ",
+      "dʒ"
+     ]
+    },
+    {
+     "text": "every",
+     "tokens": [
+      "ɛ",
+      "v",
+      "ɹ",
+      "i"
+     ]
+    },
+    {
+     "text": "week.",
+     "tokens": [
+      "w",
+      "iː",
+      "k"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "w/v": 6,
+    "θ/ð": 1,
+    "i/ɪ": 7,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/wv-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.42,
+     "end_s": 0.5
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.84,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.24
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.62
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 2.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "wv-02",
+   "contrast": "wv",
+   "text": "Why were you waving from the window?",
+   "words": [
+    {
+     "text": "Why",
+     "tokens": [
+      "w",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "were",
+     "tokens": [
+      "w",
+      "ɜː"
+     ]
+    },
+    {
+     "text": "you",
+     "tokens": [
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "waving",
+     "tokens": [
+      "w",
+      "eɪ",
+      "v",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "from",
+     "tokens": [
+      "f",
+      "ɹ",
+      "ʌ",
+      "m"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "window?",
+     "tokens": [
+      "w",
+      "ɪ",
+      "n",
+      "d",
+      "oʊ"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "i/ɪ",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "w/v": 5,
+    "θ/ð": 1,
+    "i/ɪ": 2,
+    "ŋ/ŋg": 1
+   },
+   "audio": "audio/wv-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.34,
+     "end_s": 0.42
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.6
+    },
+    {
+     "start_s": 0.68,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.88,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.24,
+     "end_s": 1.38
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.44
+    },
+    {
+     "start_s": 1.48,
+     "end_s": 1.72
+    }
+   ],
+   "notes": "Rewritten after QA: 'Why would you wave' became 'Why were you waving', because 'would you' merges into [wʊdʒu] in GA connected speech and in every TTS voice tried."
+  },
+  {
+   "id": "wv-03",
+   "contrast": "wv",
+   "text": "The waiter wore a very warm vest.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "waiter",
+     "tokens": [
+      "w",
+      "eɪ",
+      "ɾ",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "wore",
+     "tokens": [
+      "w",
+      "ɔː",
+      "ɹ"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "very",
+     "tokens": [
+      "v",
+      "ɛ",
+      "ɹ",
+      "i"
+     ]
+    },
+    {
+     "text": "warm",
+     "tokens": [
+      "w",
+      "ɔːɹ",
+      "m"
+     ]
+    },
+    {
+     "text": "vest.",
+     "tokens": [
+      "v",
+      "ɛ",
+      "s",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "w/v": 5,
+    "θ/ð": 1,
+    "æ/ɛ": 2
+   },
+   "audio": "audio/wv-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.68
+    },
+    {
+     "start_s": 0.8,
+     "end_s": 0.96
+    },
+    {
+     "start_s": 0.96,
+     "end_s": 0.98
+    },
+    {
+     "start_s": 1.06,
+     "end_s": 1.26
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.64
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 2.08
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "wv-04",
+   "contrast": "wv",
+   "text": "We always walk over the wide river.",
+   "words": [
+    {
+     "text": "We",
+     "tokens": [
+      "w",
+      "iː"
+     ]
+    },
+    {
+     "text": "always",
+     "tokens": [
+      "ɔː",
+      "l",
+      "w",
+      "eɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "walk",
+     "tokens": [
+      "w",
+      "ɔː",
+      "k"
+     ]
+    },
+    {
+     "text": "over",
+     "tokens": [
+      "oʊ",
+      "v",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "wide",
+     "tokens": [
+      "w",
+      "aɪ",
+      "d"
+     ]
+    },
+    {
+     "text": "river.",
+     "tokens": [
+      "ɹ",
+      "ɪ",
+      "v",
+      "ɚ"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "i/ɪ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "w/v": 6,
+    "θ/ð": 1,
+    "i/ɪ": 2,
+    "final devoicing": 2
+   },
+   "audio": "audio/wv-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.5,
+     "end_s": 0.8
+    },
+    {
+     "start_s": 0.88,
+     "end_s": 1.12
+    },
+    {
+     "start_s": 1.14,
+     "end_s": 1.26
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.68
+    },
+    {
+     "start_s": 1.72,
+     "end_s": 1.92
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "wv-05",
+   "contrast": "wv",
+   "text": "I love the view of the valley from the west.",
+   "words": [
+    {
+     "text": "I",
+     "tokens": [
+      "aɪ"
+     ]
+    },
+    {
+     "text": "love",
+     "tokens": [
+      "l",
+      "ʌ",
+      "v"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "view",
+     "tokens": [
+      "v",
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "of",
+     "tokens": [
+      "ʌ",
+      "v"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "valley",
+     "tokens": [
+      "v",
+      "æ",
+      "l",
+      "i"
+     ]
+    },
+    {
+     "text": "from",
+     "tokens": [
+      "f",
+      "ɹ",
+      "ʌ",
+      "m"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "west.",
+     "tokens": [
+      "w",
+      "ɛ",
+      "s",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "w/v": 5,
+    "θ/ð": 3,
+    "æ/ɛ": 2,
+    "final devoicing": 2
+   },
+   "audio": "audio/wv-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.36,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.52,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.8,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.9,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.08,
+     "end_s": 1.16
+    },
+    {
+     "start_s": 1.18,
+     "end_s": 1.22
+    },
+    {
+     "start_s": 1.28,
+     "end_s": 1.54
+    },
+    {
+     "start_s": 1.62,
+     "end_s": 1.74
+    },
+    {
+     "start_s": 1.76,
+     "end_s": 1.8
+    },
+    {
+     "start_s": 1.86,
+     "end_s": 2.24
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "wv-06",
+   "contrast": "wv",
+   "text": "Will you wash the windows this weekend?",
+   "words": [
+    {
+     "text": "Will",
+     "tokens": [
+      "w",
+      "ɪ",
+      "l"
+     ]
+    },
+    {
+     "text": "you",
+     "tokens": [
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "wash",
+     "tokens": [
+      "w",
+      "ɑː",
+      "ʃ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "windows",
+     "tokens": [
+      "w",
+      "ɪ",
+      "n",
+      "d",
+      "oʊ",
+      "z"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "weekend?",
+     "tokens": [
+      "w",
+      "iː",
+      "k",
+      "ɛ",
+      "n",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "w/v": 4,
+    "θ/ð": 2,
+    "i/ɪ": 4,
+    "æ/ɛ": 1,
+    "final devoicing": 2
+   },
+   "audio": "audio/wv-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.42
+    },
+    {
+     "start_s": 0.46,
+     "end_s": 0.52
+    },
+    {
+     "start_s": 0.6,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.92,
+     "end_s": 0.98
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.48,
+     "end_s": 1.62
+    },
+    {
+     "start_s": 1.68,
+     "end_s": 2.14
+    }
+   ],
+   "notes": "Rewritten at review to drop 'with': candidates() puts a final-devoicing target on its ð, but GA speakers often say it with θ, an accepted variant."
+  },
+  {
+   "id": "wv-07",
+   "contrast": "wv",
+   "text": "The wind was very wild last evening.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "wind",
+     "tokens": [
+      "w",
+      "ɪ",
+      "n",
+      "d"
+     ]
+    },
+    {
+     "text": "was",
+     "tokens": [
+      "w",
+      "ʌ",
+      "z"
+     ]
+    },
+    {
+     "text": "very",
+     "tokens": [
+      "v",
+      "ɛ",
+      "ɹ",
+      "i"
+     ]
+    },
+    {
+     "text": "wild",
+     "tokens": [
+      "w",
+      "aɪ",
+      "l",
+      "d"
+     ]
+    },
+    {
+     "text": "last",
+     "tokens": [
+      "l",
+      "æ",
+      "s",
+      "t"
+     ]
+    },
+    {
+     "text": "evening.",
+     "tokens": [
+      "iː",
+      "v",
+      "n",
+      "ɪ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "θ/ð",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "w/v": 5,
+    "θ/ð": 1,
+    "i/ɪ": 3,
+    "æ/ɛ": 2,
+    "final devoicing": 3,
+    "ŋ/ŋg": 1
+   },
+   "audio": "audio/wv-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.46,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.8,
+     "end_s": 0.92
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.24
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.62
+    },
+    {
+     "start_s": 1.64,
+     "end_s": 1.9
+    },
+    {
+     "start_s": 1.92,
+     "end_s": 2.24
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "wv-08",
+   "contrast": "wv",
+   "text": "We drove away in a white van.",
+   "words": [
+    {
+     "text": "We",
+     "tokens": [
+      "w",
+      "iː"
+     ]
+    },
+    {
+     "text": "drove",
+     "tokens": [
+      "d",
+      "ɹ",
+      "oʊ",
+      "v"
+     ]
+    },
+    {
+     "text": "away",
+     "tokens": [
+      "ɐ",
+      "w",
+      "eɪ"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "white",
+     "tokens": [
+      "w",
+      "aɪ",
+      "t"
+     ]
+    },
+    {
+     "text": "van.",
+     "tokens": [
+      "v",
+      "æ",
+      "n"
+     ]
+    }
+   ],
+   "tags": [
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "w/v": 5,
+    "i/ɪ": 2,
+    "æ/ɛ": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/wv-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.68
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.1
+    },
+    {
+     "start_s": 1.1,
+     "end_s": 1.12
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.46,
+     "end_s": 1.76
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "hx-01",
+   "contrast": "hx",
+   "text": "He hopes to buy a home near the harbor.",
+   "words": [
+    {
+     "text": "He",
+     "tokens": [
+      "h",
+      "iː"
+     ]
+    },
+    {
+     "text": "hopes",
+     "tokens": [
+      "h",
+      "oʊ",
+      "p",
+      "s"
+     ]
+    },
+    {
+     "text": "to",
+     "tokens": [
+      "t",
+      "ə"
+     ]
+    },
+    {
+     "text": "buy",
+     "tokens": [
+      "b",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "home",
+     "tokens": [
+      "h",
+      "oʊ",
+      "m"
+     ]
+    },
+    {
+     "text": "near",
+     "tokens": [
+      "n",
+      "ɪɹ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "harbor.",
+     "tokens": [
+      "h",
+      "ɑːɹ",
+      "b",
+      "ɚ"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "θ/ð",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "θ/ð": 1,
+    "i/ɪ": 1
+   },
+   "audio": "audio/hx-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.78
+    },
+    {
+     "start_s": 0.84,
+     "end_s": 0.9
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.04
+    },
+    {
+     "start_s": 1.1,
+     "end_s": 1.38
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 1.9
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "hx-02",
+   "contrast": "hx",
+   "text": "How hot is it here at home?",
+   "words": [
+    {
+     "text": "How",
+     "tokens": [
+      "h",
+      "aʊ"
+     ]
+    },
+    {
+     "text": "hot",
+     "tokens": [
+      "h",
+      "ɑː",
+      "t"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "it",
+     "tokens": [
+      "ɪ",
+      "t"
+     ]
+    },
+    {
+     "text": "here",
+     "tokens": [
+      "h",
+      "ɪɹ"
+     ]
+    },
+    {
+     "text": "at",
+     "tokens": [
+      "æ",
+      "t"
+     ]
+    },
+    {
+     "text": "home?",
+     "tokens": [
+      "h",
+      "oʊ",
+      "m"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "i/ɪ": 2,
+    "æ/ɛ": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/hx-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.52,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.76,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 0.94
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.02
+    },
+    {
+     "start_s": 1.12,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.52
+    }
+   ],
+   "notes": "Override: 'here' uses espeak's single NEAR token ɪɹ, as espeak writes 'hear' and 'near'. Its split ɪ ɹ put an i/ɪ target where GA speakers say [hiɹ]; the TTS clip decodes as h iː ɹ."
+  },
+  {
+   "id": "hx-03",
+   "contrast": "hx",
+   "text": "Help me hang this heavy coat in the hall.",
+   "words": [
+    {
+     "text": "Help",
+     "tokens": [
+      "h",
+      "ɛ",
+      "l",
+      "p"
+     ]
+    },
+    {
+     "text": "me",
+     "tokens": [
+      "m",
+      "iː"
+     ]
+    },
+    {
+     "text": "hang",
+     "tokens": [
+      "h",
+      "æ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "heavy",
+     "tokens": [
+      "h",
+      "ɛ",
+      "v",
+      "i"
+     ]
+    },
+    {
+     "text": "coat",
+     "tokens": [
+      "k",
+      "oʊ",
+      "t"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "hall.",
+     "tokens": [
+      "h",
+      "ɔː",
+      "l"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "ŋ/ŋg"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "θ/ð": 2,
+    "w/v": 1,
+    "i/ɪ": 3,
+    "æ/ɛ": 3,
+    "ŋ/ŋg": 1
+   },
+   "audio": "audio/hx-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.48
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.54
+    },
+    {
+     "start_s": 0.62,
+     "end_s": 0.82
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.06,
+     "end_s": 1.24
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.54
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.62
+    },
+    {
+     "start_s": 1.62,
+     "end_s": 1.68
+    },
+    {
+     "start_s": 1.72,
+     "end_s": 2.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "hx-04",
+   "contrast": "hx",
+   "text": "Hold my hand while we hike up the hill.",
+   "words": [
+    {
+     "text": "Hold",
+     "tokens": [
+      "h",
+      "oʊ",
+      "l",
+      "d"
+     ]
+    },
+    {
+     "text": "my",
+     "tokens": [
+      "m",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "hand",
+     "tokens": [
+      "h",
+      "æ",
+      "n",
+      "d"
+     ]
+    },
+    {
+     "text": "while",
+     "tokens": [
+      "w",
+      "aɪ",
+      "l"
+     ]
+    },
+    {
+     "text": "we",
+     "tokens": [
+      "w",
+      "iː"
+     ]
+    },
+    {
+     "text": "hike",
+     "tokens": [
+      "h",
+      "aɪ",
+      "k"
+     ]
+    },
+    {
+     "text": "up",
+     "tokens": [
+      "ʌ",
+      "p"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "hill.",
+     "tokens": [
+      "h",
+      "ɪ",
+      "l"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "θ/ð": 1,
+    "w/v": 2,
+    "i/ɪ": 2,
+    "æ/ɛ": 1,
+    "final devoicing": 2
+   },
+   "audio": "audio/hx-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.52
+    },
+    {
+     "start_s": 0.54,
+     "end_s": 0.6
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 1.06
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.44
+    },
+    {
+     "start_s": 1.5,
+     "end_s": 1.7
+    },
+    {
+     "start_s": 1.7,
+     "end_s": 1.8
+    },
+    {
+     "start_s": 1.8,
+     "end_s": 1.86
+    },
+    {
+     "start_s": 1.9,
+     "end_s": 2.12
+    }
+   ],
+   "notes": "Rewritten at review: 'head up' put a final-devoicing target on a d that GA flaps between vowels."
+  },
+  {
+   "id": "hx-05",
+   "contrast": "hx",
+   "text": "I hear the hotel has a hot tub.",
+   "words": [
+    {
+     "text": "I",
+     "tokens": [
+      "aɪ"
+     ]
+    },
+    {
+     "text": "hear",
+     "tokens": [
+      "h",
+      "ɪɹ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "hotel",
+     "tokens": [
+      "h",
+      "oʊ",
+      "t",
+      "ɛ",
+      "l"
+     ]
+    },
+    {
+     "text": "has",
+     "tokens": [
+      "h",
+      "æ",
+      "z"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "hot",
+     "tokens": [
+      "h",
+      "ɑː",
+      "t"
+     ]
+    },
+    {
+     "text": "tub.",
+     "tokens": [
+      "t",
+      "ʌ",
+      "b"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "θ/ð",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "θ/ð": 1,
+    "æ/ɛ": 2,
+    "final devoicing": 2
+   },
+   "audio": "audio/hx-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.34,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.56
+    },
+    {
+     "start_s": 0.66,
+     "end_s": 0.72
+    },
+    {
+     "start_s": 0.76,
+     "end_s": 1.08
+    },
+    {
+     "start_s": 1.14,
+     "end_s": 1.28
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.32
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.56
+    },
+    {
+     "start_s": 1.6,
+     "end_s": 1.9
+    }
+   ],
+   "notes": "Override: main-verb 'has' keeps its strong form [hæz] in GA (CMUdict HH AE1 Z). espeak wrote the auxiliary weak form hɐz; the TTS clip decodes as h æ z."
+  },
+  {
+   "id": "hx-06",
+   "contrast": "hx",
+   "text": "The whole house smells of hot homemade bread.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "whole",
+     "tokens": [
+      "h",
+      "oʊ",
+      "l"
+     ]
+    },
+    {
+     "text": "house",
+     "tokens": [
+      "h",
+      "aʊ",
+      "s"
+     ]
+    },
+    {
+     "text": "smells",
+     "tokens": [
+      "s",
+      "m",
+      "ɛ",
+      "l",
+      "z"
+     ]
+    },
+    {
+     "text": "of",
+     "tokens": [
+      "ʌ",
+      "v"
+     ]
+    },
+    {
+     "text": "hot",
+     "tokens": [
+      "h",
+      "ɑː",
+      "t"
+     ]
+    },
+    {
+     "text": "homemade",
+     "tokens": [
+      "h",
+      "oʊ",
+      "m",
+      "m",
+      "eɪ",
+      "d"
+     ]
+    },
+    {
+     "text": "bread.",
+     "tokens": [
+      "b",
+      "ɹ",
+      "ɛ",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "θ/ð",
+    "w/v",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "θ/ð": 1,
+    "w/v": 1,
+    "æ/ɛ": 2,
+    "final devoicing": 4
+   },
+   "audio": "audio/hx-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.34
+    },
+    {
+     "start_s": 0.38,
+     "end_s": 0.54
+    },
+    {
+     "start_s": 0.58,
+     "end_s": 0.78
+    },
+    {
+     "start_s": 0.8,
+     "end_s": 1.08
+    },
+    {
+     "start_s": 1.1,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.46
+    },
+    {
+     "start_s": 1.52,
+     "end_s": 2.02
+    },
+    {
+     "start_s": 2.08,
+     "end_s": 2.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "hx-07",
+   "contrast": "hx",
+   "text": "His hair was hidden by a huge hat.",
+   "words": [
+    {
+     "text": "His",
+     "tokens": [
+      "h",
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "hair",
+     "tokens": [
+      "h",
+      "ɛɹ"
+     ]
+    },
+    {
+     "text": "was",
+     "tokens": [
+      "w",
+      "ʌ",
+      "z"
+     ]
+    },
+    {
+     "text": "hidden",
+     "tokens": [
+      "h",
+      "ɪ",
+      "d",
+      "ə",
+      "n"
+     ]
+    },
+    {
+     "text": "by",
+     "tokens": [
+      "b",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "huge",
+     "tokens": [
+      "h",
+      "j",
+      "uː",
+      "dʒ"
+     ]
+    },
+    {
+     "text": "hat.",
+     "tokens": [
+      "h",
+      "æ",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "h/x": 5,
+    "w/v": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 1,
+    "final devoicing": 2
+   },
+   "audio": "audio/hx-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.44
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 0.82
+    },
+    {
+     "start_s": 0.84,
+     "end_s": 1.1
+    },
+    {
+     "start_s": 1.14,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.36,
+     "end_s": 1.62
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 1.98
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "hx-08",
+   "contrast": "hx",
+   "text": "Who is the happy man behind the house?",
+   "words": [
+    {
+     "text": "Who",
+     "tokens": [
+      "h",
+      "uː"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "happy",
+     "tokens": [
+      "h",
+      "æ",
+      "p",
+      "i"
+     ]
+    },
+    {
+     "text": "man",
+     "tokens": [
+      "m",
+      "æ",
+      "n"
+     ]
+    },
+    {
+     "text": "behind",
+     "tokens": [
+      "b",
+      "ᵻ",
+      "h",
+      "aɪ",
+      "n",
+      "d"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "house?",
+     "tokens": [
+      "h",
+      "aʊ",
+      "s"
+     ]
+    }
+   ],
+   "tags": [
+    "h/x",
+    "θ/ð",
+    "i/ɪ",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "h/x": 4,
+    "θ/ð": 2,
+    "i/ɪ": 1,
+    "æ/ɛ": 2,
+    "final devoicing": 2
+   },
+   "audio": "audio/hx-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.4
+    },
+    {
+     "start_s": 0.58,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 0.76
+    },
+    {
+     "start_s": 0.82,
+     "end_s": 1.08
+    },
+    {
+     "start_s": 1.16,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.72
+    },
+    {
+     "start_s": 1.72,
+     "end_s": 1.78
+    },
+    {
+     "start_s": 1.82,
+     "end_s": 2.1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ii-01",
+   "contrast": "ii",
+   "text": "Please sit in the seat by the window.",
+   "words": [
+    {
+     "text": "Please",
+     "tokens": [
+      "p",
+      "l",
+      "iː",
+      "z"
+     ]
+    },
+    {
+     "text": "sit",
+     "tokens": [
+      "s",
+      "ɪ",
+      "t"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "seat",
+     "tokens": [
+      "s",
+      "iː",
+      "t"
+     ]
+    },
+    {
+     "text": "by",
+     "tokens": [
+      "b",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "window.",
+     "tokens": [
+      "w",
+      "ɪ",
+      "n",
+      "d",
+      "oʊ"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "w/v",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 5,
+    "θ/ð": 2,
+    "w/v": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/ii-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.6
+    },
+    {
+     "start_s": 0.66,
+     "end_s": 0.8
+    },
+    {
+     "start_s": 0.8,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.88,
+     "end_s": 0.92
+    },
+    {
+     "start_s": 0.98,
+     "end_s": 1.24
+    },
+    {
+     "start_s": 1.28,
+     "end_s": 1.34
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.46
+    },
+    {
+     "start_s": 1.5,
+     "end_s": 1.76
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ii-02",
+   "contrast": "ii",
+   "text": "The kids eat cheese at every meal.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "kids",
+     "tokens": [
+      "k",
+      "ɪ",
+      "d",
+      "z"
+     ]
+    },
+    {
+     "text": "eat",
+     "tokens": [
+      "iː",
+      "t"
+     ]
+    },
+    {
+     "text": "cheese",
+     "tokens": [
+      "tʃ",
+      "iː",
+      "z"
+     ]
+    },
+    {
+     "text": "at",
+     "tokens": [
+      "æ",
+      "ɾ"
+     ]
+    },
+    {
+     "text": "every",
+     "tokens": [
+      "ɛ",
+      "v",
+      "ɹ",
+      "i"
+     ]
+    },
+    {
+     "text": "meal.",
+     "tokens": [
+      "m",
+      "iː",
+      "l"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "w/v",
+    "æ/ɛ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 4,
+    "θ/ð": 1,
+    "w/v": 1,
+    "æ/ɛ": 2,
+    "final devoicing": 3
+   },
+   "audio": "audio/ii-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.28,
+     "end_s": 0.34
+    },
+    {
+     "start_s": 0.38,
+     "end_s": 0.62
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.88,
+     "end_s": 1.16
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.28
+    },
+    {
+     "start_s": 1.34,
+     "end_s": 1.54
+    },
+    {
+     "start_s": 1.64,
+     "end_s": 1.9
+    }
+   ],
+   "notes": "Rewritten at review to drop 'with': candidates() puts a final-devoicing target on its ð, but GA speakers often say it with θ, an accepted variant."
+  },
+  {
+   "id": "ii-03",
+   "contrast": "ii",
+   "text": "We need to fix the leak in this pipe.",
+   "words": [
+    {
+     "text": "We",
+     "tokens": [
+      "w",
+      "iː"
+     ]
+    },
+    {
+     "text": "need",
+     "tokens": [
+      "n",
+      "iː",
+      "d"
+     ]
+    },
+    {
+     "text": "to",
+     "tokens": [
+      "t",
+      "ə"
+     ]
+    },
+    {
+     "text": "fix",
+     "tokens": [
+      "f",
+      "ɪ",
+      "k",
+      "s"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "leak",
+     "tokens": [
+      "l",
+      "iː",
+      "k"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "pipe.",
+     "tokens": [
+      "p",
+      "aɪ",
+      "p"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "w/v",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 6,
+    "θ/ð": 2,
+    "w/v": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/ii-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.42,
+     "end_s": 0.56
+    },
+    {
+     "start_s": 0.58,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.96,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.1,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.4
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.52
+    },
+    {
+     "start_s": 1.58,
+     "end_s": 1.88
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ii-04",
+   "contrast": "ii",
+   "text": "He will leave it on the ship.",
+   "words": [
+    {
+     "text": "He",
+     "tokens": [
+      "h",
+      "iː"
+     ]
+    },
+    {
+     "text": "will",
+     "tokens": [
+      "w",
+      "ɪ",
+      "l"
+     ]
+    },
+    {
+     "text": "leave",
+     "tokens": [
+      "l",
+      "iː",
+      "v"
+     ]
+    },
+    {
+     "text": "it",
+     "tokens": [
+      "ɪ",
+      "ɾ"
+     ]
+    },
+    {
+     "text": "on",
+     "tokens": [
+      "ɔ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "ship.",
+     "tokens": [
+      "ʃ",
+      "ɪ",
+      "p"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "w/v",
+    "h/x",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 5,
+    "θ/ð": 1,
+    "w/v": 2,
+    "h/x": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/ii-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.6
+    },
+    {
+     "start_s": 0.66,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 0.92
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.02
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.08
+    },
+    {
+     "start_s": 1.14,
+     "end_s": 1.44
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ii-05",
+   "contrast": "ii",
+   "text": "Did you feed the little sheep this week?",
+   "words": [
+    {
+     "text": "Did",
+     "tokens": [
+      "d",
+      "ɪ",
+      "d"
+     ]
+    },
+    {
+     "text": "you",
+     "tokens": [
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "feed",
+     "tokens": [
+      "f",
+      "iː",
+      "d"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "little",
+     "tokens": [
+      "l",
+      "ɪ",
+      "ɾ",
+      "əl"
+     ]
+    },
+    {
+     "text": "sheep",
+     "tokens": [
+      "ʃ",
+      "iː",
+      "p"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "week?",
+     "tokens": [
+      "w",
+      "iː",
+      "k"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "w/v",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 6,
+    "θ/ð": 2,
+    "w/v": 1,
+    "final devoicing": 2
+   },
+   "audio": "audio/ii-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.28,
+     "end_s": 0.42
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.48
+    },
+    {
+     "start_s": 0.64,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.84,
+     "end_s": 0.9
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.06
+    },
+    {
+     "start_s": 1.16,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.44,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 1.92
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ii-06",
+   "contrast": "ii",
+   "text": "Keep this ticket in your pocket.",
+   "words": [
+    {
+     "text": "Keep",
+     "tokens": [
+      "k",
+      "iː",
+      "p"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "ticket",
+     "tokens": [
+      "t",
+      "ɪ",
+      "k",
+      "ɪ",
+      "t"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "your",
+     "tokens": [
+      "j",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "pocket.",
+     "tokens": [
+      "p",
+      "ɑː",
+      "k",
+      "ɪ",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð"
+   ],
+   "candidates": {
+    "i/ɪ": 6,
+    "θ/ð": 1
+   },
+   "audio": "audio/ii-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.52
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.7
+    },
+    {
+     "start_s": 0.76,
+     "end_s": 1.04
+    },
+    {
+     "start_s": 1.04,
+     "end_s": 1.12
+    },
+    {
+     "start_s": 1.12,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.7
+    }
+   ],
+   "notes": "Override: unstressed 'your' is usually the weak form [jɚ] in GA connected speech. espeak wrote the strong form jʊɹ (CMUdict lists only strong forms); the TTS clip decodes as j ɚ."
+  },
+  {
+   "id": "ii-07",
+   "contrast": "ii",
+   "text": "These green beans need more salt.",
+   "words": [
+    {
+     "text": "These",
+     "tokens": [
+      "ð",
+      "iː",
+      "z"
+     ]
+    },
+    {
+     "text": "green",
+     "tokens": [
+      "ɡ",
+      "ɹ",
+      "iː",
+      "n"
+     ]
+    },
+    {
+     "text": "beans",
+     "tokens": [
+      "b",
+      "iː",
+      "n",
+      "z"
+     ]
+    },
+    {
+     "text": "need",
+     "tokens": [
+      "n",
+      "iː",
+      "d"
+     ]
+    },
+    {
+     "text": "more",
+     "tokens": [
+      "m",
+      "ɔːɹ"
+     ]
+    },
+    {
+     "text": "salt.",
+     "tokens": [
+      "s",
+      "ɔ",
+      "l",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 4,
+    "θ/ð": 1,
+    "final devoicing": 3
+   },
+   "audio": "audio/ii-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.5
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.78
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 1.16
+    },
+    {
+     "start_s": 1.24,
+     "end_s": 1.38
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.6,
+     "end_s": 1.94
+    }
+   ],
+   "notes": "Rewritten at review: 'need a pinch' put a final-devoicing target on a d that GA flaps between vowels."
+  },
+  {
+   "id": "ii-08",
+   "contrast": "ii",
+   "text": "Is his sister still in the city?",
+   "words": [
+    {
+     "text": "Is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "his",
+     "tokens": [
+      "h",
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "sister",
+     "tokens": [
+      "s",
+      "ɪ",
+      "s",
+      "t",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "still",
+     "tokens": [
+      "s",
+      "t",
+      "ɪ",
+      "l"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "city?",
+     "tokens": [
+      "s",
+      "ɪ",
+      "ɾ",
+      "i"
+     ]
+    }
+   ],
+   "tags": [
+    "i/ɪ",
+    "θ/ð",
+    "h/x",
+    "final devoicing"
+   ],
+   "candidates": {
+    "i/ɪ": 6,
+    "θ/ð": 1,
+    "h/x": 1,
+    "final devoicing": 2
+   },
+   "audio": "audio/ii-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.34,
+     "end_s": 0.44
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.6,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 1.0,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.64
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ae-01",
+   "contrast": "ae",
+   "text": "The black cat sat on my bed.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "black",
+     "tokens": [
+      "b",
+      "l",
+      "æ",
+      "k"
+     ]
+    },
+    {
+     "text": "cat",
+     "tokens": [
+      "k",
+      "æ",
+      "t"
+     ]
+    },
+    {
+     "text": "sat",
+     "tokens": [
+      "s",
+      "æ",
+      "t"
+     ]
+    },
+    {
+     "text": "on",
+     "tokens": [
+      "ɔ",
+      "n"
+     ]
+    },
+    {
+     "text": "my",
+     "tokens": [
+      "m",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "bed.",
+     "tokens": [
+      "b",
+      "ɛ",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "θ/ð",
+    "final devoicing"
+   ],
+   "candidates": {
+    "æ/ɛ": 4,
+    "θ/ð": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/ae-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.28,
+     "end_s": 0.34
+    },
+    {
+     "start_s": 0.38,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.68,
+     "end_s": 0.96
+    },
+    {
+     "start_s": 0.98,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.46,
+     "end_s": 1.72
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ae-02",
+   "contrast": "ae",
+   "text": "Dad left his jacket on the back seat.",
+   "words": [
+    {
+     "text": "Dad",
+     "tokens": [
+      "d",
+      "æ",
+      "d"
+     ]
+    },
+    {
+     "text": "left",
+     "tokens": [
+      "l",
+      "ɛ",
+      "f",
+      "t"
+     ]
+    },
+    {
+     "text": "his",
+     "tokens": [
+      "h",
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "jacket",
+     "tokens": [
+      "dʒ",
+      "æ",
+      "k",
+      "ɪ",
+      "t"
+     ]
+    },
+    {
+     "text": "on",
+     "tokens": [
+      "ɔ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "back",
+     "tokens": [
+      "b",
+      "æ",
+      "k"
+     ]
+    },
+    {
+     "text": "seat.",
+     "tokens": [
+      "s",
+      "iː",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "θ/ð",
+    "h/x",
+    "i/ɪ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "æ/ɛ": 4,
+    "θ/ð": 1,
+    "h/x": 1,
+    "i/ɪ": 3,
+    "final devoicing": 2
+   },
+   "audio": "audio/ae-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.34,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.62,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.84,
+     "end_s": 0.96
+    },
+    {
+     "start_s": 1.04,
+     "end_s": 1.38
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.48,
+     "end_s": 1.52
+    },
+    {
+     "start_s": 1.58,
+     "end_s": 1.8
+    },
+    {
+     "start_s": 1.84,
+     "end_s": 2.12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ae-03",
+   "contrast": "ae",
+   "text": "I get bad headaches after lunch.",
+   "words": [
+    {
+     "text": "I",
+     "tokens": [
+      "aɪ"
+     ]
+    },
+    {
+     "text": "get",
+     "tokens": [
+      "ɡ",
+      "ɛ",
+      "t"
+     ]
+    },
+    {
+     "text": "bad",
+     "tokens": [
+      "b",
+      "æ",
+      "d"
+     ]
+    },
+    {
+     "text": "headaches",
+     "tokens": [
+      "h",
+      "ɛ",
+      "d",
+      "eɪ",
+      "k",
+      "s"
+     ]
+    },
+    {
+     "text": "after",
+     "tokens": [
+      "æ",
+      "f",
+      "t",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "lunch.",
+     "tokens": [
+      "l",
+      "ʌ",
+      "n",
+      "tʃ"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "h/x",
+    "final devoicing"
+   ],
+   "candidates": {
+    "æ/ɛ": 4,
+    "h/x": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/ae-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.36,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.62
+    },
+    {
+     "start_s": 0.66,
+     "end_s": 0.86
+    },
+    {
+     "start_s": 0.88,
+     "end_s": 1.22
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.5
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.82
+    }
+   ],
+   "notes": "Rewritten at review: 'had a' put a final-devoicing target on a d that GA flaps between vowels."
+  },
+  {
+   "id": "ae-04",
+   "contrast": "ae",
+   "text": "Get the green apple from the back shelf.",
+   "words": [
+    {
+     "text": "Get",
+     "tokens": [
+      "ɡ",
+      "ɛ",
+      "t"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "green",
+     "tokens": [
+      "ɡ",
+      "ɹ",
+      "iː",
+      "n"
+     ]
+    },
+    {
+     "text": "apple",
+     "tokens": [
+      "æ",
+      "p",
+      "əl"
+     ]
+    },
+    {
+     "text": "from",
+     "tokens": [
+      "f",
+      "ɹ",
+      "ʌ",
+      "m"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "back",
+     "tokens": [
+      "b",
+      "æ",
+      "k"
+     ]
+    },
+    {
+     "text": "shelf.",
+     "tokens": [
+      "ʃ",
+      "ɛ",
+      "l",
+      "f"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "θ/ð",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "æ/ɛ": 4,
+    "θ/ð": 2,
+    "i/ɪ": 1
+   },
+   "audio": "audio/ae-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.46
+    },
+    {
+     "start_s": 0.46,
+     "end_s": 0.5
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.8
+    },
+    {
+     "start_s": 0.88,
+     "end_s": 1.06
+    },
+    {
+     "start_s": 1.18,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.62
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 2.0
+    }
+   ],
+   "notes": "Rewritten at review: 'red apple' put a final-devoicing target on a d that GA flaps between vowels."
+  },
+  {
+   "id": "ae-05",
+   "contrast": "ae",
+   "text": "My best friend has a fast red car.",
+   "words": [
+    {
+     "text": "My",
+     "tokens": [
+      "m",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "best",
+     "tokens": [
+      "b",
+      "ɛ",
+      "s",
+      "t"
+     ]
+    },
+    {
+     "text": "friend",
+     "tokens": [
+      "f",
+      "ɹ",
+      "ɛ",
+      "n",
+      "d"
+     ]
+    },
+    {
+     "text": "has",
+     "tokens": [
+      "h",
+      "æ",
+      "z"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "fast",
+     "tokens": [
+      "f",
+      "æ",
+      "s",
+      "t"
+     ]
+    },
+    {
+     "text": "red",
+     "tokens": [
+      "ɹ",
+      "ɛ",
+      "d"
+     ]
+    },
+    {
+     "text": "car.",
+     "tokens": [
+      "k",
+      "ɑːɹ"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "h/x",
+    "final devoicing"
+   ],
+   "candidates": {
+    "æ/ɛ": 5,
+    "h/x": 1,
+    "final devoicing": 3
+   },
+   "audio": "audio/ae-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.5,
+     "end_s": 0.72
+    },
+    {
+     "start_s": 0.76,
+     "end_s": 0.98
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.16
+    },
+    {
+     "start_s": 1.18,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 1.82
+    },
+    {
+     "start_s": 1.86,
+     "end_s": 1.98
+    }
+   ],
+   "notes": "Override: main-verb 'has' keeps its strong form [hæz] in GA (CMUdict HH AE1 Z). espeak wrote the auxiliary weak form hɐz; the TTS clip decodes as h æ z."
+  },
+  {
+   "id": "ae-06",
+   "contrast": "ae",
+   "text": "Check the map before you head back.",
+   "words": [
+    {
+     "text": "Check",
+     "tokens": [
+      "tʃ",
+      "ɛ",
+      "k"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "map",
+     "tokens": [
+      "m",
+      "æ",
+      "p"
+     ]
+    },
+    {
+     "text": "before",
+     "tokens": [
+      "b",
+      "ᵻ",
+      "f",
+      "ɔːɹ"
+     ]
+    },
+    {
+     "text": "you",
+     "tokens": [
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "head",
+     "tokens": [
+      "h",
+      "ɛ",
+      "d"
+     ]
+    },
+    {
+     "text": "back.",
+     "tokens": [
+      "b",
+      "æ",
+      "k"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "θ/ð",
+    "h/x",
+    "final devoicing"
+   ],
+   "candidates": {
+    "æ/ɛ": 4,
+    "θ/ð": 1,
+    "h/x": 1,
+    "final devoicing": 1
+   },
+   "audio": "audio/ae-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.52
+    },
+    {
+     "start_s": 0.58,
+     "end_s": 0.62
+    },
+    {
+     "start_s": 0.68,
+     "end_s": 0.94
+    },
+    {
+     "start_s": 1.0,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.28
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.5,
+     "end_s": 1.8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ae-07",
+   "contrast": "ae",
+   "text": "She packed a fresh salad for the trip.",
+   "words": [
+    {
+     "text": "She",
+     "tokens": [
+      "ʃ",
+      "iː"
+     ]
+    },
+    {
+     "text": "packed",
+     "tokens": [
+      "p",
+      "æ",
+      "k",
+      "t"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "fresh",
+     "tokens": [
+      "f",
+      "ɹ",
+      "ɛ",
+      "ʃ"
+     ]
+    },
+    {
+     "text": "salad",
+     "tokens": [
+      "s",
+      "æ",
+      "l",
+      "ə",
+      "d"
+     ]
+    },
+    {
+     "text": "for",
+     "tokens": [
+      "f",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "trip.",
+     "tokens": [
+      "t",
+      "ɹ",
+      "ɪ",
+      "p"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "θ/ð",
+    "i/ɪ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "æ/ɛ": 3,
+    "θ/ð": 1,
+    "i/ɪ": 2,
+    "final devoicing": 1
+   },
+   "audio": "audio/ae-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.4
+    },
+    {
+     "start_s": 0.46,
+     "end_s": 0.72
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.74
+    },
+    {
+     "start_s": 0.82,
+     "end_s": 1.02
+    },
+    {
+     "start_s": 1.08,
+     "end_s": 1.4
+    },
+    {
+     "start_s": 1.44,
+     "end_s": 1.5
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.66,
+     "end_s": 1.94
+    }
+   ],
+   "notes": "Rewritten at review: 'salad as a snack' put a final-devoicing target on a d that GA flaps between vowels."
+  },
+  {
+   "id": "ae-08",
+   "contrast": "ae",
+   "text": "I guess the cats slept on the deck.",
+   "words": [
+    {
+     "text": "I",
+     "tokens": [
+      "aɪ"
+     ]
+    },
+    {
+     "text": "guess",
+     "tokens": [
+      "ɡ",
+      "ɛ",
+      "s"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "cats",
+     "tokens": [
+      "k",
+      "æ",
+      "t",
+      "s"
+     ]
+    },
+    {
+     "text": "slept",
+     "tokens": [
+      "s",
+      "l",
+      "ɛ",
+      "p",
+      "t"
+     ]
+    },
+    {
+     "text": "on",
+     "tokens": [
+      "ɔ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "deck.",
+     "tokens": [
+      "d",
+      "ɛ",
+      "k"
+     ]
+    }
+   ],
+   "tags": [
+    "æ/ɛ",
+    "θ/ð"
+   ],
+   "candidates": {
+    "æ/ɛ": 4,
+    "θ/ð": 2
+   },
+   "audio": "audio/ae-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.34
+    },
+    {
+     "start_s": 0.4,
+     "end_s": 0.56
+    },
+    {
+     "start_s": 0.62,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.32
+    },
+    {
+     "start_s": 1.34,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.52,
+     "end_s": 1.82
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-01",
+   "contrast": "dv",
+   "text": "Leave the big bag by the bed.",
+   "words": [
+    {
+     "text": "Leave",
+     "tokens": [
+      "l",
+      "iː",
+      "v"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "big",
+     "tokens": [
+      "b",
+      "ɪ",
+      "ɡ"
+     ]
+    },
+    {
+     "text": "bag",
+     "tokens": [
+      "b",
+      "æ",
+      "ɡ"
+     ]
+    },
+    {
+     "text": "by",
+     "tokens": [
+      "b",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "bed.",
+     "tokens": [
+      "b",
+      "ɛ",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 4,
+    "θ/ð": 2,
+    "w/v": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 2
+   },
+   "audio": "audio/dv-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.36,
+     "end_s": 0.56
+    },
+    {
+     "start_s": 0.6,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.22
+    },
+    {
+     "start_s": 1.28,
+     "end_s": 1.34
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.46
+    },
+    {
+     "start_s": 1.5,
+     "end_s": 1.78
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-02",
+   "contrast": "dv",
+   "text": "The dogs ran across the road.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "dogs",
+     "tokens": [
+      "d",
+      "ɑː",
+      "ɡ",
+      "z"
+     ]
+    },
+    {
+     "text": "ran",
+     "tokens": [
+      "ɹ",
+      "æ",
+      "n"
+     ]
+    },
+    {
+     "text": "across",
+     "tokens": [
+      "ə",
+      "k",
+      "ɹ",
+      "ɑː",
+      "s"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "road.",
+     "tokens": [
+      "ɹ",
+      "oʊ",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 3,
+    "θ/ð": 2,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/dv-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.8
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 1.04
+    },
+    {
+     "start_s": 1.04,
+     "end_s": 1.32
+    },
+    {
+     "start_s": 1.36,
+     "end_s": 1.4
+    },
+    {
+     "start_s": 1.46,
+     "end_s": 1.76
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-03",
+   "contrast": "dv",
+   "text": "His job was hard but he loved it.",
+   "words": [
+    {
+     "text": "His",
+     "tokens": [
+      "h",
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "job",
+     "tokens": [
+      "dʒ",
+      "ɑː",
+      "b"
+     ]
+    },
+    {
+     "text": "was",
+     "tokens": [
+      "w",
+      "ʌ",
+      "z"
+     ]
+    },
+    {
+     "text": "hard",
+     "tokens": [
+      "h",
+      "ɑːɹ",
+      "d"
+     ]
+    },
+    {
+     "text": "but",
+     "tokens": [
+      "b",
+      "ʌ",
+      "t"
+     ]
+    },
+    {
+     "text": "he",
+     "tokens": [
+      "h",
+      "iː"
+     ]
+    },
+    {
+     "text": "loved",
+     "tokens": [
+      "l",
+      "ʌ",
+      "v",
+      "d"
+     ]
+    },
+    {
+     "text": "it.",
+     "tokens": [
+      "ɪ",
+      "t"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "w/v",
+    "h/x",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "final devoicing": 6,
+    "w/v": 2,
+    "h/x": 3,
+    "i/ɪ": 3
+   },
+   "audio": "audio/dv-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.28,
+     "end_s": 0.42
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.72
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.82
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.34,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.78
+    },
+    {
+     "start_s": 1.82,
+     "end_s": 1.94
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-04",
+   "contrast": "dv",
+   "text": "The cold wind made my nose red.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "cold",
+     "tokens": [
+      "k",
+      "oʊ",
+      "l",
+      "d"
+     ]
+    },
+    {
+     "text": "wind",
+     "tokens": [
+      "w",
+      "ɪ",
+      "n",
+      "d"
+     ]
+    },
+    {
+     "text": "made",
+     "tokens": [
+      "m",
+      "eɪ",
+      "d"
+     ]
+    },
+    {
+     "text": "my",
+     "tokens": [
+      "m",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "nose",
+     "tokens": [
+      "n",
+      "oʊ",
+      "z"
+     ]
+    },
+    {
+     "text": "red.",
+     "tokens": [
+      "ɹ",
+      "ɛ",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 5,
+    "θ/ð": 1,
+    "w/v": 1,
+    "i/ɪ": 1,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/dv-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.28,
+     "end_s": 0.32
+    },
+    {
+     "start_s": 0.38,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.92
+    },
+    {
+     "start_s": 0.96,
+     "end_s": 1.1
+    },
+    {
+     "start_s": 1.12,
+     "end_s": 1.16
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.52
+    },
+    {
+     "start_s": 1.58,
+     "end_s": 1.84
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-05",
+   "contrast": "dv",
+   "text": "Save the bread for the kids.",
+   "words": [
+    {
+     "text": "Save",
+     "tokens": [
+      "s",
+      "eɪ",
+      "v"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "bread",
+     "tokens": [
+      "b",
+      "ɹ",
+      "ɛ",
+      "d"
+     ]
+    },
+    {
+     "text": "for",
+     "tokens": [
+      "f",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "kids.",
+     "tokens": [
+      "k",
+      "ɪ",
+      "d",
+      "z"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 4,
+    "θ/ð": 2,
+    "w/v": 1,
+    "i/ɪ": 1,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/dv-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.56
+    },
+    {
+     "start_s": 0.6,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.98
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.08
+    },
+    {
+     "start_s": 1.12,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.54
+    }
+   ],
+   "notes": "Rewritten after QA: in 'She saved the bread' the TTS dropped the final d of 'saved' before 'the', a normal GA elision. 'Save the' keeps a single final v before a consonant."
+  },
+  {
+   "id": "dv-06",
+   "contrast": "dv",
+   "text": "Grab the rag, then scrub the tub.",
+   "words": [
+    {
+     "text": "Grab",
+     "tokens": [
+      "ɡ",
+      "ɹ",
+      "æ",
+      "b"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "rag,",
+     "tokens": [
+      "ɹ",
+      "æ",
+      "ɡ"
+     ]
+    },
+    {
+     "text": "then",
+     "tokens": [
+      "ð",
+      "ɛ",
+      "n"
+     ]
+    },
+    {
+     "text": "scrub",
+     "tokens": [
+      "s",
+      "k",
+      "ɹ",
+      "ʌ",
+      "b"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "tub.",
+     "tokens": [
+      "t",
+      "ʌ",
+      "b"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 4,
+    "θ/ð": 3,
+    "æ/ɛ": 3
+   },
+   "audio": "audio/dv-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.6,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 1.04
+    },
+    {
+     "start_s": 1.18,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.34,
+     "end_s": 1.64
+    },
+    {
+     "start_s": 1.68,
+     "end_s": 1.72
+    },
+    {
+     "start_s": 1.78,
+     "end_s": 2.04
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-07",
+   "contrast": "dv",
+   "text": "We hid the gold behind the shed.",
+   "words": [
+    {
+     "text": "We",
+     "tokens": [
+      "w",
+      "iː"
+     ]
+    },
+    {
+     "text": "hid",
+     "tokens": [
+      "h",
+      "ɪ",
+      "d"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "gold",
+     "tokens": [
+      "ɡ",
+      "oʊ",
+      "l",
+      "d"
+     ]
+    },
+    {
+     "text": "behind",
+     "tokens": [
+      "b",
+      "ᵻ",
+      "h",
+      "aɪ",
+      "n",
+      "d"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "shed.",
+     "tokens": [
+      "ʃ",
+      "ɛ",
+      "d"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "w/v",
+    "h/x",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 4,
+    "θ/ð": 2,
+    "w/v": 1,
+    "h/x": 2,
+    "i/ɪ": 2,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/dv-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.38
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.58,
+     "end_s": 0.64
+    },
+    {
+     "start_s": 0.7,
+     "end_s": 1.0
+    },
+    {
+     "start_s": 1.06,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.46
+    },
+    {
+     "start_s": 1.52,
+     "end_s": 1.82
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "dv-08",
+   "contrast": "dv",
+   "text": "The bird has a big red beak.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "bird",
+     "tokens": [
+      "b",
+      "ɜː",
+      "d"
+     ]
+    },
+    {
+     "text": "has",
+     "tokens": [
+      "h",
+      "æ",
+      "z"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "big",
+     "tokens": [
+      "b",
+      "ɪ",
+      "ɡ"
+     ]
+    },
+    {
+     "text": "red",
+     "tokens": [
+      "ɹ",
+      "ɛ",
+      "d"
+     ]
+    },
+    {
+     "text": "beak.",
+     "tokens": [
+      "b",
+      "iː",
+      "k"
+     ]
+    }
+   ],
+   "tags": [
+    "final devoicing",
+    "θ/ð",
+    "h/x",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "final devoicing": 4,
+    "θ/ð": 1,
+    "h/x": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 2
+   },
+   "audio": "audio/dv-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.42,
+     "end_s": 0.7
+    },
+    {
+     "start_s": 0.74,
+     "end_s": 0.88
+    },
+    {
+     "start_s": 0.9,
+     "end_s": 0.92
+    },
+    {
+     "start_s": 1.04,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.46
+    },
+    {
+     "start_s": 1.52,
+     "end_s": 1.8
+    }
+   ],
+   "notes": "Override: main-verb 'has' keeps its strong form [hæz] in GA (CMUdict HH AE1 Z). espeak wrote the auxiliary weak form hɐz; the TTS clip decodes as h æ z."
+  },
+  {
+   "id": "ng-01",
+   "contrast": "ng",
+   "text": "The young singer sang a long song.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "young",
+     "tokens": [
+      "j",
+      "ʌ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "singer",
+     "tokens": [
+      "s",
+      "ɪ",
+      "ŋ",
+      "ɚ"
+     ]
+    },
+    {
+     "text": "sang",
+     "tokens": [
+      "s",
+      "æ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "long",
+     "tokens": [
+      "l",
+      "ɔ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "song.",
+     "tokens": [
+      "s",
+      "ɔ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 5,
+    "θ/ð": 1,
+    "i/ɪ": 1,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/ng-01.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.36
+    },
+    {
+     "start_s": 0.4,
+     "end_s": 0.58
+    },
+    {
+     "start_s": 0.64,
+     "end_s": 0.82
+    },
+    {
+     "start_s": 0.92,
+     "end_s": 1.14
+    },
+    {
+     "start_s": 1.16,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.26,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.56,
+     "end_s": 1.88
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-02",
+   "contrast": "ng",
+   "text": "Bring something warm to wear this evening.",
+   "words": [
+    {
+     "text": "Bring",
+     "tokens": [
+      "b",
+      "ɹ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "something",
+     "tokens": [
+      "s",
+      "ʌ",
+      "m",
+      "θ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "warm",
+     "tokens": [
+      "w",
+      "ɔːɹ",
+      "m"
+     ]
+    },
+    {
+     "text": "to",
+     "tokens": [
+      "t",
+      "ə"
+     ]
+    },
+    {
+     "text": "wear",
+     "tokens": [
+      "w",
+      "ɛɹ"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "evening.",
+     "tokens": [
+      "iː",
+      "v",
+      "n",
+      "ɪ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "w/v",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 3,
+    "θ/ð": 2,
+    "w/v": 3,
+    "i/ɪ": 5
+   },
+   "audio": "audio/ng-02.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.5
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.86
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.24
+    },
+    {
+     "start_s": 1.28,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.42,
+     "end_s": 1.5
+    },
+    {
+     "start_s": 1.64,
+     "end_s": 1.8
+    },
+    {
+     "start_s": 1.88,
+     "end_s": 2.18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-03",
+   "contrast": "ng",
+   "text": "Nothing is missing from the ring.",
+   "words": [
+    {
+     "text": "Nothing",
+     "tokens": [
+      "n",
+      "ʌ",
+      "θ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "is",
+     "tokens": [
+      "ɪ",
+      "z"
+     ]
+    },
+    {
+     "text": "missing",
+     "tokens": [
+      "m",
+      "ɪ",
+      "s",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "from",
+     "tokens": [
+      "f",
+      "ɹ",
+      "ʌ",
+      "m"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "ring.",
+     "tokens": [
+      "ɹ",
+      "ɪ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "i/ɪ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 3,
+    "θ/ð": 2,
+    "i/ɪ": 5,
+    "final devoicing": 1
+   },
+   "audio": "audio/ng-03.mp3",
+   "target_words": [
+    {
+     "start_s": 0.38,
+     "end_s": 0.72
+    },
+    {
+     "start_s": 0.78,
+     "end_s": 0.86
+    },
+    {
+     "start_s": 0.94,
+     "end_s": 1.2
+    },
+    {
+     "start_s": 1.24,
+     "end_s": 1.38
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.42
+    },
+    {
+     "start_s": 1.48,
+     "end_s": 1.72
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-04",
+   "contrast": "ng",
+   "text": "She was singing along in the car.",
+   "words": [
+    {
+     "text": "She",
+     "tokens": [
+      "ʃ",
+      "iː"
+     ]
+    },
+    {
+     "text": "was",
+     "tokens": [
+      "w",
+      "ʌ",
+      "z"
+     ]
+    },
+    {
+     "text": "singing",
+     "tokens": [
+      "s",
+      "ɪ",
+      "ŋ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "along",
+     "tokens": [
+      "ɐ",
+      "l",
+      "ɔ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "in",
+     "tokens": [
+      "ɪ",
+      "n"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "car.",
+     "tokens": [
+      "k",
+      "ɑːɹ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "w/v",
+    "i/ɪ",
+    "final devoicing"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 3,
+    "θ/ð": 1,
+    "w/v": 1,
+    "i/ɪ": 4,
+    "final devoicing": 1
+   },
+   "audio": "audio/ng-04.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.4
+    },
+    {
+     "start_s": 0.44,
+     "end_s": 0.54
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.84
+    },
+    {
+     "start_s": 0.86,
+     "end_s": 1.14
+    },
+    {
+     "start_s": 1.16,
+     "end_s": 1.22
+    },
+    {
+     "start_s": 1.22,
+     "end_s": 1.26
+    },
+    {
+     "start_s": 1.32,
+     "end_s": 1.44
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-05",
+   "contrast": "ng",
+   "text": "Tie a long string to the swing.",
+   "words": [
+    {
+     "text": "Tie",
+     "tokens": [
+      "t",
+      "aɪ"
+     ]
+    },
+    {
+     "text": "a",
+     "tokens": [
+      "ɐ"
+     ]
+    },
+    {
+     "text": "long",
+     "tokens": [
+      "l",
+      "ɔ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "string",
+     "tokens": [
+      "s",
+      "t",
+      "ɹ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "to",
+     "tokens": [
+      "t",
+      "ə"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "swing.",
+     "tokens": [
+      "s",
+      "w",
+      "ɪ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "w/v",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 3,
+    "θ/ð": 1,
+    "w/v": 1,
+    "i/ɪ": 2
+   },
+   "audio": "audio/ng-05.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.4
+    },
+    {
+     "start_s": 0.52,
+     "end_s": 0.54
+    },
+    {
+     "start_s": 0.64,
+     "end_s": 0.86
+    },
+    {
+     "start_s": 0.92,
+     "end_s": 1.16
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.28
+    },
+    {
+     "start_s": 1.3,
+     "end_s": 1.36
+    },
+    {
+     "start_s": 1.4,
+     "end_s": 1.7
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-06",
+   "contrast": "ng",
+   "text": "Are you going swimming this morning?",
+   "words": [
+    {
+     "text": "Are",
+     "tokens": [
+      "ɑːɹ"
+     ]
+    },
+    {
+     "text": "you",
+     "tokens": [
+      "j",
+      "uː"
+     ]
+    },
+    {
+     "text": "going",
+     "tokens": [
+      "ɡ",
+      "oʊ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "swimming",
+     "tokens": [
+      "s",
+      "w",
+      "ɪ",
+      "m",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "this",
+     "tokens": [
+      "ð",
+      "ɪ",
+      "s"
+     ]
+    },
+    {
+     "text": "morning?",
+     "tokens": [
+      "m",
+      "ɔːɹ",
+      "n",
+      "ɪ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "w/v",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 3,
+    "θ/ð": 1,
+    "w/v": 1,
+    "i/ɪ": 5
+   },
+   "audio": "audio/ng-06.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.34
+    },
+    {
+     "start_s": 0.4,
+     "end_s": 0.46
+    },
+    {
+     "start_s": 0.52,
+     "end_s": 0.76
+    },
+    {
+     "start_s": 0.82,
+     "end_s": 1.18
+    },
+    {
+     "start_s": 1.2,
+     "end_s": 1.32
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.74
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-07",
+   "contrast": "ng",
+   "text": "The phone kept ringing all day long.",
+   "words": [
+    {
+     "text": "The",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "phone",
+     "tokens": [
+      "f",
+      "oʊ",
+      "n"
+     ]
+    },
+    {
+     "text": "kept",
+     "tokens": [
+      "k",
+      "ɛ",
+      "p",
+      "t"
+     ]
+    },
+    {
+     "text": "ringing",
+     "tokens": [
+      "ɹ",
+      "ɪ",
+      "ŋ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "all",
+     "tokens": [
+      "ɔː",
+      "l"
+     ]
+    },
+    {
+     "text": "day",
+     "tokens": [
+      "d",
+      "eɪ"
+     ]
+    },
+    {
+     "text": "long.",
+     "tokens": [
+      "l",
+      "ɔ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "i/ɪ",
+    "æ/ɛ"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 3,
+    "θ/ð": 1,
+    "i/ɪ": 2,
+    "æ/ɛ": 1
+   },
+   "audio": "audio/ng-07.mp3",
+   "target_words": [
+    {
+     "start_s": 0.3,
+     "end_s": 0.34
+    },
+    {
+     "start_s": 0.42,
+     "end_s": 0.66
+    },
+    {
+     "start_s": 0.72,
+     "end_s": 0.96
+    },
+    {
+     "start_s": 1.02,
+     "end_s": 1.3
+    },
+    {
+     "start_s": 1.38,
+     "end_s": 1.48
+    },
+    {
+     "start_s": 1.52,
+     "end_s": 1.6
+    },
+    {
+     "start_s": 1.74,
+     "end_s": 1.98
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ng-08",
+   "contrast": "ng",
+   "text": "Bring it along to the morning meeting.",
+   "words": [
+    {
+     "text": "Bring",
+     "tokens": [
+      "b",
+      "ɹ",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "it",
+     "tokens": [
+      "ɪ",
+      "ɾ"
+     ]
+    },
+    {
+     "text": "along",
+     "tokens": [
+      "ɐ",
+      "l",
+      "ɔ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "to",
+     "tokens": [
+      "t",
+      "ə"
+     ]
+    },
+    {
+     "text": "the",
+     "tokens": [
+      "ð",
+      "ə"
+     ]
+    },
+    {
+     "text": "morning",
+     "tokens": [
+      "m",
+      "ɔːɹ",
+      "n",
+      "ɪ",
+      "ŋ"
+     ]
+    },
+    {
+     "text": "meeting.",
+     "tokens": [
+      "m",
+      "iː",
+      "ɾ",
+      "ɪ",
+      "ŋ"
+     ]
+    }
+   ],
+   "tags": [
+    "ŋ/ŋg",
+    "θ/ð",
+    "i/ɪ"
+   ],
+   "candidates": {
+    "ŋ/ŋg": 4,
+    "θ/ð": 1,
+    "i/ɪ": 5
+   },
+   "audio": "audio/ng-08.mp3",
+   "target_words": [
+    {
+     "start_s": 0.32,
+     "end_s": 0.48
+    },
+    {
+     "start_s": 0.48,
+     "end_s": 0.56
+    },
+    {
+     "start_s": 0.56,
+     "end_s": 0.86
+    },
+    {
+     "start_s": 0.92,
+     "end_s": 0.98
+    },
+    {
+     "start_s": 1.0,
+     "end_s": 1.06
+    },
+    {
+     "start_s": 1.12,
+     "end_s": 1.38
+    },
+    {
+     "start_s": 1.44,
+     "end_s": 1.74
+    }
+   ],
+   "notes": ""
+  }
+ ]
+}
