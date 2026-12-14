@@ -1,0 +1,31 @@
+{
+  "voice": "test fixture",
+  "contrasts": [
+    {"key": "th", "category": "θ/ð", "name": "Test TH", "example": "think / this", "tip": "Test tip for th."},
+    {"key": "wv", "category": "w/v", "name": "Test WV", "example": "wine / vine", "tip": "Test tip for wv."},
+    {"key": "hx", "category": "h/x", "name": "Test HX", "example": "house", "tip": "Test tip for hx."},
+    {"key": "ii", "category": "i/ɪ", "name": "Test II", "example": "sheep / ship", "tip": "Test tip for ii."},
+    {"key": "ae", "category": "æ/ɛ", "name": "Test AE", "example": "bad / bed", "tip": "Test tip for ae."},
+    {"key": "dv", "category": "final devoicing", "name": "Test DV", "example": "bag / back", "tip": "Test tip for dv."},
+    {"key": "ng", "category": "ŋ/ŋg", "name": "Test NG", "example": "sing / singer", "tip": "Test tip for ng."}
+  ],
+  "sentences": [
+    {"id": "th-01", "contrast": "th", "text": "Three thin threads.",
+     "words": [{"text": "Three", "tokens": ["θ", "ɹ", "iː"]}, {"text": "thin", "tokens": ["θ", "ɪ", "n"]},
+               {"text": "threads.", "tokens": ["θ", "ɹ", "ɛ", "d", "z"]}],
+     "tags": ["θ/ð", "i/ɪ"], "candidates": {"θ/ð": 3, "i/ɪ": 1}, "audio": "audio/th-01.mp3",
+     "target_words": [{"start_s": 0.10, "end_s": 0.42}, {"start_s": 0.45, "end_s": 0.70}, {"start_s": 0.74, "end_s": 1.20}],
+     "notes": ""},
+    {"id": "th-02", "contrast": "th", "text": "This is that.",
+     "words": [{"text": "This", "tokens": ["ð", "ɪ", "s"]}, {"text": "is", "tokens": ["ɪ", "z"]},
+               {"text": "that.", "tokens": ["ð", "æ", "t"]}],
+     "tags": ["θ/ð"], "candidates": {"θ/ð": 2}, "audio": "audio/th-02.mp3",
+     "target_words": [{"start_s": 0.08, "end_s": 0.30}, {"start_s": 0.33, "end_s": 0.45}, {"start_s": 0.50, "end_s": 0.80}],
+     "notes": ""},
+    {"id": "wv-01", "contrast": "wv", "text": "Very wet.",
+     "words": [{"text": "Very", "tokens": ["v", "ɛ", "ɹ", "i"]}, {"text": "wet.", "tokens": ["w", "ɛ", "t"]}],
+     "tags": ["w/v"], "candidates": {"w/v": 2}, "audio": "audio/wv-01.mp3",
+     "target_words": [{"start_s": 0.05, "end_s": 0.40}, {"start_s": 0.45, "end_s": 0.75}],
+     "notes": ""}
+  ]
+}

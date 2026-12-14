@@ -1,0 +1,162 @@
+:root {
+  --ink: #1f2933;
+  --muted: #61707f;
+  --line: #d9dee3;
+  --accent: #2457c5;
+  --check: #fde68a;
+  --error: #b42318;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 36rem;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1rem;
+}
+
+.site nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.site a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.site a[aria-current="page"] {
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.sentence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.4rem;
+  font-size: 1.5rem;
+  margin: 1.25rem 0;
+}
+
+.word {
+  border-radius: 0.3rem;
+  padding: 0 0.15rem;
+}
+
+button.word {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  min-height: auto;
+}
+
+.word.check {
+  background: var(--check);
+  font-weight: 600;
+}
+
+.word.other {
+  text-decoration: underline dotted var(--muted);
+  text-underline-offset: 0.25em;
+}
+
+.word.selected {
+  outline: 2px solid var(--accent);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+button {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font: inherit;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+button.recording {
+  background: var(--error);
+  border-color: var(--error);
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.note {
+  background: #f5f7fa;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.notice {
+  color: var(--muted);
+}
+
+.error {
+  color: var(--error);
+}
+
+.rate {
+  border-top: 1px solid var(--line);
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+}
+
+.progress {
+  list-style: none;
+  padding: 0;
+}
+
+.progress li {
+  border-bottom: 1px solid var(--line);
+  padding: 0.5rem 0;
+}
+
+.bar {
+  background: var(--line);
+  border-radius: 0.25rem;
+  height: 0.5rem;
+}
+
+.bar div {
+  background: var(--accent);
+  border-radius: 0.25rem;
+  height: 100%;
+}

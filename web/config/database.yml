@@ -1,0 +1,17 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  max_connections: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+development:
+  <<: *default
+  database: accent_trainer_development
+
+test:
+  <<: *default
+  database: accent_trainer_test
+
+# Production reads DATABASE_URL, which Rails merges on top of this entry.
+production:
+  <<: *default
+  database: accent_trainer_production
