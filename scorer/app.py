@@ -4,12 +4,15 @@ Usage: uvicorn scorer.app:app --host 0.0.0.0 --port 8000 --workers 1
 """
 import contextlib
 import hmac
+import io
 import json
 import os
 import threading
 from pathlib import Path
 from typing import Annotated
 
+import numpy as np
+import soundfile
 from fastapi import FastAPI, Form, Header, HTTPException, Request, UploadFile
 from fastapi.responses import JSONResponse
 
@@ -24,6 +27,10 @@ INFERENCE = threading.Lock()
 @contextlib.asynccontextmanager
 async def lifespan(app):
     app.state.scorer = pipeline.load()
+    # The first decode and inference on a cold Fly machine took over 30 s; pay them before /healthz passes.
+    warmup = io.BytesIO()
+    soundfile.write(warmup, np.zeros(48000, np.float32), 48000, format="WAV")
+    app.state.scorer.score(pipeline.decode(warmup.getvalue()), [["ð", "ə"]])
     app.state.sentences = pipeline.sentences(app.state.scorer.vocab)
     app.state.thresholds = json.loads(THRESHOLDS.read_text())["thresholds"]
     assert list(app.state.thresholds) == SEVEN, app.state.thresholds

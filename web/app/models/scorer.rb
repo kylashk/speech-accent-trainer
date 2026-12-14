@@ -11,7 +11,8 @@ module Scorer
     end
   end
 
-  TIMEOUT = 30
+  # Under the Fly edge's patience, so a slow scorer becomes "unavailable" rather than a 502.
+  TIMEOUT = 15
   NETWORK_ERRORS = [ SystemCallError, IOError, SocketError, Timeout::Error, OpenSSL::SSL::SSLError ].freeze
 
   def self.score(blob, sentence_id)
