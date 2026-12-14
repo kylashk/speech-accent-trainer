@@ -1,0 +1,29 @@
+{
+  "thresholds": {
+    "θ/ð": -0.739,
+    "w/v": -4.635,
+    "h/x": -5.18,
+    "i/ɪ": -1.103,
+    "æ/ɛ": 0.262,
+    "final devoicing": -2.781,
+    "ŋ/ŋg": -3.714
+  },
+  "provenance": {
+    "method": "spike.thresholds.fit_per_category",
+    "budget_per_100": 3.0,
+    "natives": 26,
+    "russians": 31,
+    "sources": [
+      "results/spike_gop_scores.jsonl",
+      "results/spike_flags.jsonl",
+      "results/spike2_test_gop_scores.jsonl",
+      "results/spike2_test_flags.jsonl"
+    ],
+    "git_commit": "b5927cad75bda0662a66db93c26851d9e4b0591b"
+  },
+  "in_sample": {
+    "note": "fit and scored on the same 57 speakers, so optimistic",
+    "recall": 0.6269,
+    "native_false_flags_per_100": 2.95
+  }
+}

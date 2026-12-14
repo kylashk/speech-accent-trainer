@@ -1,0 +1,8 @@
+# Build context for scorer/Dockerfile: only what the scorer image runs. data/, results/, .venv and tests stay out.
+*
+!pyproject.toml
+!uv.lock
+!spike
+!scorer
+!bank/sentences.json
+**/__pycache__
